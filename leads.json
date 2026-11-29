@@ -1,9 +1,9 @@
 {
   "schema": 2,
-  "generated_at": "2026-11-28T06:51:46.505392+00:00",
-  "today": "2026-11-28",
+  "generated_at": "2026-11-29T06:10:33.524677+00:00",
+  "today": "2026-11-29",
   "lookback_months": 6,
-  "meetings_scanned": 369,
+  "meetings_scanned": 360,
   "meetings_pending_analysis": 0,
   "llm_available": true,
   "coverage_by_municipality": {
@@ -61,13 +61,6 @@
       "with_document": 0,
       "with_items": 0,
       "items": 0,
-      "pending": 0
-    },
-    "MANALAPAN": {
-      "meetings": 9,
-      "with_document": 8,
-      "with_items": 8,
-      "items": 33,
       "pending": 0
     },
     "NPB": {
@@ -1258,74 +1251,6 @@
         "mentions": []
       },
       "first_seen": "2026-11-24",
-      "is_new": false
-    },
-    {
-      "key": "MANALAPAN|case|RES102026",
-      "type": "address",
-      "title": "Town Commission considers resolution regarding referendum ballot language for local matters",
-      "address": "RES 10-2026",
-      "munis": [
-        "MANALAPAN"
-      ],
-      "muni_names": "Town of Manalapan",
-      "body": "Special Town Commission Meeting",
-      "kind": "other",
-      "kind_label": "Property item",
-      "group": "development",
-      "signals": [
-        {
-          "id": "kind",
-          "label": "Property item",
-          "tone": "info"
-        },
-        {
-          "id": "upcoming",
-          "label": "On Dec 1 agenda",
-          "tone": "success"
-        }
-      ],
-      "hypothesis": false,
-      "hypothesis_text": null,
-      "hook": "The Town Commission is reviewing Resolution 10-2026 concerning referendum ballot language under old business.",
-      "evidence": {
-        "quote": "RES 10-2026 - Referendum Ballot Language",
-        "page": 1,
-        "verified": true,
-        "date": "2026-12-01",
-        "link": "https://manalapan.org/wp-content/uploads/2026/11/2026_1201-Agenda.pdf"
-      },
-      "timeline": [
-        {
-          "date": "2026-12-01",
-          "body": "Special Town Commission Meeting",
-          "action": "consider",
-          "summary": "The Town Commission is reviewing Resolution 10-2026 concerning referendum ballot language under old business.",
-          "link": "https://manalapan.org/wp-content/uploads/2026/11/2026_1201-Agenda.pdf",
-          "addresses": []
-        }
-      ],
-      "appearance_count": 1,
-      "first_date": "2026-12-01",
-      "latest_date": "2026-12-01",
-      "next_date": "2026-12-01",
-      "next_body_meeting": {
-        "date": "2026-12-01",
-        "title": "Special Town Commission Meeting",
-        "link": "https://manalapan.org/wp-content/uploads/2026/11/2026_1201-Agenda.pdf"
-      },
-      "entities": [],
-      "amount": null,
-      "questions": [
-        "Who owns the property and who is the applicant?",
-        "What is the next decision and when?"
-      ],
-      "score": 19,
-      "web": {
-        "checked": false,
-        "mentions": []
-      },
-      "first_seen": "2026-11-26",
       "is_new": false
     },
     {
@@ -3464,261 +3389,6 @@
       "is_new": false
     },
     {
-      "key": "MANALAPAN|case|ORDINANCE401",
-      "type": "address",
-      "title": "Second reading of ordinance amending zoning map to combine districts R1-F and R3-A into R1-D",
-      "address": "Ordinance #401",
-      "munis": [
-        "MANALAPAN"
-      ],
-      "muni_names": "Town of Manalapan",
-      "body": "Town Commission Meeting",
-      "kind": "rezoning",
-      "kind_label": "Rezoning",
-      "group": "zoning",
-      "signals": [
-        {
-          "id": "kind",
-          "label": "Rezoning",
-          "tone": "warn"
-        },
-        {
-          "id": "repeat",
-          "label": "On 3 agendas",
-          "tone": "warn"
-        }
-      ],
-      "hypothesis": false,
-      "hypothesis_text": null,
-      "hook": "The town considers an ordinance amending the official zoning map to combine zoning district R1-F and portions of R3-A into R1-D and eliminating metes and bounds descriptions. On agendas 3 times since May 12.",
-      "evidence": {
-        "quote": "Ordinance #401 \u2013 AN ORDINANCE OF THE TOWN COMMISSION OF THE TOWN OF MANALAPAN, FLORIDA, AMENDING THE MANALAPAN CODE OF ORDINANCES AT CHAPTER 151. ZONING. TO PROVIDE FOR A REVISED AND AMENDED OFFICIAL ZONING MAP",
-        "page": 2,
-        "verified": true,
-        "date": "2026-07-14",
-        "link": "https://manalapan.org/wp-content/uploads/2026/07/2026_0714-Agenda.pdf"
-      },
-      "timeline": [
-        {
-          "date": "2026-05-12",
-          "body": "Town Commission Meeting",
-          "action": "Consideration",
-          "summary": "An ordinance amending Chapter 151 of the zoning code to combine zoning district R1-F and portions of R3-A into district R1-D, while eliminating metes and bounds descriptions.",
-          "link": "https://manalapan.org/wp-content/uploads/2026/05/2026_0512-Agenda.pdf",
-          "addresses": []
-        },
-        {
-          "date": "2026-06-23",
-          "body": "Town Commission Meeting",
-          "action": "First Reading",
-          "summary": "This ordinance amends the Manalapan Code of Ordinances to provide for a revised and amended official zoning map that combines zoning district R1-F and portions of zoning district R3-A into zoning district R1-D.",
-          "link": "https://manalapan.org/wp-content/uploads/2026/05/2026_0623-Agenda.pdf",
-          "addresses": []
-        },
-        {
-          "date": "2026-07-14",
-          "body": "Town Commission Meeting",
-          "action": "Second Reading",
-          "summary": "The town considers an ordinance amending the official zoning map to combine zoning district R1-F and portions of R3-A into R1-D and eliminating metes and bounds descriptions.",
-          "link": "https://manalapan.org/wp-content/uploads/2026/07/2026_0714-Agenda.pdf",
-          "addresses": []
-        }
-      ],
-      "appearance_count": 3,
-      "first_date": "2026-05-12",
-      "latest_date": "2026-07-14",
-      "next_date": null,
-      "next_body_meeting": {
-        "date": "2026-12-08",
-        "title": "Town Commission Meeting",
-        "link": "https://manalapan.org/agenda-minutes/"
-      },
-      "entities": [],
-      "amount": null,
-      "questions": [
-        "What can be built under the new zoning that cannot be built now?",
-        "Who owns the land and who is the applicant?",
-        "What did staff and neighbors say?"
-      ],
-      "score": 50,
-      "web": {
-        "checked": false,
-        "mentions": []
-      },
-      "first_seen": "2026-11-21",
-      "is_new": false
-    },
-    {
-      "key": "MANALAPAN|case|ORDINANCE402",
-      "type": "address",
-      "title": "Second reading of ordinance creating a new consolidated waterways zoning division",
-      "address": "Ordinance #402",
-      "munis": [
-        "MANALAPAN"
-      ],
-      "muni_names": "Town of Manalapan",
-      "body": "Town Commission Meeting",
-      "kind": "rezoning",
-      "kind_label": "Rezoning",
-      "group": "zoning",
-      "signals": [
-        {
-          "id": "kind",
-          "label": "Rezoning",
-          "tone": "warn"
-        },
-        {
-          "id": "repeat",
-          "label": "On 3 agendas",
-          "tone": "warn"
-        }
-      ],
-      "hypothesis": false,
-      "hypothesis_text": null,
-      "hook": "The town considers an ordinance creating a new zoning division for boats, boathouses, docks, and bulkheads, establishing 16 waterway zones. On agendas 3 times since May 12.",
-      "evidence": {
-        "quote": "Ordinance #402 - AN ORDINANCE OF THE TOWN COMMISSION OF THE TOWN OF MANALAPAN, FLORIDA, AMENDING THE MANALAPAN CODE OF ORDINANCES AT CHAPTER 151. ZONING. CREATING AN ENTIRELY NEW DIVISION \u201cBOATS, BOATHOUSES, DOCKS, BULKHEADS\u201d",
-        "page": 2,
-        "verified": true,
-        "date": "2026-07-14",
-        "link": "https://manalapan.org/wp-content/uploads/2026/07/2026_0714-Agenda.pdf"
-      },
-      "timeline": [
-        {
-          "date": "2026-05-12",
-          "body": "Town Commission Meeting",
-          "action": "Consideration",
-          "summary": "An ordinance creating a new division for boats, boathouses, docks, and bulkheads, dividing the town into 16 waterway zones and relocating existing marine regulations.",
-          "link": "https://manalapan.org/wp-content/uploads/2026/05/2026_0512-Agenda.pdf",
-          "addresses": []
-        },
-        {
-          "date": "2026-06-23",
-          "body": "Town Commission Meeting",
-          "action": "First Reading",
-          "summary": "This ordinance creates an entirely new division for boats, boathouses, docks, bulkheads, and divides the town into 16 waterway zones.",
-          "link": "https://manalapan.org/wp-content/uploads/2026/05/2026_0623-Agenda.pdf",
-          "addresses": []
-        },
-        {
-          "date": "2026-07-14",
-          "body": "Town Commission Meeting",
-          "action": "Second Reading",
-          "summary": "The town considers an ordinance creating a new zoning division for boats, boathouses, docks, and bulkheads, establishing 16 waterway zones.",
-          "link": "https://manalapan.org/wp-content/uploads/2026/07/2026_0714-Agenda.pdf",
-          "addresses": []
-        }
-      ],
-      "appearance_count": 3,
-      "first_date": "2026-05-12",
-      "latest_date": "2026-07-14",
-      "next_date": null,
-      "next_body_meeting": {
-        "date": "2026-12-08",
-        "title": "Town Commission Meeting",
-        "link": "https://manalapan.org/agenda-minutes/"
-      },
-      "entities": [],
-      "amount": null,
-      "questions": [
-        "What can be built under the new zoning that cannot be built now?",
-        "Who owns the land and who is the applicant?",
-        "What did staff and neighbors say?"
-      ],
-      "score": 50,
-      "web": {
-        "checked": false,
-        "mentions": []
-      },
-      "first_seen": "2026-11-21",
-      "is_new": false
-    },
-    {
-      "key": "MANALAPAN|case|ORDINANCE403",
-      "type": "address",
-      "title": "Second reading to adopt a newly revised official zoning map and waterway zones map",
-      "address": "Ordinance #403",
-      "munis": [
-        "MANALAPAN"
-      ],
-      "muni_names": "Town of Manalapan",
-      "body": "Town Commission Meeting",
-      "kind": "rezoning",
-      "kind_label": "Rezoning",
-      "group": "zoning",
-      "signals": [
-        {
-          "id": "kind",
-          "label": "Rezoning",
-          "tone": "warn"
-        },
-        {
-          "id": "repeat",
-          "label": "On 3 agendas",
-          "tone": "warn"
-        }
-      ],
-      "hypothesis": false,
-      "hypothesis_text": null,
-      "hook": "Adopting a newly revised and amended official zoning map re-zoning R1-F and R3-A properties west of Lands End Road into R1-D alongside waterway zones. On agendas 3 times since May 12.",
-      "evidence": {
-        "quote": "Ordinance #403 - AN ORDINANCE OF THE TOWN COMMISSION OF THE TOWN OF MANALAPAN, FLORIDA, ADOPTING A NEWLY REVISED AND AMENDED OFFICIAL ZONING MAP FOR THE TOWN OF MANALAPAN, FLORIDA",
-        "page": 3,
-        "verified": true,
-        "date": "2026-07-14",
-        "link": "https://manalapan.org/wp-content/uploads/2026/07/2026_0714-Agenda.pdf"
-      },
-      "timeline": [
-        {
-          "date": "2026-05-12",
-          "body": "Town Commission Meeting",
-          "action": "Consideration",
-          "summary": "An ordinance adopting a revised zoning map to re-zone R1-F properties and R3-A properties located west of Lands End Road into R1-D, and establishing new waterway zones.",
-          "link": "https://manalapan.org/wp-content/uploads/2026/05/2026_0512-Agenda.pdf",
-          "addresses": []
-        },
-        {
-          "date": "2026-06-23",
-          "body": "Town Commission Meeting",
-          "action": "First Reading",
-          "summary": "This ordinance adopts a newly revised and amended official zoning map which re-zones R1-F and R3-A properties west of Lands End Road into R1-D property, alongside a new waterway zones map.",
-          "link": "https://manalapan.org/wp-content/uploads/2026/05/2026_0623-Agenda.pdf",
-          "addresses": []
-        },
-        {
-          "date": "2026-07-14",
-          "body": "Town Commission Meeting",
-          "action": "Second Reading",
-          "summary": "Adopting a newly revised and amended official zoning map re-zoning R1-F and R3-A properties west of Lands End Road into R1-D alongside waterway zones.",
-          "link": "https://manalapan.org/wp-content/uploads/2026/07/2026_0714-Agenda.pdf",
-          "addresses": []
-        }
-      ],
-      "appearance_count": 3,
-      "first_date": "2026-05-12",
-      "latest_date": "2026-07-14",
-      "next_date": null,
-      "next_body_meeting": {
-        "date": "2026-12-08",
-        "title": "Town Commission Meeting",
-        "link": "https://manalapan.org/agenda-minutes/"
-      },
-      "entities": [],
-      "amount": null,
-      "questions": [
-        "What can be built under the new zoning that cannot be built now?",
-        "Who owns the land and who is the applicant?",
-        "What did staff and neighbors say?"
-      ],
-      "score": 50,
-      "web": {
-        "checked": false,
-        "mentions": []
-      },
-      "first_seen": "2026-11-21",
-      "is_new": false
-    },
-    {
       "key": "WESTLAKE|case|ORDINANCE202608",
       "type": "address",
       "title": "Rezoning 22.617 acres in Westlake West from mixed use to residential",
@@ -4660,102 +4330,6 @@
         "mentions": []
       },
       "first_seen": "2026-11-22",
-      "is_new": false
-    },
-    {
-      "key": "MANALAPAN|addr|2000 s ocean blvd",
-      "type": "address",
-      "title": "Multiple variances requested for lot expansion and pedestrian tunnels at 2000 South Ocean Boulevard",
-      "address": "2000 S. Ocean Blvd.",
-      "munis": [
-        "MANALAPAN"
-      ],
-      "muni_names": "Town of Manalapan",
-      "body": "Town Commission Meeting",
-      "kind": "variance",
-      "kind_label": "Variance",
-      "group": "zoning",
-      "signals": [
-        {
-          "id": "kind",
-          "label": "Variance",
-          "tone": "info"
-        },
-        {
-          "id": "repeat",
-          "label": "On 2 agendas",
-          "tone": "info"
-        },
-        {
-          "id": "wording_changed",
-          "label": "Agenda wording changed",
-          "tone": "warn"
-        }
-      ],
-      "hypothesis": false,
-      "hypothesis_text": null,
-      "hook": "Florida Realty LLC seeks approval for several variances including lot expansion, a fourth pedestrian tunnel, a new pedestrian access ramp, and an engineering building side setback. On agendas 2 times since Jun 23. The agenda wording differs between Jun 23 and Jul 14. Compare the two entries.",
-      "evidence": {
-        "quote": "Variance-VAR-26-04 \u2013 2000 S. Ocean Blvd., Florida Realty LLC seeks the Town Commission\u2019s approval for several variances.",
-        "page": 1,
-        "verified": true,
-        "date": "2026-07-14",
-        "link": "https://manalapan.org/wp-content/uploads/2026/07/2026_0714-Agenda.pdf"
-      },
-      "timeline": [
-        {
-          "date": "2026-06-23",
-          "body": "Town Commission Meeting",
-          "action": "Quasi-Judicial Hearing",
-          "summary": "Florida Realty, LLC is requesting variance approval to expand and improve the Tennis Building with the addition of a second story at 2000 South Ocean Boulevard.",
-          "link": "https://manalapan.org/wp-content/uploads/2026/05/2026_0623-Agenda.pdf",
-          "addresses": [
-            "2000 South Ocean Boulevard"
-          ]
-        },
-        {
-          "date": "2026-07-14",
-          "body": "Town Commission Meeting",
-          "action": "Quasi-Judicial Hearing",
-          "summary": "Florida Realty LLC seeks approval for several variances including lot expansion, a fourth pedestrian tunnel, a new pedestrian access ramp, and an engineering building side setback.",
-          "link": "https://manalapan.org/wp-content/uploads/2026/07/2026_0714-Agenda.pdf",
-          "addresses": [
-            "2000 S. Ocean Blvd."
-          ]
-        }
-      ],
-      "appearance_count": 2,
-      "first_date": "2026-06-23",
-      "latest_date": "2026-07-14",
-      "next_date": null,
-      "next_body_meeting": {
-        "date": "2026-12-08",
-        "title": "Town Commission Meeting",
-        "link": "https://manalapan.org/agenda-minutes/"
-      },
-      "entities": [
-        {
-          "name": "Florida Realty, LLC",
-          "role": "applicant"
-        },
-        {
-          "name": "Florida Realty LLC",
-          "role": "applicant"
-        }
-      ],
-      "amount": null,
-      "questions": [
-        "What changed between the Jun 23 and Jul 14 versions of this item?",
-        "What exactly is being waived, and what did staff recommend?",
-        "Who is the applicant and what do they plan to build or change?",
-        "Have there been code or permit issues at this address?"
-      ],
-      "score": 40,
-      "web": {
-        "checked": false,
-        "mentions": []
-      },
-      "first_seen": "2026-11-21",
       "is_new": false
     },
     {
@@ -5766,6 +5340,426 @@
       },
       "first_seen": "2026-11-21",
       "is_new": false
+    },
+    {
+      "key": "DELRAY|case|ORDINANCENO3426",
+      "type": "address",
+      "title": "Ordinance amending land development regulations and establishing new impact fees",
+      "address": "ORDINANCE NO. 34-26",
+      "munis": [
+        "DELRAY"
+      ],
+      "muni_names": "City of Delray Beach",
+      "body": "City Commission",
+      "kind": "incentive_abatement",
+      "kind_label": "Incentive or abatement",
+      "group": "land",
+      "signals": [
+        {
+          "id": "kind",
+          "label": "Incentive or abatement",
+          "tone": "warn"
+        },
+        {
+          "id": "repeat",
+          "label": "On 2 agendas",
+          "tone": "info"
+        }
+      ],
+      "hypothesis": false,
+      "hypothesis_text": null,
+      "hook": "An ordinance amending land development regulations to remove the parks impact fee subsection, enact a new Article 8.1 for impact fees, increase parks impact fees, and establish new impact fees for municipal, police, fire rescue, water, wastewater, and stormwater facilities. On agendas 2 times since Jun 15.",
+      "evidence": {
+        "quote": "ORDINANCE NO. 34-26: AN ORDINANCE OF THE CITY COMMISSION OF THE CITY OF DELRAY BEACH, FLORIDA, AMENDING THE LAND DEVELOPMENT REGULATIONS",
+        "page": null,
+        "verified": true,
+        "date": "2026-07-21",
+        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4623&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
+      },
+      "timeline": [
+        {
+          "date": "2026-06-15",
+          "body": "Planning and Zoning Board",
+          "action": "Provide a recommendation to the City Commission",
+          "summary": "The city initiated an amendment to the Land Development Regulations to enact impact fees for municipal facilities, police, fire rescue, water, wastewater, and stormwater management, relocate the parks fee, and increase the parks fee.",
+          "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4449&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314",
+          "addresses": []
+        },
+        {
+          "date": "2026-07-21",
+          "body": "City Commission",
+          "action": "approved as amended",
+          "summary": "An ordinance amending land development regulations to remove the parks impact fee subsection, enact a new Article 8.1 for impact fees, increase parks impact fees, and establish new impact fees for municipal, police, fire rescue, water, wastewater, and stormwater facilities.",
+          "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4623&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314",
+          "addresses": []
+        }
+      ],
+      "appearance_count": 2,
+      "first_date": "2026-06-15",
+      "latest_date": "2026-07-21",
+      "next_date": null,
+      "next_body_meeting": null,
+      "entities": [],
+      "amount": null,
+      "questions": [
+        "What is the dollar value of the incentive, and over how many years?",
+        "What does the recipient have to deliver, and who checks?"
+      ],
+      "score": 38,
+      "web": {
+        "checked": false,
+        "mentions": []
+      },
+      "first_seen": "2026-11-29",
+      "is_new": true
+    },
+    {
+      "key": "DELRAY|addr|94 sw 5th ave",
+      "type": "address",
+      "title": "CRA approves purchase and sale agreement for property at 94 SW 5th Avenue",
+      "address": "94 SW 5th Avenue",
+      "munis": [
+        "DELRAY"
+      ],
+      "muni_names": "City of Delray Beach",
+      "body": "Community Redevelopment Agency",
+      "kind": "land_transaction",
+      "kind_label": "Land deal",
+      "group": "land",
+      "signals": [
+        {
+          "id": "kind",
+          "label": "Land deal",
+          "tone": "warn"
+        },
+        {
+          "id": "amount",
+          "label": "$265K",
+          "tone": "info"
+        }
+      ],
+      "hypothesis": false,
+      "hypothesis_text": null,
+      "hook": "The CRA is asked to approve a purchase and sale agreement for a portion of the property located at 94 SW 5th Avenue for $265,000.",
+      "evidence": {
+        "quote": "RESOLUTION NO. 2026-06 - APPROVAL OF THE PURCHASE AND SALE AGREEMENT FOR A PORTION OF THE PROPERTY LOCATED AT 94 SW 5TH AVENUE FOR A PURCHASE PRICE OF $265,000",
+        "page": null,
+        "verified": true,
+        "date": "2026-07-23",
+        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4643&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
+      },
+      "timeline": [
+        {
+          "date": "2026-07-23",
+          "body": "Community Redevelopment Agency",
+          "action": "approve",
+          "summary": "The CRA is asked to approve a purchase and sale agreement for a portion of the property located at 94 SW 5th Avenue for $265,000.",
+          "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4643&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314",
+          "addresses": [
+            "94 SW 5th Avenue"
+          ]
+        }
+      ],
+      "appearance_count": 1,
+      "first_date": "2026-07-23",
+      "latest_date": "2026-07-23",
+      "next_date": null,
+      "next_body_meeting": null,
+      "entities": [],
+      "amount": 265000,
+      "questions": [
+        "Who is buying or leasing, and at what price?",
+        "Was the property appraised or competitively offered?",
+        "Who owned it before and what was it last sold for?"
+      ],
+      "score": 38,
+      "web": {
+        "checked": false,
+        "mentions": []
+      },
+      "first_seen": "2026-11-29",
+      "is_new": true
+    },
+    {
+      "key": "JUIC|addr|50 colony rd",
+      "type": "address",
+      "title": "Review Renovation Scope of Work with Town Hall Design/Build Team",
+      "address": "50 Colony Road",
+      "munis": [
+        "JUIC"
+      ],
+      "muni_names": "Town of Jupiter Inlet Colony",
+      "body": "Regular Town Commission Meeting",
+      "kind": "contract_vendor",
+      "kind_label": "Vendor contract",
+      "group": "development",
+      "signals": [
+        {
+          "id": "kind",
+          "label": "Vendor contract",
+          "tone": "info"
+        },
+        {
+          "id": "repeat",
+          "label": "On 4 agendas",
+          "tone": "warn"
+        }
+      ],
+      "hypothesis": false,
+      "hypothesis_text": null,
+      "hook": "Town manager met with the Design/Build team for the renovation of Town Hall to review the scope of work. On agendas 4 times since Jul 21.",
+      "evidence": {
+        "quote": "Met with Design/Build team for the renovation of Town Hall to review scope of work.",
+        "page": 3,
+        "verified": true,
+        "date": "2026-09-14",
+        "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_09142026-69"
+      },
+      "timeline": [
+        {
+          "date": "2026-07-21",
+          "body": "Special Town Commission Meeting",
+          "action": "approve",
+          "summary": "The Town Commission is considering Resolution 2026-09a to establish the proposed maximum millage rate of 5.560 mills for FY 2026-2027 and set the schedule for two budget public hearings.",
+          "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_07212026-55",
+          "addresses": [
+            "50 Colony Road, Jupiter Inlet Colony, Florida 33469"
+          ]
+        },
+        {
+          "date": "2026-08-19",
+          "body": "Town Commission Budget Workshop",
+          "action": "public hearing",
+          "summary": "The town is proposing a non-ad valorem assessment and impact fee study as part of its fiscal and operational responsibility initiatives in the FY 2027 budget.",
+          "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_08192026-65",
+          "addresses": [
+            "50 Colony Road, Jupiter Inlet Colony, FL 33469"
+          ]
+        },
+        {
+          "date": "2026-09-08",
+          "body": "Special Town Commission Meeting",
+          "action": "approve",
+          "summary": "The Town Commission recesses into a closed attorney-client session to discuss pending litigation involving Marie Rosner versus the Town of Jupiter Inlet Colony.",
+          "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_09082026-67",
+          "addresses": [
+            "50 Colony Road"
+          ]
+        },
+        {
+          "date": "2026-09-14",
+          "body": "Regular Town Commission Meeting",
+          "action": "approve",
+          "summary": "Town manager met with the Design/Build team for the renovation of Town Hall to review the scope of work.",
+          "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_09142026-69",
+          "addresses": [
+            "50 Colony Road"
+          ]
+        }
+      ],
+      "appearance_count": 4,
+      "first_date": "2026-07-21",
+      "latest_date": "2026-09-14",
+      "next_date": null,
+      "next_body_meeting": null,
+      "entities": [
+        {
+          "name": "Marie Rosner",
+          "role": "applicant"
+        }
+      ],
+      "amount": null,
+      "questions": [
+        "What is the contract amount and term?",
+        "Was it competitively procured?"
+      ],
+      "score": 38,
+      "web": {
+        "checked": false,
+        "mentions": []
+      },
+      "first_seen": "2026-11-29",
+      "is_new": true
+    },
+    {
+      "key": "JUNOBEACH|addr|401 olympus dr",
+      "type": "address",
+      "title": "Neighboring addresses handled together: 401 Olympus Drive and 403 Olympus Drive",
+      "address": "401 Olympus Drive and 403 Olympus Drive",
+      "munis": [
+        "JUNOBEACH"
+      ],
+      "muni_names": "Town of Juno Beach",
+      "body": "Planning and Zoning Board",
+      "kind": "design_review",
+      "kind_label": "Design review",
+      "group": "development",
+      "signals": [
+        {
+          "id": "kind",
+          "label": "Design review",
+          "tone": "info"
+        },
+        {
+          "id": "repeat",
+          "label": "On 3 agendas",
+          "tone": "warn"
+        },
+        {
+          "id": "adjacent",
+          "label": "Adjacent parcels",
+          "tone": "warn"
+        }
+      ],
+      "hypothesis": true,
+      "hypothesis_text": "Neighboring addresses handled together can mean one owner assembling lots. Check ownership before treating this as fact.",
+      "hook": "The Planning and Zoning Board will review an appearance application for 401 Olympus Drive. / The Planning and Zoning Board will review an appearance application for 403 Olympus Drive. On agendas 3 times since May 20. Handled together with neighboring addresses: 401 Olympus Drive, 403 Olympus Drive.",
+      "evidence": {
+        "quote": "2. Appearance Review \u2013 401 Olympus Drive",
+        "page": 2,
+        "verified": true,
+        "date": "2026-09-21",
+        "link": "https://mccmeetings.blob.core.usgovcloudapi.net/jnobeachfl-pubu/MEET-Agenda-58d973718c434d5eaff96b9b4932a669.pdf"
+      },
+      "timeline": [
+        {
+          "date": "2026-05-20",
+          "body": "Town Council Regular Meeting",
+          "action": "Petition",
+          "summary": "A petition for a DeMinimus Development and Simple Lot Split has been submitted for the property located at 401 Olympus Drive.",
+          "link": "https://mccmeetings.blob.core.usgovcloudapi.net/jnobeachfl-pubu/MEET-Agenda-d05f697ec54b4f3b9f9f772307d95fdb.pdf",
+          "addresses": [
+            "401 Olympus Drive"
+          ]
+        },
+        {
+          "date": "2026-08-03",
+          "body": "Planning and Zoning Board",
+          "action": "",
+          "summary": "An appearance review for 401 Olympus Drive is listed as a board action and discussion item. / An appearance review for 403 Olympus Drive is scheduled for board discussion and action.",
+          "link": "https://mccmeetings.blob.core.usgovcloudapi.net/jnobeachfl-pubu/MEET-Agenda-7f099edd13ce4fb181360ab7b32e3615.pdf",
+          "addresses": [
+            "401 Olympus Drive",
+            "403 Olympus Drive"
+          ]
+        },
+        {
+          "date": "2026-09-21",
+          "body": "Planning and Zoning Board",
+          "action": "Appearance Review",
+          "summary": "The Planning and Zoning Board will review an appearance application for 401 Olympus Drive. / The Planning and Zoning Board will review an appearance application for 403 Olympus Drive.",
+          "link": "https://mccmeetings.blob.core.usgovcloudapi.net/jnobeachfl-pubu/MEET-Agenda-58d973718c434d5eaff96b9b4932a669.pdf",
+          "addresses": [
+            "401 Olympus Drive",
+            "403 Olympus Drive"
+          ]
+        }
+      ],
+      "appearance_count": 3,
+      "first_date": "2026-05-20",
+      "latest_date": "2026-09-21",
+      "next_date": null,
+      "next_body_meeting": {
+        "date": "2026-12-07",
+        "title": "Planning and Zoning Board",
+        "link": "https://www.juno-beach.fl.us/1203/Agendas-Minutes"
+      },
+      "entities": [],
+      "amount": null,
+      "questions": [
+        "Do the neighboring parcels share an owner?",
+        "Who is the owner or applicant?",
+        "Is an existing structure being replaced?",
+        "Why has this needed more than one review?"
+      ],
+      "score": 38,
+      "web": {
+        "checked": false,
+        "mentions": []
+      },
+      "first_seen": "2026-11-29",
+      "is_new": true
+    },
+    {
+      "key": "DELRAY|addr|98 nw 5th ave",
+      "type": "address",
+      "title": "Approval of First Amendment to Site Development Funding Assistance Agreement for 98 NW 5th Avenue",
+      "address": "98 NW 5th Avenue, Suite 104",
+      "munis": [
+        "DELRAY"
+      ],
+      "muni_names": "City of Delray Beach",
+      "body": "Community Redevelopment Agency",
+      "kind": "incentive_abatement",
+      "kind_label": "Incentive or abatement",
+      "group": "land",
+      "signals": [
+        {
+          "id": "kind",
+          "label": "Incentive or abatement",
+          "tone": "warn"
+        },
+        {
+          "id": "repeat",
+          "label": "On 2 agendas",
+          "tone": "info"
+        }
+      ],
+      "hypothesis": false,
+      "hypothesis_text": null,
+      "hook": "Approval of the first amendment to the site development funding assistance agreement with Sun Up Skin, LLC. On agendas 2 times since May 26.",
+      "evidence": {
+        "quote": "APPROVAL OF THE FIRST AMENDMENT TO THE SITE DEVELOPMENT FUNDING ASSISTANCE AGREEMENT WITH SUN UP SKIN, LLC (98 NW 5TH AVENUE, SUITE 104)",
+        "page": null,
+        "verified": true,
+        "date": "2026-09-24",
+        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4644&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
+      },
+      "timeline": [
+        {
+          "date": "2026-05-26",
+          "body": "Community Redevelopment Agency",
+          "action": "approve",
+          "summary": "Board action to approve a site development funding assistance agreement with Sun Up Skin, LLC for an amount not to exceed $71,097.51, subject to building permit approval.",
+          "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4641&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314",
+          "addresses": [
+            "98 NW 5th Avenue, Suite 104"
+          ]
+        },
+        {
+          "date": "2026-09-24",
+          "body": "Community Redevelopment Agency",
+          "action": "approve",
+          "summary": "Approval of the first amendment to the site development funding assistance agreement with Sun Up Skin, LLC.",
+          "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4644&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314",
+          "addresses": [
+            "98 NW 5th Avenue, Suite 104"
+          ]
+        }
+      ],
+      "appearance_count": 2,
+      "first_date": "2026-05-26",
+      "latest_date": "2026-09-24",
+      "next_date": null,
+      "next_body_meeting": null,
+      "entities": [
+        {
+          "name": "Sun Up Skin, LLC",
+          "role": "applicant"
+        }
+      ],
+      "amount": null,
+      "questions": [
+        "What is the dollar value of the incentive, and over how many years?",
+        "What does the recipient have to deliver, and who checks?"
+      ],
+      "score": 38,
+      "web": {
+        "checked": false,
+        "mentions": []
+      },
+      "first_seen": "2026-11-29",
+      "is_new": true
     }
   ]
 }
