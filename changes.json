@@ -2,15 +2,6 @@
   {
     "muni_short": "BOYNTON",
     "muni_full": "City of Boynton Beach",
-    "title": "City Commission Agenda Review Workshop - CANCELLED October 15, 2026 100 E. Ocean Avenue Event Details",
-    "date": "2026-10-15",
-    "time": "6:00 PM",
-    "type": "removed",
-    "detected_at": "2026-10-16T03:35:43.452389+00:00"
-  },
-  {
-    "muni_short": "BOYNTON",
-    "muni_full": "City of Boynton Beach",
     "title": "City Commission Meeting October 20, 2026 100 E. Ocean Avenue Event Details",
     "date": "2026-10-20",
     "type": "added",
@@ -2866,5 +2857,77 @@
     "time": "6:00 PM",
     "type": "removed",
     "detected_at": "2026-11-29T06:08:04.449858+00:00"
+  },
+  {
+    "muni_short": "WELL",
+    "muni_full": "Village of Wellington",
+    "title": "Wellington Council Agenda Review Meeting",
+    "date": "2026-11-09",
+    "time": "4:30 PM",
+    "type": "removed",
+    "detected_at": "2026-11-30T06:49:04.390970+00:00"
+  },
+  {
+    "muni_short": "WELL",
+    "muni_full": "Village of Wellington",
+    "title": "Wellington Village Council Meeting",
+    "date": "2026-11-10",
+    "time": "6:30 PM",
+    "type": "removed",
+    "detected_at": "2026-11-30T06:49:04.390970+00:00"
+  },
+  {
+    "muni_short": "WELL",
+    "muni_full": "Village of Wellington",
+    "title": "Wellington Village Council Special Meeting",
+    "date": "2026-11-16",
+    "time": "5:00 PM",
+    "type": "removed",
+    "detected_at": "2026-11-30T06:49:04.390970+00:00"
+  },
+  {
+    "muni_short": "JUP",
+    "muni_full": "Town of Jupiter",
+    "title": "Community Redevelopment Agency (CRA) Regular Meeting",
+    "date": "2026-11-05",
+    "time": "6:30 PM",
+    "type": "removed",
+    "detected_at": "2026-11-30T06:49:04.390970+00:00"
+  },
+  {
+    "muni_short": "JUP",
+    "muni_full": "Town of Jupiter",
+    "title": "Town Council Regular Meeting",
+    "date": "2026-11-05",
+    "time": "7:00 PM",
+    "type": "removed",
+    "detected_at": "2026-11-30T06:49:04.390970+00:00"
+  },
+  {
+    "muni_short": "JUP",
+    "muni_full": "Town of Jupiter",
+    "title": "Town Council Regular Meeting",
+    "date": "2026-11-17",
+    "time": "7:00 PM",
+    "type": "removed",
+    "detected_at": "2026-11-30T06:49:04.390970+00:00"
+  },
+  {
+    "muni_short": "JUP",
+    "muni_full": "Town of Jupiter",
+    "title": "Town Council Regular Meeting",
+    "date": "2026-12-01",
+    "time": "7:00 PM",
+    "type": "removed",
+    "detected_at": "2026-11-30T06:49:04.390970+00:00"
+  },
+  {
+    "muni_short": "JUP",
+    "muni_full": "Town of Jupiter",
+    "title": "Town Council Regular Meeting",
+    "date": "2026-12-15",
+    "time": "7:00 PM",
+    "type": "removed",
+    "detected_at": "2026-11-30T06:49:04.390970+00:00"
   }
 ]
