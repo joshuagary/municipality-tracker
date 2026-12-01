@@ -1,38 +1,38 @@
 {
   "schema": 2,
-  "generated_at": "2026-11-30T06:52:17.341137+00:00",
-  "today": "2026-11-30",
+  "generated_at": "2026-12-01T14:58:14.244336+00:00",
+  "today": "2026-12-01",
   "lookback_months": 6,
-  "meetings_scanned": 337,
+  "meetings_scanned": 361,
   "meetings_pending_analysis": 0,
   "llm_available": true,
   "coverage_by_municipality": {
     "BOCA": {
-      "meetings": 40,
+      "meetings": 42,
       "with_document": 1,
       "with_items": 0,
       "items": 0,
       "pending": 0
     },
     "BOYNTON": {
-      "meetings": 39,
+      "meetings": 42,
       "with_document": 0,
       "with_items": 0,
       "items": 0,
       "pending": 0
     },
     "DDA-WPB": {
-      "meetings": 7,
-      "with_document": 5,
+      "meetings": 6,
+      "with_document": 4,
       "with_items": 0,
       "items": 0,
       "pending": 0
     },
     "DELRAY": {
-      "meetings": 39,
-      "with_document": 39,
-      "with_items": 34,
-      "items": 192,
+      "meetings": 31,
+      "with_document": 31,
+      "with_items": 26,
+      "items": 154,
       "pending": 0
     },
     "GULFSTREAM": {
@@ -43,66 +43,87 @@
       "pending": 0
     },
     "JUIC": {
-      "meetings": 21,
-      "with_document": 20,
-      "with_items": 20,
-      "items": 74,
+      "meetings": 20,
+      "with_document": 19,
+      "with_items": 19,
+      "items": 65,
       "pending": 0
     },
     "JUNOBEACH": {
-      "meetings": 26,
-      "with_document": 18,
-      "with_items": 12,
-      "items": 33,
+      "meetings": 24,
+      "with_document": 16,
+      "with_items": 10,
+      "items": 26,
+      "pending": 0
+    },
+    "JUP": {
+      "meetings": 25,
+      "with_document": 0,
+      "with_items": 0,
+      "items": 0,
+      "pending": 0
+    },
+    "MANALAPAN": {
+      "meetings": 9,
+      "with_document": 8,
+      "with_items": 8,
+      "items": 31,
       "pending": 0
     },
     "NPB": {
-      "meetings": 21,
-      "with_document": 21,
-      "with_items": 21,
-      "items": 77,
+      "meetings": 18,
+      "with_document": 18,
+      "with_items": 18,
+      "items": 69,
       "pending": 0
     },
     "PALMBEACH": {
-      "meetings": 11,
+      "meetings": 17,
       "with_document": 0,
       "with_items": 0,
       "items": 0,
       "pending": 0
     },
     "PBC": {
-      "meetings": 25,
-      "with_document": 3,
-      "with_items": 3,
-      "items": 28,
+      "meetings": 26,
+      "with_document": 4,
+      "with_items": 4,
+      "items": 36,
       "pending": 0
     },
     "PBG": {
-      "meetings": 9,
+      "meetings": 10,
       "with_document": 0,
       "with_items": 0,
       "items": 0,
       "pending": 0
     },
     "RIVBEACH": {
-      "meetings": 32,
-      "with_document": 32,
-      "with_items": 32,
-      "items": 110,
+      "meetings": 27,
+      "with_document": 27,
+      "with_items": 27,
+      "items": 96,
+      "pending": 0
+    },
+    "WELL": {
+      "meetings": 2,
+      "with_document": 0,
+      "with_items": 0,
+      "items": 0,
       "pending": 0
     },
     "WESTLAKE": {
-      "meetings": 19,
-      "with_document": 18,
-      "with_items": 14,
-      "items": 45,
+      "meetings": 20,
+      "with_document": 19,
+      "with_items": 15,
+      "items": 48,
       "pending": 0
     },
     "WPB": {
-      "meetings": 47,
-      "with_document": 45,
-      "with_items": 6,
-      "items": 6,
+      "meetings": 41,
+      "with_document": 39,
+      "with_items": 5,
+      "items": 5,
       "pending": 0
     }
   },
@@ -110,8 +131,8 @@
     {
       "key": "ENTITY|chen moore and associates",
       "type": "entity",
-      "title": "Chen Moore & Associates, Inc. appears on agendas in 4 municipalities",
-      "address": "Chen Moore & Associates, Inc.",
+      "title": "Chen Moore and Associates appears on agendas in 4 municipalities",
+      "address": "Chen Moore and Associates",
       "munis": [
         "JUIC",
         "JUNOBEACH",
@@ -147,10 +168,10 @@
       ],
       "hypothesis": false,
       "hypothesis_text": null,
-      "hook": "Nov 4 (NPB): The condominium association requested appearance review approval to change the exterior building paint colors to Blue Cruise and Snowbound. / The applicant requested a master sign plan amendment to update tenant signage criteria, construction specifications, and permitted colors for the commercial property. Nov 9 (JUIC): The Town Commission approved an agreement with Chen Moore & Associates to provide general engineering services as a second firm to the Town. Dec 1 (PBC): Approve construction engineering services contract with Chen Moore and Associates for air release valve rehabilitation.",
+      "hook": "Nov 4 (NPB): The condominium association requested appearance review approval to change the exterior building paint colors to Blue Cruise and Snowbound. / The applicant requested a master sign plan amendment to update tenant signage criteria, construction specifications, and permitted colors for the commercial property. Nov 9 (JUIC): The Town Commission approved an agreement with Chen Moore & Associates to provide general engineering services as a second firm to the Town. Dec 1 (PBC): Approve $862,012.20 for Chen Moore and Associates construction engineering services for air release valve rehabilitation.",
       "evidence": {
         "quote": "Approve $862,012.20 for Chen Moore and Associates construction engineering services for air release valve rehabilitation.",
-        "page": 6,
+        "page": 9,
         "verified": true,
         "date": "2026-12-01",
         "link": "https://discover.pbc.gov/countycommissioners/Agenda_Master/20261201.pdf"
@@ -217,7 +238,7 @@
           "date": "2026-12-01",
           "body": "Board of County Commissioners Meeting",
           "action": "approve",
-          "summary": "Approve construction engineering services contract with Chen Moore and Associates for air release valve rehabilitation.",
+          "summary": "Approve $862,012.20 for Chen Moore and Associates construction engineering services for air release valve rehabilitation.",
           "link": "https://discover.pbc.gov/countycommissioners/Agenda_Master/20261201.pdf",
           "addresses": [],
           "muni": "PBC"
@@ -230,7 +251,7 @@
       "next_body_meeting": null,
       "entities": [
         {
-          "name": "Chen Moore & Associates, Inc.",
+          "name": "Chen Moore and Associates",
           "role": "engineer"
         }
       ],
@@ -531,109 +552,6 @@
       "is_new": false
     },
     {
-      "key": "NPB|addr|9250 alternate a1a",
-      "type": "address",
-      "title": "Development of an office and warehouse building at 9250 Alternate A1A",
-      "address": "9250 Alternate A1A",
-      "munis": [
-        "NPB"
-      ],
-      "muni_names": "Village of North Palm Beach",
-      "body": "Planning, Zoning & Adjustment Board",
-      "kind": "site_plan",
-      "kind_label": "Site plan",
-      "group": "development",
-      "signals": [
-        {
-          "id": "kind",
-          "label": "Site plan",
-          "tone": "info"
-        },
-        {
-          "id": "repeat",
-          "label": "On 2 agendas",
-          "tone": "info"
-        },
-        {
-          "id": "upcoming",
-          "label": "On Dec 1 agenda",
-          "tone": "success"
-        }
-      ],
-      "hypothesis": false,
-      "hypothesis_text": null,
-      "hook": "L&D Holdings, LLC requested development of a 3,000 square foot office and warehouse building on the southern half of the commercial property and approval of a revised site plan for the north half. On agendas 2 times since Nov 4.",
-      "evidence": {
-        "quote": "A request from L&D Holdings, LLC, contract purchaser of the subject property located at 9252 Alternate A1A, for the development of a 3,000 square foot office and warehouse building on the southern half of the commercial property and approving a revised site plan for the north half of the property.",
-        "page": 5,
-        "verified": true,
-        "date": "2026-12-01",
-        "link": "https://www.village-npb.org/AgendaCenter/ViewFile/Agenda/_12012026-1396"
-      },
-      "timeline": [
-        {
-          "date": "2026-11-04",
-          "body": "Planning, Zoning, and Adjustment Board",
-          "action": "approve",
-          "summary": "The applicant requests approval to develop a 3,000 square foot office and warehouse building on the southern half of a commercial property and approve a revised site plan for the northern half.",
-          "link": "https://www.village-npb.org/AgendaCenter/ViewFile/Agenda/_11042026-1387",
-          "addresses": [
-            "9250 Alternate A1A"
-          ]
-        },
-        {
-          "date": "2026-12-01",
-          "body": "Planning, Zoning & Adjustment Board",
-          "action": "approve",
-          "summary": "L&D Holdings, LLC requested development of a 3,000 square foot office and warehouse building on the southern half of the commercial property and approval of a revised site plan for the north half.",
-          "link": "https://www.village-npb.org/AgendaCenter/ViewFile/Agenda/_12012026-1396",
-          "addresses": [
-            "9250 Alternate A1A"
-          ]
-        }
-      ],
-      "appearance_count": 2,
-      "first_date": "2026-11-04",
-      "latest_date": "2026-12-01",
-      "next_date": "2026-12-01",
-      "next_body_meeting": {
-        "date": "2026-12-01",
-        "title": "Planning, Zoning & Adjustment Board",
-        "link": "https://www.village-npb.org/AgendaCenter/ViewFile/Agenda/_12012026-1396"
-      },
-      "entities": [
-        {
-          "name": "L&D Holdings, LLC",
-          "role": "applicant"
-        },
-        {
-          "name": "Agrusa and Sons Contracting, Inc.",
-          "role": "developer"
-        },
-        {
-          "name": "Dino Agrusa",
-          "role": "applicant"
-        },
-        {
-          "name": "Stephan Yeckes",
-          "role": "architect"
-        }
-      ],
-      "amount": null,
-      "questions": [
-        "Who is the developer, and what is the unit count or square footage?",
-        "What conditions were attached to the approval?",
-        "What do the traffic and drainage reviews say?"
-      ],
-      "score": 43,
-      "web": {
-        "checked": false,
-        "mentions": []
-      },
-      "first_seen": "2026-11-26",
-      "is_new": false
-    },
-    {
       "key": "PBC|addr|6615 rigger rd",
       "type": "address",
       "title": "Approve code compliance lien settlement for property on Rigger Road",
@@ -858,6 +776,109 @@
         "mentions": []
       },
       "first_seen": "2026-11-24",
+      "is_new": false
+    },
+    {
+      "key": "NPB|addr|9250 alternate a1a",
+      "type": "address",
+      "title": "Development of an office and warehouse building at 9250 Alternate A1A",
+      "address": "9250 Alternate A1A",
+      "munis": [
+        "NPB"
+      ],
+      "muni_names": "Village of North Palm Beach",
+      "body": "Planning, Zoning & Adjustment Board",
+      "kind": "site_plan",
+      "kind_label": "Site plan",
+      "group": "development",
+      "signals": [
+        {
+          "id": "kind",
+          "label": "Site plan",
+          "tone": "info"
+        },
+        {
+          "id": "repeat",
+          "label": "On 2 agendas",
+          "tone": "info"
+        },
+        {
+          "id": "upcoming",
+          "label": "On Dec 1 agenda",
+          "tone": "success"
+        }
+      ],
+      "hypothesis": false,
+      "hypothesis_text": null,
+      "hook": "L&D Holdings, LLC requested development of a 3,000 square foot office and warehouse building on the southern half of the commercial property and approval of a revised site plan for the north half. On agendas 2 times since Nov 4.",
+      "evidence": {
+        "quote": "A request from L&D Holdings, LLC, contract purchaser of the subject property located at 9252 Alternate A1A, for the development of a 3,000 square foot office and warehouse building on the southern half of the commercial property and approving a revised site plan for the north half of the property.",
+        "page": 5,
+        "verified": true,
+        "date": "2026-12-01",
+        "link": "https://www.village-npb.org/AgendaCenter/ViewFile/Agenda/_12012026-1396"
+      },
+      "timeline": [
+        {
+          "date": "2026-11-04",
+          "body": "Planning, Zoning, and Adjustment Board",
+          "action": "approve",
+          "summary": "The applicant requests approval to develop a 3,000 square foot office and warehouse building on the southern half of a commercial property and approve a revised site plan for the northern half.",
+          "link": "https://www.village-npb.org/AgendaCenter/ViewFile/Agenda/_11042026-1387",
+          "addresses": [
+            "9250 Alternate A1A"
+          ]
+        },
+        {
+          "date": "2026-12-01",
+          "body": "Planning, Zoning & Adjustment Board",
+          "action": "approve",
+          "summary": "L&D Holdings, LLC requested development of a 3,000 square foot office and warehouse building on the southern half of the commercial property and approval of a revised site plan for the north half.",
+          "link": "https://www.village-npb.org/AgendaCenter/ViewFile/Agenda/_12012026-1396",
+          "addresses": [
+            "9250 Alternate A1A"
+          ]
+        }
+      ],
+      "appearance_count": 2,
+      "first_date": "2026-11-04",
+      "latest_date": "2026-12-01",
+      "next_date": "2026-12-01",
+      "next_body_meeting": {
+        "date": "2026-12-01",
+        "title": "Planning, Zoning & Adjustment Board",
+        "link": "https://www.village-npb.org/AgendaCenter/ViewFile/Agenda/_12012026-1396"
+      },
+      "entities": [
+        {
+          "name": "L&D Holdings, LLC",
+          "role": "applicant"
+        },
+        {
+          "name": "Agrusa and Sons Contracting, Inc.",
+          "role": "developer"
+        },
+        {
+          "name": "Dino Agrusa",
+          "role": "applicant"
+        },
+        {
+          "name": "Stephan Yeckes",
+          "role": "architect"
+        }
+      ],
+      "amount": null,
+      "questions": [
+        "Who is the developer, and what is the unit count or square footage?",
+        "What conditions were attached to the approval?",
+        "What do the traffic and drainage reviews say?"
+      ],
+      "score": 43,
+      "web": {
+        "checked": false,
+        "mentions": []
+      },
+      "first_seen": "2026-11-26",
       "is_new": false
     },
     {
@@ -1247,22 +1268,90 @@
       "is_new": false
     },
     {
+      "key": "MANALAPAN|case|RES102026",
+      "type": "address",
+      "title": "Town commission considers referendum ballot language regarding upcoming town matters",
+      "address": "RES 10-2026",
+      "munis": [
+        "MANALAPAN"
+      ],
+      "muni_names": "Town of Manalapan",
+      "body": "Special Town Commission Meeting",
+      "kind": "other",
+      "kind_label": "Property item",
+      "group": "development",
+      "signals": [
+        {
+          "id": "kind",
+          "label": "Property item",
+          "tone": "info"
+        },
+        {
+          "id": "upcoming",
+          "label": "On Dec 1 agenda",
+          "tone": "success"
+        }
+      ],
+      "hypothesis": false,
+      "hypothesis_text": null,
+      "hook": "The town commission is discussing old business regarding resolution RES 10-2026 concerning referendum ballot language.",
+      "evidence": {
+        "quote": "RES 10-2026 - Referendum Ballot Language",
+        "page": 1,
+        "verified": true,
+        "date": "2026-12-01",
+        "link": "https://manalapan.org/wp-content/uploads/2026/11/2026_1201-Agenda.pdf"
+      },
+      "timeline": [
+        {
+          "date": "2026-12-01",
+          "body": "Special Town Commission Meeting",
+          "action": "consider",
+          "summary": "The town commission is discussing old business regarding resolution RES 10-2026 concerning referendum ballot language.",
+          "link": "https://manalapan.org/wp-content/uploads/2026/11/2026_1201-Agenda.pdf",
+          "addresses": []
+        }
+      ],
+      "appearance_count": 1,
+      "first_date": "2026-12-01",
+      "latest_date": "2026-12-01",
+      "next_date": "2026-12-01",
+      "next_body_meeting": {
+        "date": "2026-12-01",
+        "title": "Special Town Commission Meeting",
+        "link": "https://manalapan.org/wp-content/uploads/2026/11/2026_1201-Agenda.pdf"
+      },
+      "entities": [],
+      "amount": null,
+      "questions": [
+        "Who owns the property and who is the applicant?",
+        "What is the next decision and when?"
+      ],
+      "score": 19,
+      "web": {
+        "checked": false,
+        "mentions": []
+      },
+      "first_seen": "2026-12-01",
+      "is_new": true
+    },
+    {
       "key": "RIVBEACH|case|ORDINANCENUMBER4321",
       "type": "address",
-      "title": "Ordinance creates local program for administrative approval of affordable housing on religious properties",
+      "title": "Ordinance 4321 for a new program authorizing affordable housing on religious institution property",
       "address": "Ordinance Number 4321",
       "munis": [
         "RIVBEACH"
       ],
       "muni_names": "City of Riviera Beach",
       "body": "Event,City Council",
-      "kind": "density_height",
-      "kind_label": "Density or height",
+      "kind": "rezoning",
+      "kind_label": "Rezoning",
       "group": "zoning",
       "signals": [
         {
           "id": "kind",
-          "label": "Density or height",
+          "label": "Rezoning",
           "tone": "warn"
         },
         {
@@ -1283,9 +1372,9 @@
       ],
       "hypothesis": false,
       "hypothesis_text": null,
-      "hook": "The city council considers an ordinance to amend zoning definitions and supplemental district regulations to implement a local program for administrative approval of affordable housing on religious institution property. On agendas 3 times since Aug 13. The agenda wording differs between Aug 13 and Dec 2. Compare the two entries.",
+      "hook": "An ordinance is considered to amend zoning definitions and supplemental regulations to implement a local program for the administrative approval of affordable housing on certain properties owned by religious institutions. On agendas 3 times since Aug 13. The agenda wording differs between Aug 13 and Dec 2. Compare the two entries.",
       "evidence": {
-        "quote": "Ordinance Number 4321: An Ordinance of the City Council of the City of Riviera Beach, Palm Beach County, Florida, amending the Code of Ordinances, Chapter 31, entitled, \u201cZoning,\u201d",
+        "quote": "Ordinance Number 4321: An Ordinance of the City Council of the City of Riviera Beach, Palm Beach County, Florida, amending the Code of Ordinances, Chapter 31",
         "page": 6,
         "verified": true,
         "date": "2026-12-02",
@@ -1311,8 +1400,8 @@
         {
           "date": "2026-12-02",
           "body": "Event,City Council",
-          "action": "approve",
-          "summary": "The city council considers an ordinance to amend zoning definitions and supplemental district regulations to implement a local program for administrative approval of affordable housing on religious institution property.",
+          "action": "second and final reading",
+          "summary": "An ordinance is considered to amend zoning definitions and supplemental regulations to implement a local program for the administrative approval of affordable housing on certain properties owned by religious institutions.",
           "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=783",
           "addresses": []
         }
@@ -1330,10 +1419,11 @@
       "amount": null,
       "questions": [
         "What changed between the Aug 13 and Dec 2 versions of this item?",
-        "How much more density or height is being allowed, and for whom?",
-        "Which parcels and owners benefit?"
+        "What can be built under the new zoning that cannot be built now?",
+        "Who owns the land and who is the applicant?",
+        "What did staff and neighbors say?"
       ],
-      "score": 73,
+      "score": 77,
       "web": {
         "checked": false,
         "mentions": []
@@ -1344,7 +1434,7 @@
     {
       "key": "RIVBEACH|case|ORDINANCENUMBER4327",
       "type": "address",
-      "title": "Comprehensive plan amendments proposed for goals, objectives, policies, and map series updates",
+      "title": "Ordinance 4327 adopting comprehensive plan updates and map series amendments",
       "address": "Ordinance Number 4327",
       "munis": [
         "RIVBEACH"
@@ -1373,7 +1463,7 @@
       ],
       "hypothesis": false,
       "hypothesis_text": null,
-      "hook": "An ordinance is introduced on first reading to adopt amendments to the Comprehensive Plan of the City of Riviera Beach, including updated goals, objectives, policies, and an updated Map Series. On agendas 3 times since Sep 24.",
+      "hook": "An ordinance on first reading to adopt amendments to the city's comprehensive plan, incorporating updated goals, objectives, policies, and an updated map series. On agendas 3 times since Sep 24.",
       "evidence": {
         "quote": "Ordinance Number 4327: An Ordinance of the City Council of the City of Riviera Beach, Palm Beach County, Florida, adopting amendments to the Comprehensive Plan",
         "page": 7,
@@ -1402,7 +1492,7 @@
           "date": "2026-12-02",
           "body": "Event,City Council",
           "action": "first reading",
-          "summary": "An ordinance is introduced on first reading to adopt amendments to the Comprehensive Plan of the City of Riviera Beach, including updated goals, objectives, policies, and an updated Map Series.",
+          "summary": "An ordinance on first reading to adopt amendments to the city's comprehensive plan, incorporating updated goals, objectives, policies, and an updated map series.",
           "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=783",
           "addresses": []
         }
@@ -1434,7 +1524,7 @@
     {
       "key": "RIVBEACH|case|ORDINANCENUMBER4279",
       "type": "address",
-      "title": "HHC Singer Island seeks zoning text amendment for high density multifamily district setbacks",
+      "title": "Ordinance 4279 regarding a zoning code text amendment for high density multifamily",
       "address": "Ordinance Number 4279",
       "munis": [
         "RIVBEACH"
@@ -1463,9 +1553,9 @@
       ],
       "hypothesis": false,
       "hypothesis_text": null,
-      "hook": "An ordinance is considered for approval regarding a zoning code text amendment requested by HHC Singer Island, LLC to amend minimum building setbacks and create a Parks and Recreation Trust Fund. On agendas 2 times since Oct 21.",
+      "hook": "An ordinance is considered on second reading approving a zoning code text amendment for minimum building setbacks and creating a parks and recreation trust fund in the RM-20 High Density Multifamily Dwelling District. On agendas 2 times since Oct 21.",
       "evidence": {
-        "quote": "Ordinance Number 4279: An Ordinance of the City Council of the City of Riviera Beach, Palm Beach County, Florida, approving a zoning code text amendment (ZA-24-0005) requested by the applicant, HHC Singer Island",
+        "quote": "Ordinance Number 4279: An Ordinance of the City Council of the City of Riviera Beach, Palm Beach County, Florida, approving a zoning code text amendment (ZA-24-0005)",
         "page": 5,
         "verified": true,
         "date": "2026-12-02",
@@ -1484,7 +1574,7 @@
           "date": "2026-12-02",
           "body": "Event,City Council",
           "action": "second and final reading",
-          "summary": "An ordinance is considered for approval regarding a zoning code text amendment requested by HHC Singer Island, LLC to amend minimum building setbacks and create a Parks and Recreation Trust Fund.",
+          "summary": "An ordinance is considered on second reading approving a zoning code text amendment for minimum building setbacks and creating a parks and recreation trust fund in the RM-20 High Density Multifamily Dwelling District.",
           "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=783",
           "addresses": []
         }
@@ -1521,7 +1611,7 @@
     {
       "key": "RIVBEACH|addr|3930 n ocean dr",
       "type": "address",
-      "title": "Approval sought for a 52-unit high-rise residential condominium building on North Ocean Drive",
+      "title": "Resolution 54-26 for a site plan to construct a high-rise residential condominium on North Ocean Drive",
       "address": "3930 North Ocean Drive",
       "munis": [
         "RIVBEACH"
@@ -1550,9 +1640,9 @@
       ],
       "hypothesis": false,
       "hypothesis_text": null,
-      "hook": "A resolution is presented to approve a site plan application by HHC Singer Island, LLC to construct a 200-foot-tall, 52-unit high-rise residential condominium building with a parking podium. On agendas 2 times since Oct 21.",
+      "hook": "A resolution to approve a site plan application to construct a 200-foot-tall, 52-unit high-rise residential condominium building over a two-story parking podium with 121 private garage parking spaces. On agendas 2 times since Oct 21.",
       "evidence": {
-        "quote": "Resolution Number 54-26: A Resolution of the City Council of the City of Riviera Beach, Palm Beach County, Florida, approving a Site Plan application (SP-24-0013) by the applicant, HHC Singer Island, LLC",
+        "quote": "Resolution Number 54-26: A Resolution of the City Council of the City of Riviera Beach, Palm Beach County, Florida, approving a Site Plan application (SP-24-0013)",
         "page": 8,
         "verified": true,
         "date": "2026-12-02",
@@ -1573,7 +1663,7 @@
           "date": "2026-12-02",
           "body": "Event,City Council",
           "action": "approve",
-          "summary": "A resolution is presented to approve a site plan application by HHC Singer Island, LLC to construct a 200-foot-tall, 52-unit high-rise residential condominium building with a parking podium.",
+          "summary": "A resolution to approve a site plan application to construct a 200-foot-tall, 52-unit high-rise residential condominium building over a two-story parking podium with 121 private garage parking spaces.",
           "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=783",
           "addresses": [
             "3930 North Ocean Drive"
@@ -1794,13 +1884,13 @@
         },
         {
           "id": "repeat",
-          "label": "On 9 agendas",
+          "label": "On 7 agendas",
           "tone": "warn"
         },
         {
-          "id": "amount_changed",
-          "label": "Amount changed $25K to $131K",
-          "tone": "warn"
+          "id": "amount",
+          "label": "$131K",
+          "tone": "info"
         },
         {
           "id": "consent",
@@ -1815,7 +1905,7 @@
       ],
       "hypothesis": false,
       "hypothesis_text": null,
-      "hook": "An applicant seeks a rezoning amendment to change several parcels from Downtown Core and Multiple Family/Hotel District to Inlet Harbor Center-Planned Unit Development. On agendas 9 times since May 13. The amount moved from $25K to $131K. The agenda wording differs between May 13 and Nov 19. Compare the two entries.",
+      "hook": "An applicant seeks a rezoning amendment to change several parcels from Downtown Core and Multiple Family/Hotel District to Inlet Harbor Center-Planned Unit Development. On agendas 7 times since Jul 15. The agenda wording differs between Jul 15 and Nov 19. Compare the two entries.",
       "evidence": {
         "quote": "An Ordinance of the City Council of the City Of Riviera Beach, Palm Beach County, Florida, On Behalf of Lake Drive Property Owners LLC (Applicant), Approving A Rezoning Amendment Application",
         "page": 3,
@@ -1824,26 +1914,6 @@
         "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=793"
       },
       "timeline": [
-        {
-          "date": "2026-05-13",
-          "body": "Event,Community Redevelopment Agency",
-          "action": "presentation",
-          "summary": "The Executive Director presents RFP No 1206-RFP-25-4 for Marina Village Phase II featuring proposals from Forest Development Acquisitions, RUDG, and Sonnenblick Development.",
-          "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=696",
-          "addresses": [
-            "190 E. 13th Street"
-          ]
-        },
-        {
-          "date": "2026-05-21",
-          "body": "Event,Community Redevelopment Agency",
-          "action": "approve",
-          "summary": "The Executive Director presents RFP proposals for Marina Village Phase II involving multiple development firms including Forest Development Acquisitions LLC, RUDG, LLC, and Sonnenblick Development, LLC.",
-          "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=698",
-          "addresses": [
-            "190 E. 13th Street, Riviera Beach, FL 33404"
-          ]
-        },
         {
           "date": "2026-07-15",
           "body": "Event,City Council",
@@ -1915,40 +1985,12 @@
           ]
         }
       ],
-      "appearance_count": 9,
-      "first_date": "2026-05-13",
+      "appearance_count": 7,
+      "first_date": "2026-07-15",
       "latest_date": "2026-11-19",
       "next_date": null,
       "next_body_meeting": null,
       "entities": [
-        {
-          "name": "Forest Development Acquisitions, LLC",
-          "role": "applicant"
-        },
-        {
-          "name": "RUDG, LLC",
-          "role": "applicant"
-        },
-        {
-          "name": "Sonnenblick Development, LLC",
-          "role": "applicant"
-        },
-        {
-          "name": "Jones Lang LaSalle Americas, Inc",
-          "role": "vendor"
-        },
-        {
-          "name": "E.L. Waters & Company, LLC",
-          "role": "vendor"
-        },
-        {
-          "name": "Pittman Law Group",
-          "role": "vendor"
-        },
-        {
-          "name": "Forest Development Acquisitions LLC",
-          "role": "developer"
-        },
         {
           "name": "Florida Public Utilities Company",
           "role": "vendor"
@@ -1968,10 +2010,10 @@
       ],
       "amount": 131400,
       "questions": [
-        "What changed between the May 13 and Nov 19 versions of this item?",
-        "Why did the dollar amount change, and who pays?",
+        "What changed between the Jul 15 and Nov 19 versions of this item?",
         "What can be built under the new zoning that cannot be built now?",
-        "Who owns the land and who is the applicant?"
+        "Who owns the land and who is the applicant?",
+        "What did staff and neighbors say?"
       ],
       "score": 92,
       "web": {
@@ -2545,92 +2587,6 @@
       "is_new": false
     },
     {
-      "key": "ENTITY|ranger construction industries",
-      "type": "entity",
-      "title": "Ranger Construction Industries, Inc. appears on agendas in 2 municipalities",
-      "address": "Ranger Construction Industries, Inc.",
-      "munis": [
-        "DELRAY",
-        "PBC"
-      ],
-      "muni_names": "City of Delray Beach and Palm Beach County",
-      "body": "Board of County Commissioners Meeting",
-      "kind": "contract_vendor",
-      "kind_label": "Contractor",
-      "group": "entity",
-      "signals": [
-        {
-          "id": "cross_town",
-          "label": "2 municipalities",
-          "tone": "warn"
-        },
-        {
-          "id": "kind",
-          "label": "Contractor",
-          "tone": "info"
-        },
-        {
-          "id": "amount",
-          "label": "$425K",
-          "tone": "info"
-        }
-      ],
-      "hypothesis": false,
-      "hypothesis_text": null,
-      "hook": "May 5 (DELRAY): Award agreements with Austin Tupler Trucking, Inc. and Ranger Construction Industries for the purchase of asphalt and non-asphalt road construction materials for a total contract value not to exceed $425,000. Nov 10 (PBC): Staff recommends a retroactive time extension of 468 days for the Gateway Boulevard and High Ridge Road construction project.",
-      "evidence": {
-        "quote": "Change Order No. 5 to the Contract with Ranger Construction Industries, Inc. (Ranger) dated September 15, 2020 (R2020-1314)",
-        "page": 14,
-        "verified": true,
-        "date": "2026-11-10",
-        "link": "https://discover.pbc.gov/countycommissioners/Agenda_Master/20261110.pdf"
-      },
-      "timeline": [
-        {
-          "date": "2026-05-05",
-          "body": "City Commission",
-          "action": "approve",
-          "summary": "Award agreements with Austin Tupler Trucking, Inc. and Ranger Construction Industries for the purchase of asphalt and non-asphalt road construction materials for a total contract value not to exceed $425,000.",
-          "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4606&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314",
-          "addresses": [],
-          "muni": "DELRAY"
-        },
-        {
-          "date": "2026-11-10",
-          "body": "Board of County Commissioners Meeting",
-          "action": "approve",
-          "summary": "Staff recommends a retroactive time extension of 468 days for the Gateway Boulevard and High Ridge Road construction project.",
-          "link": "https://discover.pbc.gov/countycommissioners/Agenda_Master/20261110.pdf",
-          "addresses": [],
-          "muni": "PBC"
-        }
-      ],
-      "appearance_count": 2,
-      "first_date": "2026-05-05",
-      "latest_date": "2026-11-10",
-      "next_date": null,
-      "next_body_meeting": null,
-      "entities": [
-        {
-          "name": "Ranger Construction Industries, Inc.",
-          "role": "contractor"
-        }
-      ],
-      "amount": 425000,
-      "questions": [
-        "What are the contract or project amounts in the agenda backup?",
-        "Does this party also appear on private development applications?",
-        "Which other municipalities have they worked with?"
-      ],
-      "score": 66,
-      "web": {
-        "checked": false,
-        "mentions": []
-      },
-      "first_seen": "2026-11-21",
-      "is_new": false
-    },
-    {
       "key": "ENTITY|florida power and light",
       "type": "entity",
       "title": "Florida Power and Light appears on agendas in 2 municipalities",
@@ -3004,107 +2960,6 @@
       "is_new": false
     },
     {
-      "key": "NPB|addr|501 u s hwy 1",
-      "type": "address",
-      "title": "Adopt FY 2026 Year-End Budget Amendment and CIP Funding Replenishment",
-      "address": "501 U.S. HIGHWAY 1",
-      "munis": [
-        "NPB"
-      ],
-      "muni_names": "Village of North Palm Beach",
-      "body": "Village Council Meeting",
-      "kind": "contract_vendor",
-      "kind_label": "Vendor contract",
-      "group": "development",
-      "signals": [
-        {
-          "id": "kind",
-          "label": "Vendor contract",
-          "tone": "info"
-        },
-        {
-          "id": "repeat",
-          "label": "On 3 agendas",
-          "tone": "warn"
-        },
-        {
-          "id": "amount_changed",
-          "label": "Amount changed $177K to $800K",
-          "tone": "warn"
-        }
-      ],
-      "hypothesis": false,
-      "hypothesis_text": null,
-      "hook": "Consideration of a resolution amending the General Fund Budget to transfer $800,000 to the Capital Projects Fund and eliminate the $450,000 transfer to the Country Club. On agendas 3 times since May 28. The amount moved from $177K to $800K.",
-      "evidence": {
-        "quote": "RESOLUTION \u2013 FY 2026 YEAR-END BUDGET AMENDMENT AND CIP FUNDING REPLENISHMENT Consider a motion to adopt a resolution amending the Adopted General Fund Budget for Fiscal Year 2026 to transfer $800,000 from the General Fund to the Capital Projects Fund",
-        "page": 2,
-        "verified": true,
-        "date": "2026-10-22",
-        "link": "https://www.village-npb.org/AgendaCenter/ViewFile/Agenda/_10222026-1383"
-      },
-      "timeline": [
-        {
-          "date": "2026-05-28",
-          "body": "Village Council Meeting",
-          "action": "approve",
-          "summary": "Consider a resolution approving a proposal from Brightview Golf Maintenance, Inc. to update the irrigation system at the North Palm Beach Country Club and waiving purchasing policies.",
-          "link": "https://www.village-npb.org/AgendaCenter/ViewFile/Agenda/_05282026-1341",
-          "addresses": [
-            "501 U.S. Highway 1"
-          ]
-        },
-        {
-          "date": "2026-08-25",
-          "body": "Village Council",
-          "action": "approve",
-          "summary": "The Village Council is considering funding $1,509,000 in FY 2027 for the Country Club parking expansion and tennis center renovation project.",
-          "link": "https://www.village-npb.org/AgendaCenter/ViewFile/Agenda/_08252026-1369",
-          "addresses": [
-            "501 U.S. HIGHWAY 1"
-          ]
-        },
-        {
-          "date": "2026-10-22",
-          "body": "Village Council Meeting",
-          "action": "adopt",
-          "summary": "Consideration of a resolution amending the General Fund Budget to transfer $800,000 to the Capital Projects Fund and eliminate the $450,000 transfer to the Country Club.",
-          "link": "https://www.village-npb.org/AgendaCenter/ViewFile/Agenda/_10222026-1383",
-          "addresses": [
-            "501 U.S. HIGHWAY 1"
-          ]
-        }
-      ],
-      "appearance_count": 3,
-      "first_date": "2026-05-28",
-      "latest_date": "2026-10-22",
-      "next_date": null,
-      "next_body_meeting": null,
-      "entities": [
-        {
-          "name": "Brightview Golf Maintenance, Inc.",
-          "role": "contractor"
-        },
-        {
-          "name": "Chen Moore & Associates, Inc.",
-          "role": "vendor"
-        }
-      ],
-      "amount": 1509000,
-      "questions": [
-        "Why did the dollar amount change, and who pays?",
-        "What is the contract amount and term?",
-        "Was it competitively procured?"
-      ],
-      "score": 60,
-      "web": {
-        "checked": false,
-        "mentions": []
-      },
-      "first_seen": "2026-11-22",
-      "is_new": false
-    },
-    {
       "key": "DELRAY|addr|802 se 5th ave",
       "type": "address",
       "title": "Landscape maintenance agreement acceptance for 802 SE 5th Avenue property",
@@ -3193,6 +3048,123 @@
         "Who is buying or leasing, and at what price?",
         "Was the property appraised or competitively offered?",
         "Who owned it before and what was it last sold for?"
+      ],
+      "score": 60,
+      "web": {
+        "checked": false,
+        "mentions": []
+      },
+      "first_seen": "2026-11-21",
+      "is_new": false
+    },
+    {
+      "key": "WPB|addr|401 clematis st",
+      "type": "address",
+      "title": "Plans and Plats Review Committee meeting regarding development applications in West Palm Beach",
+      "address": "401 Clematis St, Floor 2, West Palm Beach, FL 33401",
+      "munis": [
+        "WPB"
+      ],
+      "muni_names": "City of West Palm Beach",
+      "body": "Plans & Plats Review Committee",
+      "kind": "site_plan",
+      "kind_label": "Site plan",
+      "group": "development",
+      "signals": [
+        {
+          "id": "kind",
+          "label": "Site plan",
+          "tone": "info"
+        },
+        {
+          "id": "repeat",
+          "label": "On 5 agendas",
+          "tone": "warn"
+        },
+        {
+          "id": "wording_changed",
+          "label": "Agenda wording changed",
+          "tone": "warn"
+        }
+      ],
+      "hypothesis": false,
+      "hypothesis_text": null,
+      "hook": "The Plans & Plats Review Committee held a meeting at City Hall to review planning and plat applications. On agendas 5 times since Jul 6. The agenda wording differs between Jul 6 and Nov 12. Compare the two entries.",
+      "evidence": {
+        "quote": "Plans & Plats Review Committee When Thursday, November 12, 2026 | 01:00 PM Location City Hall, 2nd Floor Open Planning Area, 401 Clematis St, Floor 2, 33401",
+        "page": null,
+        "verified": true,
+        "date": "2026-11-12",
+        "link": "https://www.wpb.org/Events-Folder/2026/111226-PPRC"
+      },
+      "timeline": [
+        {
+          "date": "2026-07-06",
+          "body": "City Commission Meeting",
+          "action": "public hearing",
+          "summary": "The City of West Palm Beach published the City Commission meeting agenda for July 6, 2026, held at the Commission Chambers.",
+          "link": "https://www.wpb.org/Events-Folder/2026/City-Commission-Meeting-2026",
+          "addresses": [
+            "401 Clematis Street"
+          ]
+        },
+        {
+          "date": "2026-07-21",
+          "body": "Planning Board",
+          "action": "public hearing",
+          "summary": "The Planning Board of the City of West Palm Beach is scheduled to hold a meeting at City Hall, City Commission Chambers.",
+          "link": "https://www.wpb.org/Events-Folder/2026/072126-PB",
+          "addresses": [
+            "401 Clematis St, 33401"
+          ]
+        },
+        {
+          "date": "2026-07-23",
+          "body": "Plans & Plats Review Committee",
+          "action": "public hearing",
+          "summary": "The Plans & Plats Review Committee is holding a meeting at City Hall to review planning and platting items.",
+          "link": "https://www.wpb.org/Events-Folder/2026/072326-PPRC",
+          "addresses": [
+            "401 Clematis St, Floor 2, 33401"
+          ]
+        },
+        {
+          "date": "2026-08-13",
+          "body": "Plans & Plats Review Committee",
+          "action": "public hearing",
+          "summary": "The Plans & Plats Review Committee will hold a meeting on Thursday, August 13, 2026, at City Hall to review planning matters.",
+          "link": "https://www.wpb.org/Events-Folder/2026/081326-PPRC",
+          "addresses": [
+            "401 Clematis St, Floor 2, 33401"
+          ]
+        },
+        {
+          "date": "2026-11-12",
+          "body": "Plans & Plats Review Committee",
+          "action": "public hearing",
+          "summary": "The Plans & Plats Review Committee held a meeting at City Hall to review planning and plat applications.",
+          "link": "https://www.wpb.org/Events-Folder/2026/111226-PPRC",
+          "addresses": [
+            "401 Clematis St, Floor 2, West Palm Beach, FL 33401"
+          ]
+        }
+      ],
+      "appearance_count": 5,
+      "first_date": "2026-07-06",
+      "latest_date": "2026-11-12",
+      "next_date": null,
+      "next_body_meeting": {
+        "date": "2026-12-10",
+        "title": "Plans & Plats Review Committee",
+        "link": "https://www.wpb.org/Events-Folder/2026/121026-PPRC"
+      },
+      "entities": [],
+      "amount": null,
+      "questions": [
+        "What changed between the Jul 6 and Nov 12 versions of this item?",
+        "Who is the developer, and what is the unit count or square footage?",
+        "What conditions were attached to the approval?",
+        "What do the traffic and drainage reviews say?"
       ],
       "score": 60,
       "web": {
@@ -3380,6 +3352,89 @@
       },
       "first_seen": "2026-11-21",
       "is_new": false
+    },
+    {
+      "key": "MANALAPAN|case|ORDINANCE402",
+      "type": "address",
+      "title": "Second Reading to Create Consolidated Waterway Zones Regulations",
+      "address": "Ordinance #402",
+      "munis": [
+        "MANALAPAN"
+      ],
+      "muni_names": "Town of Manalapan",
+      "body": "Town Commission Meeting",
+      "kind": "rezoning",
+      "kind_label": "Rezoning",
+      "group": "zoning",
+      "signals": [
+        {
+          "id": "kind",
+          "label": "Rezoning",
+          "tone": "warn"
+        },
+        {
+          "id": "repeat",
+          "label": "On 2 agendas",
+          "tone": "info"
+        },
+        {
+          "id": "wording_changed",
+          "label": "Agenda wording changed",
+          "tone": "warn"
+        }
+      ],
+      "hypothesis": false,
+      "hypothesis_text": null,
+      "hook": "The Commission will hold a second reading to create a new zoning division regulating boats, boathouses, docks, and bulkheads, dividing the town into 16 waterway zones. On agendas 2 times since Jun 23. The agenda wording differs between Jun 23 and Jul 14. Compare the two entries.",
+      "evidence": {
+        "quote": "PH 2 \u2013 Ordinance #402 - AN ORDINANCE OF THE TOWN COMMISSION OF THE TOWN OF MANALAPAN, FLORIDA, AMENDING THE MANALAPAN CODE OF ORDINANCES AT CHAPTER 151. ZONING.",
+        "page": 2,
+        "verified": true,
+        "date": "2026-07-14",
+        "link": "https://manalapan.org/wp-content/uploads/2026/07/2026_0714-Agenda.pdf"
+      },
+      "timeline": [
+        {
+          "date": "2026-06-23",
+          "body": "Town Commission Meeting",
+          "action": "First Reading",
+          "summary": "This ordinance creates a new division in the zoning code for boats, boathouses, docks, and bulkheads, dividing the town into 16 waterway zones and relocating existing dock and seawall regulations.",
+          "link": "https://manalapan.org/wp-content/uploads/2026/05/2026_0623-Agenda.pdf",
+          "addresses": []
+        },
+        {
+          "date": "2026-07-14",
+          "body": "Town Commission Meeting",
+          "action": "second reading",
+          "summary": "The Commission will hold a second reading to create a new zoning division regulating boats, boathouses, docks, and bulkheads, dividing the town into 16 waterway zones.",
+          "link": "https://manalapan.org/wp-content/uploads/2026/07/2026_0714-Agenda.pdf",
+          "addresses": []
+        }
+      ],
+      "appearance_count": 2,
+      "first_date": "2026-06-23",
+      "latest_date": "2026-07-14",
+      "next_date": null,
+      "next_body_meeting": {
+        "date": "2026-12-08",
+        "title": "Town Commission Meeting",
+        "link": "https://manalapan.org/agenda-minutes/"
+      },
+      "entities": [],
+      "amount": null,
+      "questions": [
+        "What changed between the Jun 23 and Jul 14 versions of this item?",
+        "What can be built under the new zoning that cannot be built now?",
+        "Who owns the land and who is the applicant?",
+        "What did staff and neighbors say?"
+      ],
+      "score": 52,
+      "web": {
+        "checked": false,
+        "mentions": []
+      },
+      "first_seen": "2026-12-01",
+      "is_new": true
     },
     {
       "key": "WESTLAKE|case|ORDINANCE202608",
@@ -3577,172 +3632,90 @@
       "is_new": false
     },
     {
-      "key": "DELRAY|case|RESOLUTION8126",
+      "key": "NPB|addr|501 u s hwy 1",
       "type": "address",
-      "title": "City authorizes payment in lieu of on-site workforce housing for Bliss on 4th",
-      "address": "RESOLUTION 81-26",
+      "title": "Adopt FY 2026 Year-End Budget Amendment and CIP Funding Replenishment",
+      "address": "501 U.S. HIGHWAY 1",
       "munis": [
-        "DELRAY"
+        "NPB"
       ],
-      "muni_names": "City of Delray Beach",
-      "body": "City Commission",
-      "kind": "incentive_abatement",
-      "kind_label": "Incentive or abatement",
-      "group": "land",
+      "muni_names": "Village of North Palm Beach",
+      "body": "Village Council Meeting",
+      "kind": "contract_vendor",
+      "kind_label": "Vendor contract",
+      "group": "development",
       "signals": [
         {
           "id": "kind",
-          "label": "Incentive or abatement",
-          "tone": "warn"
-        },
-        {
-          "id": "amount",
-          "label": "$320K",
+          "label": "Vendor contract",
           "tone": "info"
         },
         {
-          "id": "consent",
-          "label": "On consent agenda",
+          "id": "repeat",
+          "label": "On 2 agendas",
+          "tone": "info"
+        },
+        {
+          "id": "amount_changed",
+          "label": "Amount changed $1.5M to $800K",
           "tone": "warn"
         }
       ],
       "hypothesis": false,
       "hypothesis_text": null,
-      "hook": "The city commission authorized the city manager to accept a one-time payment of $320,000 in lieu of providing two on-site workforce housing units for the project known as Bliss on 4th.",
+      "hook": "Consideration of a resolution amending the General Fund Budget to transfer $800,000 to the Capital Projects Fund and eliminate the $450,000 transfer to the Country Club. On agendas 2 times since Aug 25. The amount moved from $1.5M to $800K.",
       "evidence": {
-        "quote": "RESOLUTION 81-26: A RESOLUTION OF THE CITY COMMISSION OF THE CITY OF DELRAY BEACH, FLORIDA, AUTHORIZING THE CITY MANAGER TO ACCEPT A ONE-TIME PAYMENT OF $320,000 IN LIEU OF PROVIDING TWO ON-SITE WORKFORCE HOUSING UNITS FOR THE PROJECT FORMALLY KNOWN AS BLISS ON 4TH",
-        "page": null,
+        "quote": "RESOLUTION \u2013 FY 2026 YEAR-END BUDGET AMENDMENT AND CIP FUNDING REPLENISHMENT Consider a motion to adopt a resolution amending the Adopted General Fund Budget for Fiscal Year 2026 to transfer $800,000 from the General Fund to the Capital Projects Fund",
+        "page": 2,
         "verified": true,
-        "date": "2026-05-19",
-        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4607&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
+        "date": "2026-10-22",
+        "link": "https://www.village-npb.org/AgendaCenter/ViewFile/Agenda/_10222026-1383"
       },
       "timeline": [
         {
-          "date": "2026-05-19",
-          "body": "City Commission",
-          "action": "approved",
-          "summary": "The city commission authorized the city manager to accept a one-time payment of $320,000 in lieu of providing two on-site workforce housing units for the project known as Bliss on 4th.",
-          "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4607&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314",
-          "addresses": []
+          "date": "2026-08-25",
+          "body": "Village Council",
+          "action": "approve",
+          "summary": "The Village Council is considering funding $1,509,000 in FY 2027 for the Country Club parking expansion and tennis center renovation project.",
+          "link": "https://www.village-npb.org/AgendaCenter/ViewFile/Agenda/_08252026-1369",
+          "addresses": [
+            "501 U.S. HIGHWAY 1"
+          ]
+        },
+        {
+          "date": "2026-10-22",
+          "body": "Village Council Meeting",
+          "action": "adopt",
+          "summary": "Consideration of a resolution amending the General Fund Budget to transfer $800,000 to the Capital Projects Fund and eliminate the $450,000 transfer to the Country Club.",
+          "link": "https://www.village-npb.org/AgendaCenter/ViewFile/Agenda/_10222026-1383",
+          "addresses": [
+            "501 U.S. HIGHWAY 1"
+          ]
         }
       ],
-      "appearance_count": 1,
-      "first_date": "2026-05-19",
-      "latest_date": "2026-05-19",
+      "appearance_count": 2,
+      "first_date": "2026-08-25",
+      "latest_date": "2026-10-22",
       "next_date": null,
       "next_body_meeting": null,
-      "entities": [],
-      "amount": 320000,
-      "questions": [
-        "What is the dollar value of the incentive, and over how many years?",
-        "What does the recipient have to deliver, and who checks?"
-      ],
-      "score": 48,
-      "web": {
-        "checked": false,
-        "mentions": []
-      },
-      "first_seen": "2026-11-21",
-      "is_new": false
-    },
-    {
-      "key": "RIVBEACH|addr|1621 w blue heron blvd",
-      "type": "address",
-      "title": "Small Scale Future Land Use Map Amendment for New Police Headquarters",
-      "address": "1621 West Blue Heron Boulevard",
-      "munis": [
-        "RIVBEACH"
-      ],
-      "muni_names": "City of Riviera Beach",
-      "body": "Event,City Council",
-      "kind": "comp_plan_amendment",
-      "kind_label": "Comp plan change",
-      "group": "zoning",
-      "signals": [
-        {
-          "id": "kind",
-          "label": "Comp plan change",
-          "tone": "warn"
-        },
-        {
-          "id": "repeat",
-          "label": "On 3 agendas",
-          "tone": "warn"
-        }
-      ],
-      "hypothesis": false,
-      "hypothesis_text": null,
-      "hook": "An ordinance to approve a Small Scale Future Land Use Map amendment changing the land use designation from Recreation (REC) to Community Facility (CF) for the construction of a new Police Department Headquarters. On agendas 3 times since May 14.",
-      "evidence": {
-        "quote": "Ordinance 4284: An Ordinance of the City Council of the City of Riviera Beach, Palm Beach County, Florida, approving a Small Scale Future Land Use Map amendment",
-        "page": 6,
-        "verified": true,
-        "date": "2026-06-03",
-        "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=621"
-      },
-      "timeline": [
-        {
-          "date": "2026-05-14",
-          "body": "Event,Planning and Zoning Board Meeting",
-          "action": "recommend",
-          "summary": "An ordinance to change the land use designation from Recreation to Community Facility to construct a new Police Department Headquarters.",
-          "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=664",
-          "addresses": [
-            "1621 West Blue Heron Boulevard"
-          ]
-        },
-        {
-          "date": "2026-05-20",
-          "body": "Event,City Council",
-          "action": "approve",
-          "summary": "A small scale future land use map amendment from Recreation to Community Facility to construct a new Police Department Headquarters.",
-          "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=620",
-          "addresses": [
-            "1621 West Blue Heron Boulevard"
-          ]
-        },
-        {
-          "date": "2026-06-03",
-          "body": "Event,City Council",
-          "action": "approve",
-          "summary": "An ordinance to approve a Small Scale Future Land Use Map amendment changing the land use designation from Recreation (REC) to Community Facility (CF) for the construction of a new Police Department Headquarters.",
-          "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=621",
-          "addresses": [
-            "1621 West Blue Heron Boulevard"
-          ]
-        }
-      ],
-      "appearance_count": 3,
-      "first_date": "2026-05-14",
-      "latest_date": "2026-06-03",
-      "next_date": null,
-      "next_body_meeting": {
-        "date": "2026-12-02",
-        "title": "Event,City Council",
-        "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=783"
-      },
       "entities": [
         {
-          "name": "Core",
-          "role": "applicant"
-        },
-        {
-          "name": "PGAL, Inc.",
-          "role": "applicant"
+          "name": "Chen Moore & Associates, Inc.",
+          "role": "vendor"
         }
       ],
-      "amount": null,
+      "amount": 1509000,
       "questions": [
-        "Which parcels does this affect and who owns them?",
-        "What density or use change does it allow?",
-        "Is a specific developer behind the request?"
+        "Why did the dollar amount change, and who pays?",
+        "What is the contract amount and term?",
+        "Was it competitively procured?"
       ],
-      "score": 48,
+      "score": 50,
       "web": {
         "checked": false,
         "mentions": []
       },
-      "first_seen": "2026-11-21",
+      "first_seen": "2026-11-22",
       "is_new": false
     },
     {
@@ -3996,127 +3969,6 @@
       "is_new": false
     },
     {
-      "key": "WPB|addr|401 clematis st",
-      "type": "address",
-      "title": "Plans and Plats Review Committee meeting regarding development applications in West Palm Beach",
-      "address": "401 Clematis St, Floor 2, West Palm Beach, FL 33401",
-      "munis": [
-        "WPB"
-      ],
-      "muni_names": "City of West Palm Beach",
-      "body": "Plans & Plats Review Committee",
-      "kind": "site_plan",
-      "kind_label": "Site plan",
-      "group": "development",
-      "signals": [
-        {
-          "id": "kind",
-          "label": "Site plan",
-          "tone": "info"
-        },
-        {
-          "id": "repeat",
-          "label": "On 6 agendas",
-          "tone": "warn"
-        }
-      ],
-      "hypothesis": false,
-      "hypothesis_text": null,
-      "hook": "The Plans & Plats Review Committee held a meeting at City Hall to review planning and plat applications. On agendas 6 times since May 14.",
-      "evidence": {
-        "quote": "Plans & Plats Review Committee When Thursday, November 12, 2026 | 01:00 PM Location City Hall, 2nd Floor Open Planning Area, 401 Clematis St, Floor 2, 33401",
-        "page": null,
-        "verified": true,
-        "date": "2026-11-12",
-        "link": "https://www.wpb.org/Events-Folder/2026/111226-PPRC"
-      },
-      "timeline": [
-        {
-          "date": "2026-05-14",
-          "body": "Plans & Plats Review Committee",
-          "action": "approve",
-          "summary": "The Plans & Plats Review Committee scheduled a meeting to review pre-application development items at City Hall.",
-          "link": "https://www.wpb.org/Events-Folder/2026/051426-PPRC",
-          "addresses": [
-            "401 Clematis St, Floor 2"
-          ]
-        },
-        {
-          "date": "2026-07-06",
-          "body": "City Commission Meeting",
-          "action": "public hearing",
-          "summary": "The City of West Palm Beach published the City Commission meeting agenda for July 6, 2026, held at the Commission Chambers.",
-          "link": "https://www.wpb.org/Events-Folder/2026/City-Commission-Meeting-2026",
-          "addresses": [
-            "401 Clematis Street"
-          ]
-        },
-        {
-          "date": "2026-07-21",
-          "body": "Planning Board",
-          "action": "public hearing",
-          "summary": "The Planning Board of the City of West Palm Beach is scheduled to hold a meeting at City Hall, City Commission Chambers.",
-          "link": "https://www.wpb.org/Events-Folder/2026/072126-PB",
-          "addresses": [
-            "401 Clematis St, 33401"
-          ]
-        },
-        {
-          "date": "2026-07-23",
-          "body": "Plans & Plats Review Committee",
-          "action": "public hearing",
-          "summary": "The Plans & Plats Review Committee is holding a meeting at City Hall to review planning and platting items.",
-          "link": "https://www.wpb.org/Events-Folder/2026/072326-PPRC",
-          "addresses": [
-            "401 Clematis St, Floor 2, 33401"
-          ]
-        },
-        {
-          "date": "2026-08-13",
-          "body": "Plans & Plats Review Committee",
-          "action": "public hearing",
-          "summary": "The Plans & Plats Review Committee will hold a meeting on Thursday, August 13, 2026, at City Hall to review planning matters.",
-          "link": "https://www.wpb.org/Events-Folder/2026/081326-PPRC",
-          "addresses": [
-            "401 Clematis St, Floor 2, 33401"
-          ]
-        },
-        {
-          "date": "2026-11-12",
-          "body": "Plans & Plats Review Committee",
-          "action": "public hearing",
-          "summary": "The Plans & Plats Review Committee held a meeting at City Hall to review planning and plat applications.",
-          "link": "https://www.wpb.org/Events-Folder/2026/111226-PPRC",
-          "addresses": [
-            "401 Clematis St, Floor 2, West Palm Beach, FL 33401"
-          ]
-        }
-      ],
-      "appearance_count": 6,
-      "first_date": "2026-05-14",
-      "latest_date": "2026-11-12",
-      "next_date": null,
-      "next_body_meeting": {
-        "date": "2026-12-10",
-        "title": "Plans & Plats Review Committee",
-        "link": "https://www.wpb.org/Events-Folder/2026/121026-PPRC"
-      },
-      "entities": [],
-      "amount": null,
-      "questions": [
-        "Who is the developer, and what is the unit count or square footage?",
-        "What conditions were attached to the approval?",
-        "What do the traffic and drainage reviews say?"
-      ],
-      "score": 48,
-      "web": {
-        "checked": false,
-        "mentions": []
-      },
-      "first_seen": "2026-11-21",
-      "is_new": false
-    },
-    {
       "key": "RIVBEACH|addr|3501 broadway",
       "type": "address",
       "title": "Resolution No. 2026-23 Approving Commercial Sublease Agreement with Funky Cafe for 3501 Broadway, Suite B",
@@ -4326,6 +4178,256 @@
       "is_new": false
     },
     {
+      "key": "MANALAPAN|addr|2000 s ocean blvd",
+      "type": "address",
+      "title": "Variances Sought for Lot Expansion, Tunnels, and Setback at 2000 S. Ocean Blvd.",
+      "address": "2000 S. Ocean Blvd.",
+      "munis": [
+        "MANALAPAN"
+      ],
+      "muni_names": "Town of Manalapan",
+      "body": "Town Commission Meeting",
+      "kind": "variance",
+      "kind_label": "Variance",
+      "group": "zoning",
+      "signals": [
+        {
+          "id": "kind",
+          "label": "Variance",
+          "tone": "info"
+        },
+        {
+          "id": "repeat",
+          "label": "On 2 agendas",
+          "tone": "info"
+        },
+        {
+          "id": "wording_changed",
+          "label": "Agenda wording changed",
+          "tone": "warn"
+        }
+      ],
+      "hypothesis": false,
+      "hypothesis_text": null,
+      "hook": "Florida Realty LLC seeks several variances to expand a non-conforming lot, add a fourth pedestrian tunnel with an access ramp, and reduce side setbacks for an engineering building. On agendas 2 times since Jun 23. The agenda wording differs between Jun 23 and Jul 14. Compare the two entries.",
+      "evidence": {
+        "quote": "Variance-VAR-26-04 \u2013 2000 S. Ocean Blvd., Florida Realty LLC seeks the Town Commission\u2019s approval for several variances.",
+        "page": 1,
+        "verified": true,
+        "date": "2026-07-14",
+        "link": "https://manalapan.org/wp-content/uploads/2026/07/2026_0714-Agenda.pdf"
+      },
+      "timeline": [
+        {
+          "date": "2026-06-23",
+          "body": "Town Commission Meeting",
+          "action": "Quasi-Judicial Hearing",
+          "summary": "Florida Realty, LLC is requesting a variance to expand and improve the Tennis Building with the addition of a second story, notwithstanding restrictions on enlarging nonconforming structures.",
+          "link": "https://manalapan.org/wp-content/uploads/2026/05/2026_0623-Agenda.pdf",
+          "addresses": [
+            "2000 South Ocean Boulevard"
+          ]
+        },
+        {
+          "date": "2026-07-14",
+          "body": "Town Commission Meeting",
+          "action": "approve",
+          "summary": "Florida Realty LLC seeks several variances to expand a non-conforming lot, add a fourth pedestrian tunnel with an access ramp, and reduce side setbacks for an engineering building.",
+          "link": "https://manalapan.org/wp-content/uploads/2026/07/2026_0714-Agenda.pdf",
+          "addresses": [
+            "2000 S. Ocean Blvd."
+          ]
+        }
+      ],
+      "appearance_count": 2,
+      "first_date": "2026-06-23",
+      "latest_date": "2026-07-14",
+      "next_date": null,
+      "next_body_meeting": {
+        "date": "2026-12-08",
+        "title": "Town Commission Meeting",
+        "link": "https://manalapan.org/agenda-minutes/"
+      },
+      "entities": [
+        {
+          "name": "Florida Realty, LLC",
+          "role": "applicant"
+        },
+        {
+          "name": "Florida Realty LLC",
+          "role": "applicant"
+        }
+      ],
+      "amount": null,
+      "questions": [
+        "What changed between the Jun 23 and Jul 14 versions of this item?",
+        "What exactly is being waived, and what did staff recommend?",
+        "Who is the applicant and what do they plan to build or change?",
+        "Have there been code or permit issues at this address?"
+      ],
+      "score": 40,
+      "web": {
+        "checked": false,
+        "mentions": []
+      },
+      "first_seen": "2026-12-01",
+      "is_new": true
+    },
+    {
+      "key": "MANALAPAN|case|ORDINANCE401",
+      "type": "address",
+      "title": "Second Reading for Ordinance Amending Zoning Map and District Classifications",
+      "address": "Ordinance #401",
+      "munis": [
+        "MANALAPAN"
+      ],
+      "muni_names": "Town of Manalapan",
+      "body": "Town Commission Meeting",
+      "kind": "rezoning",
+      "kind_label": "Rezoning",
+      "group": "zoning",
+      "signals": [
+        {
+          "id": "kind",
+          "label": "Rezoning",
+          "tone": "warn"
+        },
+        {
+          "id": "repeat",
+          "label": "On 2 agendas",
+          "tone": "info"
+        }
+      ],
+      "hypothesis": false,
+      "hypothesis_text": null,
+      "hook": "The Commission will hold a second reading on an ordinance combining R1-F and portions of R3-A zoning districts into R1-D and eliminating metes and bounds descriptions. On agendas 2 times since Jun 23.",
+      "evidence": {
+        "quote": "PH 1 - Ordinance #401 \u2013 AN ORDINANCE OF THE TOWN COMMISSION OF THE TOWN OF MANALAPAN, FLORIDA, AMENDING THE MANALAPAN CODE OF ORDINANCES AT CHAPTER 151. ZONING.",
+        "page": 2,
+        "verified": true,
+        "date": "2026-07-14",
+        "link": "https://manalapan.org/wp-content/uploads/2026/07/2026_0714-Agenda.pdf"
+      },
+      "timeline": [
+        {
+          "date": "2026-06-23",
+          "body": "Town Commission Meeting",
+          "action": "First Reading",
+          "summary": "This ordinance amends Chapter 151 Zoning to provide a revised and amended official zoning map that combines zoning district R1-F and portions of R3-A into zoning district R1-D, while eliminating metes and bounds descriptions.",
+          "link": "https://manalapan.org/wp-content/uploads/2026/05/2026_0623-Agenda.pdf",
+          "addresses": []
+        },
+        {
+          "date": "2026-07-14",
+          "body": "Town Commission Meeting",
+          "action": "second reading",
+          "summary": "The Commission will hold a second reading on an ordinance combining R1-F and portions of R3-A zoning districts into R1-D and eliminating metes and bounds descriptions.",
+          "link": "https://manalapan.org/wp-content/uploads/2026/07/2026_0714-Agenda.pdf",
+          "addresses": []
+        }
+      ],
+      "appearance_count": 2,
+      "first_date": "2026-06-23",
+      "latest_date": "2026-07-14",
+      "next_date": null,
+      "next_body_meeting": {
+        "date": "2026-12-08",
+        "title": "Town Commission Meeting",
+        "link": "https://manalapan.org/agenda-minutes/"
+      },
+      "entities": [],
+      "amount": null,
+      "questions": [
+        "What can be built under the new zoning that cannot be built now?",
+        "Who owns the land and who is the applicant?",
+        "What did staff and neighbors say?"
+      ],
+      "score": 40,
+      "web": {
+        "checked": false,
+        "mentions": []
+      },
+      "first_seen": "2026-12-01",
+      "is_new": true
+    },
+    {
+      "key": "MANALAPAN|case|ORDINANCE403",
+      "type": "address",
+      "title": "Second Reading to Adopt Newly Revised Official Zoning and Waterway Map",
+      "address": "Ordinance #403",
+      "munis": [
+        "MANALAPAN"
+      ],
+      "muni_names": "Town of Manalapan",
+      "body": "Town Commission Meeting",
+      "kind": "rezoning",
+      "kind_label": "Rezoning",
+      "group": "zoning",
+      "signals": [
+        {
+          "id": "kind",
+          "label": "Rezoning",
+          "tone": "warn"
+        },
+        {
+          "id": "repeat",
+          "label": "On 2 agendas",
+          "tone": "info"
+        }
+      ],
+      "hypothesis": false,
+      "hypothesis_text": null,
+      "hook": "A second reading for an ordinance adopting a revised official zoning map reflecting R1-D rezonings and a new map for waterway zones. On agendas 2 times since Jun 23.",
+      "evidence": {
+        "quote": "PH 3 \u2013 Ordinance #403 - AN ORDINANCE OF THE TOWN COMMISSION OF THE TOWN OF MANALAPAN, FLORIDA, ADOPTING A NEWLY REVISED AND AMENDED OFFICIAL ZONING MAP",
+        "page": 3,
+        "verified": true,
+        "date": "2026-07-14",
+        "link": "https://manalapan.org/wp-content/uploads/2026/07/2026_0714-Agenda.pdf"
+      },
+      "timeline": [
+        {
+          "date": "2026-06-23",
+          "body": "Town Commission Meeting",
+          "action": "First Reading",
+          "summary": "This ordinance adopts a newly revised and amended official zoning map re-zoning R1-F and R3-A properties west of Lands End Road into R1-D, alongside a new map for waterway zones in conjunction with Ordinance 402.",
+          "link": "https://manalapan.org/wp-content/uploads/2026/05/2026_0623-Agenda.pdf",
+          "addresses": []
+        },
+        {
+          "date": "2026-07-14",
+          "body": "Town Commission Meeting",
+          "action": "second reading",
+          "summary": "A second reading for an ordinance adopting a revised official zoning map reflecting R1-D rezonings and a new map for waterway zones.",
+          "link": "https://manalapan.org/wp-content/uploads/2026/07/2026_0714-Agenda.pdf",
+          "addresses": []
+        }
+      ],
+      "appearance_count": 2,
+      "first_date": "2026-06-23",
+      "latest_date": "2026-07-14",
+      "next_date": null,
+      "next_body_meeting": {
+        "date": "2026-12-08",
+        "title": "Town Commission Meeting",
+        "link": "https://manalapan.org/agenda-minutes/"
+      },
+      "entities": [],
+      "amount": null,
+      "questions": [
+        "What can be built under the new zoning that cannot be built now?",
+        "Who owns the land and who is the applicant?",
+        "What did staff and neighbors say?"
+      ],
+      "score": 40,
+      "web": {
+        "checked": false,
+        "mentions": []
+      },
+      "first_seen": "2026-12-01",
+      "is_new": true
+    },
+    {
       "key": "DELRAY|case|ORDINANCENO3326",
       "type": "address",
       "title": "Ordinance amending administrative provisions for townhouses and city approvals",
@@ -4395,156 +4497,6 @@
         "Who is the developer, and what is the unit count or square footage?",
         "What conditions were attached to the approval?",
         "What do the traffic and drainage reviews say?"
-      ],
-      "score": 40,
-      "web": {
-        "checked": false,
-        "mentions": []
-      },
-      "first_seen": "2026-11-21",
-      "is_new": false
-    },
-    {
-      "key": "JUIC|addr|74 lighthouse dr",
-      "type": "address",
-      "title": "Design review for a proposed two-story residence with an outdoor pool at 74 Lighthouse Drive",
-      "address": "74 Lighthouse Drive",
-      "munis": [
-        "JUIC"
-      ],
-      "muni_names": "Town of Jupiter Inlet Colony",
-      "body": "Town Commission Meeting",
-      "kind": "design_review",
-      "kind_label": "Design review",
-      "group": "development",
-      "signals": [
-        {
-          "id": "kind",
-          "label": "Design review",
-          "tone": "info"
-        },
-        {
-          "id": "repeat",
-          "label": "On 4 agendas",
-          "tone": "warn"
-        }
-      ],
-      "hypothesis": false,
-      "hypothesis_text": null,
-      "hook": "The Building and Zoning Committee reviewed a design review application for a proposed 4,851 square foot two-story residence with an outdoor pool, landscaping, hardscaping, and drainage plan at 74 Lighthouse Drive. On agendas 4 times since May 11.",
-      "evidence": {
-        "quote": "74 Lighthouse Drive: Design Review for a proposed 4,851 square footage two-story residence with an outdoor pool.",
-        "page": 1,
-        "verified": true,
-        "date": "2026-07-21",
-        "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_07212026-54"
-      },
-      "timeline": [
-        {
-          "date": "2026-05-11",
-          "body": "Regular Town Commission Meeting",
-          "action": "approve",
-          "summary": "The Building & Zoning Committee is scheduled to review a new single-family residence.",
-          "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_05112026-48",
-          "addresses": [
-            "74 Lighthouse Drive"
-          ]
-        },
-        {
-          "date": "2026-06-16",
-          "body": "Regular Town Commission Meeting",
-          "action": "review",
-          "summary": "The Building & Zoning Committee is scheduled to review a new single-family residence proposed at 74 Lighthouse Drive.",
-          "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_06162026-50",
-          "addresses": [
-            "74 Lighthouse Drive"
-          ]
-        },
-        {
-          "date": "2026-06-18",
-          "body": "Town Commission Meeting",
-          "action": "approve",
-          "summary": "An impact review was submitted for a proposed 4,851 square foot two-story single-family residence featuring an outdoor swimming pool, landscaping, hardscaping, and a drainage plan.",
-          "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_06182026-52",
-          "addresses": [
-            "74 Lighthouse Drive"
-          ]
-        },
-        {
-          "date": "2026-07-21",
-          "body": "Town Commission Meeting",
-          "action": "approve",
-          "summary": "The Building and Zoning Committee reviewed a design review application for a proposed 4,851 square foot two-story residence with an outdoor pool, landscaping, hardscaping, and drainage plan at 74 Lighthouse Drive.",
-          "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_07212026-54",
-          "addresses": [
-            "74 Lighthouse Drive"
-          ]
-        }
-      ],
-      "appearance_count": 4,
-      "first_date": "2026-05-11",
-      "latest_date": "2026-07-21",
-      "next_date": null,
-      "next_body_meeting": null,
-      "entities": [
-        {
-          "name": "Andre M. Webster",
-          "role": "engineer"
-        },
-        {
-          "name": "Bert King",
-          "role": "engineer"
-        },
-        {
-          "name": "Lauren Freeman",
-          "role": "architect"
-        },
-        {
-          "name": "Dustin",
-          "role": "architect"
-        },
-        {
-          "name": "Melhorn Construction",
-          "role": "contractor"
-        },
-        {
-          "name": "Nelo Freijomel",
-          "role": "contractor"
-        },
-        {
-          "name": "Bert",
-          "role": "engineer"
-        },
-        {
-          "name": "Kimley Horn",
-          "role": "engineer"
-        },
-        {
-          "name": "Matt Tollision",
-          "role": "architect"
-        },
-        {
-          "name": "Melhorn Architecture, LLC",
-          "role": "architect"
-        },
-        {
-          "name": "Environment Design Group",
-          "role": "architect"
-        },
-        {
-          "name": "Civil Engineering Consulting, Inc.",
-          "role": "engineer"
-        },
-        {
-          "name": "Wallace Land Surveying, LLC",
-          "role": "contractor"
-        }
-      ],
-      "amount": null,
-      "questions": [
-        "Who is the owner or applicant?",
-        "Is an existing structure being replaced?",
-        "Why has this needed more than one review?"
       ],
       "score": 40,
       "web": {
@@ -5191,150 +5143,6 @@
       "is_new": false
     },
     {
-      "key": "JUNOBEACH|case|ORDINANCE798",
-      "type": "address",
-      "title": "First reading of comprehensive development plan amendment for water facilities supply work plan",
-      "address": "Ordinance 798",
-      "munis": [
-        "JUNOBEACH"
-      ],
-      "muni_names": "Town of Juno Beach",
-      "body": "Town Council Regular Meeting",
-      "kind": "comp_plan_amendment",
-      "kind_label": "Comp plan change",
-      "group": "zoning",
-      "signals": [
-        {
-          "id": "kind",
-          "label": "Comp plan change",
-          "tone": "warn"
-        },
-        {
-          "id": "repeat",
-          "label": "On 2 agendas",
-          "tone": "info"
-        }
-      ],
-      "hypothesis": false,
-      "hypothesis_text": null,
-      "hook": "The council will hear the first reading of Ordinance 798, amending the Comprehensive Development Plan's Infrastructure Element to update its ten-year water facilities supply work plan. On agendas 2 times since May 4.",
-      "evidence": {
-        "quote": "12. Ordinance 798 - Amendment to the Town of Juno Beach Comprehensive Development Plan, Infrastructure Element, to update and implement its ten (10)-year Water Facilities Supply Work Plan (First Reading)",
-        "page": 2,
-        "verified": true,
-        "date": "2026-05-20",
-        "link": "https://mccmeetings.blob.core.usgovcloudapi.net/jnobeachfl-pubu/MEET-Agenda-d05f697ec54b4f3b9f9f772307d95fdb.pdf"
-      },
-      "timeline": [
-        {
-          "date": "2026-05-04",
-          "body": "Planning and Zoning Board",
-          "action": "approve",
-          "summary": "An amendment to the Town of Juno Beach Comprehensive Development Plan, Infrastructure Element, to update and implement its ten-year Water Facilities Supply Work Plan.",
-          "link": "https://mccmeetings.blob.core.usgovcloudapi.net/jnobeachfl-pubu/MEET-Agenda-d368fde14f6a475387e4911abb2b8ec8.pdf",
-          "addresses": []
-        },
-        {
-          "date": "2026-05-20",
-          "body": "Town Council Regular Meeting",
-          "action": "First Reading",
-          "summary": "The council will hear the first reading of Ordinance 798, amending the Comprehensive Development Plan's Infrastructure Element to update its ten-year water facilities supply work plan.",
-          "link": "https://mccmeetings.blob.core.usgovcloudapi.net/jnobeachfl-pubu/MEET-Agenda-d05f697ec54b4f3b9f9f772307d95fdb.pdf",
-          "addresses": []
-        }
-      ],
-      "appearance_count": 2,
-      "first_date": "2026-05-04",
-      "latest_date": "2026-05-20",
-      "next_date": null,
-      "next_body_meeting": {
-        "date": "2026-12-09",
-        "title": "Town Council Regular Meeting",
-        "link": "https://www.juno-beach.fl.us/1203/Agendas-Minutes"
-      },
-      "entities": [],
-      "amount": null,
-      "questions": [
-        "Which parcels does this affect and who owns them?",
-        "What density or use change does it allow?",
-        "Is a specific developer behind the request?"
-      ],
-      "score": 38,
-      "web": {
-        "checked": false,
-        "mentions": []
-      },
-      "first_seen": "2026-11-21",
-      "is_new": false
-    },
-    {
-      "key": "DELRAY|addr|25 sw 12th ave",
-      "type": "address",
-      "title": "Approval of Purchase and Sale Agreement for 25 SW 12th Avenue",
-      "address": "25 SW 12th Avenue",
-      "munis": [
-        "DELRAY"
-      ],
-      "muni_names": "City of Delray Beach",
-      "body": "Community Redevelopment Agency",
-      "kind": "land_transaction",
-      "kind_label": "Land deal",
-      "group": "land",
-      "signals": [
-        {
-          "id": "kind",
-          "label": "Land deal",
-          "tone": "warn"
-        },
-        {
-          "id": "amount",
-          "label": "$350K",
-          "tone": "info"
-        }
-      ],
-      "hypothesis": false,
-      "hypothesis_text": null,
-      "hook": "Resolution No. 2026-05 proposes the approval of a purchase and sale agreement for the property located at 25 SW 12th Avenue for $350,000.",
-      "evidence": {
-        "quote": "RESOLUTION NO. 2026-05 - APPROVAL OF PURCHASE AND SALE AGREEMENT FOR 25 SW 12th AVENUE FOR $350,000",
-        "page": null,
-        "verified": true,
-        "date": "2026-05-26",
-        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4641&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
-      },
-      "timeline": [
-        {
-          "date": "2026-05-26",
-          "body": "Community Redevelopment Agency",
-          "action": "approve",
-          "summary": "Resolution No. 2026-05 proposes the approval of a purchase and sale agreement for the property located at 25 SW 12th Avenue for $350,000.",
-          "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4641&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314",
-          "addresses": [
-            "25 SW 12th Avenue"
-          ]
-        }
-      ],
-      "appearance_count": 1,
-      "first_date": "2026-05-26",
-      "latest_date": "2026-05-26",
-      "next_date": null,
-      "next_body_meeting": null,
-      "entities": [],
-      "amount": 350000,
-      "questions": [
-        "Who is buying or leasing, and at what price?",
-        "Was the property appraised or competitively offered?",
-        "Who owned it before and what was it last sold for?"
-      ],
-      "score": 38,
-      "web": {
-        "checked": false,
-        "mentions": []
-      },
-      "first_seen": "2026-11-21",
-      "is_new": false
-    },
-    {
       "key": "DELRAY|case|ORDINANCENO3426",
       "type": "address",
       "title": "Ordinance amending land development regulations and establishing new impact fees",
@@ -5575,114 +5383,15 @@
       "is_new": false
     },
     {
-      "key": "JUNOBEACH|addr|401 olympus dr",
+      "key": "RIVBEACH|case|RESOLUTIONNO202617",
       "type": "address",
-      "title": "Neighboring addresses handled together: 401 Olympus Drive and 403 Olympus Drive",
-      "address": "401 Olympus Drive and 403 Olympus Drive",
+      "title": "Restructure Fiscal Year 2027 Business Assistance Grant Programs and funding tiers",
+      "address": "Resolution No. 2026 - 17",
       "munis": [
-        "JUNOBEACH"
+        "RIVBEACH"
       ],
-      "muni_names": "Town of Juno Beach",
-      "body": "Planning and Zoning Board",
-      "kind": "design_review",
-      "kind_label": "Design review",
-      "group": "development",
-      "signals": [
-        {
-          "id": "kind",
-          "label": "Design review",
-          "tone": "info"
-        },
-        {
-          "id": "repeat",
-          "label": "On 3 agendas",
-          "tone": "warn"
-        },
-        {
-          "id": "adjacent",
-          "label": "Adjacent parcels",
-          "tone": "warn"
-        }
-      ],
-      "hypothesis": true,
-      "hypothesis_text": "Neighboring addresses handled together can mean one owner assembling lots. Check ownership before treating this as fact.",
-      "hook": "The Planning and Zoning Board will review an appearance application for 401 Olympus Drive. / The Planning and Zoning Board will review an appearance application for 403 Olympus Drive. On agendas 3 times since May 20. Handled together with neighboring addresses: 401 Olympus Drive, 403 Olympus Drive.",
-      "evidence": {
-        "quote": "2. Appearance Review \u2013 401 Olympus Drive",
-        "page": 2,
-        "verified": true,
-        "date": "2026-09-21",
-        "link": "https://mccmeetings.blob.core.usgovcloudapi.net/jnobeachfl-pubu/MEET-Agenda-58d973718c434d5eaff96b9b4932a669.pdf"
-      },
-      "timeline": [
-        {
-          "date": "2026-05-20",
-          "body": "Town Council Regular Meeting",
-          "action": "Petition",
-          "summary": "A petition for a DeMinimus Development and Simple Lot Split has been submitted for the property located at 401 Olympus Drive.",
-          "link": "https://mccmeetings.blob.core.usgovcloudapi.net/jnobeachfl-pubu/MEET-Agenda-d05f697ec54b4f3b9f9f772307d95fdb.pdf",
-          "addresses": [
-            "401 Olympus Drive"
-          ]
-        },
-        {
-          "date": "2026-08-03",
-          "body": "Planning and Zoning Board",
-          "action": "",
-          "summary": "An appearance review for 401 Olympus Drive is listed as a board action and discussion item. / An appearance review for 403 Olympus Drive is scheduled for board discussion and action.",
-          "link": "https://mccmeetings.blob.core.usgovcloudapi.net/jnobeachfl-pubu/MEET-Agenda-7f099edd13ce4fb181360ab7b32e3615.pdf",
-          "addresses": [
-            "401 Olympus Drive",
-            "403 Olympus Drive"
-          ]
-        },
-        {
-          "date": "2026-09-21",
-          "body": "Planning and Zoning Board",
-          "action": "Appearance Review",
-          "summary": "The Planning and Zoning Board will review an appearance application for 401 Olympus Drive. / The Planning and Zoning Board will review an appearance application for 403 Olympus Drive.",
-          "link": "https://mccmeetings.blob.core.usgovcloudapi.net/jnobeachfl-pubu/MEET-Agenda-58d973718c434d5eaff96b9b4932a669.pdf",
-          "addresses": [
-            "401 Olympus Drive",
-            "403 Olympus Drive"
-          ]
-        }
-      ],
-      "appearance_count": 3,
-      "first_date": "2026-05-20",
-      "latest_date": "2026-09-21",
-      "next_date": null,
-      "next_body_meeting": {
-        "date": "2026-12-07",
-        "title": "Planning and Zoning Board",
-        "link": "https://www.juno-beach.fl.us/1203/Agendas-Minutes"
-      },
-      "entities": [],
-      "amount": null,
-      "questions": [
-        "Do the neighboring parcels share an owner?",
-        "Who is the owner or applicant?",
-        "Is an existing structure being replaced?",
-        "Why has this needed more than one review?"
-      ],
-      "score": 38,
-      "web": {
-        "checked": false,
-        "mentions": []
-      },
-      "first_seen": "2026-11-29",
-      "is_new": false
-    },
-    {
-      "key": "DELRAY|addr|98 nw 5th ave",
-      "type": "address",
-      "title": "Approval of First Amendment to Site Development Funding Assistance Agreement for 98 NW 5th Avenue",
-      "address": "98 NW 5th Avenue, Suite 104",
-      "munis": [
-        "DELRAY"
-      ],
-      "muni_names": "City of Delray Beach",
-      "body": "Community Redevelopment Agency",
+      "muni_names": "City of Riviera Beach",
+      "body": "Event,Community Redevelopment Agency",
       "kind": "incentive_abatement",
       "kind_label": "Incentive or abatement",
       "group": "land",
@@ -5693,55 +5402,38 @@
           "tone": "warn"
         },
         {
-          "id": "repeat",
-          "label": "On 2 agendas",
+          "id": "amount",
+          "label": "$838K",
           "tone": "info"
         }
       ],
       "hypothesis": false,
       "hypothesis_text": null,
-      "hook": "Approval of the first amendment to the site development funding assistance agreement with Sun Up Skin, LLC. On agendas 2 times since May 26.",
+      "hook": "Request approval to restructure FY 2026-2027 Business Assistance Grant Programs, establishing commercial property improvement funding tiers and new grant types within an $838,000 budget.",
       "evidence": {
-        "quote": "APPROVAL OF THE FIRST AMENDMENT TO THE SITE DEVELOPMENT FUNDING ASSISTANCE AGREEMENT WITH SUN UP SKIN, LLC (98 NW 5TH AVENUE, SUITE 104)",
-        "page": null,
+        "quote": "Resolution No. 2026 - 17 Requesting the approval to restructure Fiscal Year 2026 - 2027 Business Assistance Grants Programs; establishing Commercial Property Improvement funding tiers",
+        "page": 5,
         "verified": true,
-        "date": "2026-09-24",
-        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4644&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
+        "date": "2026-10-14",
+        "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=755"
       },
       "timeline": [
         {
-          "date": "2026-05-26",
-          "body": "Community Redevelopment Agency",
+          "date": "2026-10-14",
+          "body": "Event,Community Redevelopment Agency",
           "action": "approve",
-          "summary": "Board action to approve a site development funding assistance agreement with Sun Up Skin, LLC for an amount not to exceed $71,097.51, subject to building permit approval.",
-          "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4641&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314",
-          "addresses": [
-            "98 NW 5th Avenue, Suite 104"
-          ]
-        },
-        {
-          "date": "2026-09-24",
-          "body": "Community Redevelopment Agency",
-          "action": "approve",
-          "summary": "Approval of the first amendment to the site development funding assistance agreement with Sun Up Skin, LLC.",
-          "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4644&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314",
-          "addresses": [
-            "98 NW 5th Avenue, Suite 104"
-          ]
+          "summary": "Request approval to restructure FY 2026-2027 Business Assistance Grant Programs, establishing commercial property improvement funding tiers and new grant types within an $838,000 budget.",
+          "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=755",
+          "addresses": []
         }
       ],
-      "appearance_count": 2,
-      "first_date": "2026-05-26",
-      "latest_date": "2026-09-24",
+      "appearance_count": 1,
+      "first_date": "2026-10-14",
+      "latest_date": "2026-10-14",
       "next_date": null,
       "next_body_meeting": null,
-      "entities": [
-        {
-          "name": "Sun Up Skin, LLC",
-          "role": "applicant"
-        }
-      ],
-      "amount": null,
+      "entities": [],
+      "amount": 838000,
       "questions": [
         "What is the dollar value of the incentive, and over how many years?",
         "What does the recipient have to deliver, and who checks?"
@@ -5751,8 +5443,195 @@
         "checked": false,
         "mentions": []
       },
-      "first_seen": "2026-11-29",
-      "is_new": false
+      "first_seen": "2026-12-01",
+      "is_new": true
+    },
+    {
+      "key": "DELRAY|addr|755 se 7th ave",
+      "type": "address",
+      "title": "Variance requested to allow off-street parking within the front setback",
+      "address": "755 SE 7th Avenue",
+      "munis": [
+        "DELRAY"
+      ],
+      "muni_names": "City of Delray Beach",
+      "body": "Board of Adjustment",
+      "kind": "variance",
+      "kind_label": "Variance",
+      "group": "zoning",
+      "signals": [
+        {
+          "id": "kind",
+          "label": "Variance",
+          "tone": "info"
+        },
+        {
+          "id": "repeat",
+          "label": "On 2 agendas",
+          "tone": "info"
+        },
+        {
+          "id": "tabled",
+          "label": "Tabled or continued",
+          "tone": "warn"
+        }
+      ],
+      "hypothesis": false,
+      "hypothesis_text": null,
+      "hook": "The Board of Adjustment will consider a variance from off-street parking regulations to allow a required parking space to be in the front setback due to converting part of an attached garage into habitable space. On agendas 2 times since Sep 3. It was tabled or continued at least once.",
+      "evidence": {
+        "quote": "755 SE 7th Avenue (PZ-000669-2026): Consideration of a variance request from Land Development Regulations (LDR) Section 4.6.9(C)(2)(a)",
+        "page": null,
+        "verified": true,
+        "date": "2026-11-05",
+        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4468&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
+      },
+      "timeline": [
+        {
+          "date": "2026-09-03",
+          "body": "Board of Adjustment",
+          "action": "continued",
+          "summary": "Consideration of a variance request to reduce minimum required off-street parking from two spaces to zero by converting the existing two-car garage to habitable floor area.",
+          "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4466&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314",
+          "addresses": [
+            "755 SE 7th Avenue"
+          ]
+        },
+        {
+          "date": "2026-11-05",
+          "body": "Board of Adjustment",
+          "action": "Consideration of a variance request",
+          "summary": "The Board of Adjustment will consider a variance from off-street parking regulations to allow a required parking space to be in the front setback due to converting part of an attached garage into habitable space.",
+          "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4468&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314",
+          "addresses": [
+            "755 SE 7th Avenue"
+          ]
+        }
+      ],
+      "appearance_count": 2,
+      "first_date": "2026-09-03",
+      "latest_date": "2026-11-05",
+      "next_date": null,
+      "next_body_meeting": {
+        "date": "2026-12-03",
+        "title": "Board of Adjustment",
+        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4469&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
+      },
+      "entities": [
+        {
+          "name": "Chimino Anthony D. Trust",
+          "role": "owner"
+        },
+        {
+          "name": "Smith Elizabeth R. Trust",
+          "role": "owner"
+        },
+        {
+          "name": "Andres Torres",
+          "role": "applicant"
+        },
+        {
+          "name": "Cesar Torres Construction, LLC",
+          "role": "contractor"
+        }
+      ],
+      "amount": null,
+      "questions": [
+        "Why was the item tabled or continued?",
+        "What exactly is being waived, and what did staff recommend?",
+        "Who is the applicant and what do they plan to build or change?",
+        "Have there been code or permit issues at this address?"
+      ],
+      "score": 38,
+      "web": {
+        "checked": false,
+        "mentions": []
+      },
+      "first_seen": "2026-12-01",
+      "is_new": true
+    },
+    {
+      "key": "DELRAY|addr|219 nw 12th st",
+      "type": "address",
+      "title": "Approve land development regulations waiver for floor area ratio and upper floor area at 219 Northwest 12th Street",
+      "address": "219 Northwest 12th Street",
+      "munis": [
+        "DELRAY"
+      ],
+      "muni_names": "City of Delray Beach",
+      "body": "City Commission",
+      "kind": "variance",
+      "kind_label": "Variance",
+      "group": "zoning",
+      "signals": [
+        {
+          "id": "kind",
+          "label": "Variance",
+          "tone": "info"
+        },
+        {
+          "id": "repeat",
+          "label": "On 2 agendas",
+          "tone": "info"
+        },
+        {
+          "id": "tabled",
+          "label": "Tabled or continued",
+          "tone": "warn"
+        }
+      ],
+      "hypothesis": false,
+      "hypothesis_text": null,
+      "hook": "Resolution No. 153-26 approves waivers to the land development regulations to allow a floor area ratio of 0.41 and upper floor area at 102 percent. On agendas 2 times since Nov 2. It was tabled or continued at least once.",
+      "evidence": {
+        "quote": "RESOLUTION NO. 153-26: A RESOLUTION OF THE CITY COMMISSION OF THE CITY OF DELRAY BEACH, FLORIDA, APPROVING A WAIVER TO SECTION 4.4.3(F)(2)(B)",
+        "page": null,
+        "verified": true,
+        "date": "2026-11-17",
+        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4632&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
+      },
+      "timeline": [
+        {
+          "date": "2026-11-02",
+          "body": "City Commission",
+          "action": "table",
+          "summary": "A resolution approving a waiver to allow a floor area ratio of 0.41 and an upper floor area of 102 percent at 219 Northwest 12th Street was tabled.",
+          "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4631&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314",
+          "addresses": [
+            "219 Northwest 12th Street"
+          ]
+        },
+        {
+          "date": "2026-11-17",
+          "body": "City Commission",
+          "action": "approve",
+          "summary": "Resolution No. 153-26 approves waivers to the land development regulations to allow a floor area ratio of 0.41 and upper floor area at 102 percent.",
+          "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4632&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314",
+          "addresses": [
+            "219 Northwest 12th Street"
+          ]
+        }
+      ],
+      "appearance_count": 2,
+      "first_date": "2026-11-02",
+      "latest_date": "2026-11-17",
+      "next_date": null,
+      "next_body_meeting": null,
+      "entities": [],
+      "amount": null,
+      "questions": [
+        "Why was the item tabled or continued?",
+        "What exactly is being waived, and what did staff recommend?",
+        "Who is the applicant and what do they plan to build or change?",
+        "Have there been code or permit issues at this address?"
+      ],
+      "score": 38,
+      "web": {
+        "checked": false,
+        "mentions": []
+      },
+      "first_seen": "2026-12-01",
+      "is_new": true
     }
   ]
 }

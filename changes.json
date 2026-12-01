@@ -2,51 +2,6 @@
   {
     "muni_short": "BOYNTON",
     "muni_full": "City of Boynton Beach",
-    "title": "City Commission Meeting October 20, 2026 100 E. Ocean Avenue Event Details",
-    "date": "2026-10-20",
-    "type": "added",
-    "time": "6:00 PM",
-    "detected_at": "2026-10-17T03:25:33.622520+00:00"
-  },
-  {
-    "muni_short": "RIVBEACH",
-    "muni_full": "City of Riviera Beach",
-    "title": "City Council",
-    "date": "2026-10-21",
-    "type": "added",
-    "time": "5:30 PM",
-    "detected_at": "2026-10-17T03:25:33.622520+00:00"
-  },
-  {
-    "muni_short": "NPB",
-    "muni_full": "Village of North Palm Beach",
-    "title": "Village Council Meeting",
-    "date": "2026-10-22",
-    "type": "added",
-    "time": "6:00 PM",
-    "detected_at": "2026-10-17T03:25:33.622520+00:00"
-  },
-  {
-    "muni_short": "WELL",
-    "muni_full": "Village of Wellington",
-    "title": "Wellington Council Agenda Review Meeting",
-    "date": "2026-10-08",
-    "time": "4:30 PM",
-    "type": "removed",
-    "detected_at": "2026-10-17T03:25:33.622520+00:00"
-  },
-  {
-    "muni_short": "WELL",
-    "muni_full": "Village of Wellington",
-    "title": "Wellington Village Council Meeting",
-    "date": "2026-10-13",
-    "time": "6:30 PM",
-    "type": "removed",
-    "detected_at": "2026-10-17T03:25:33.622520+00:00"
-  },
-  {
-    "muni_short": "BOYNTON",
-    "muni_full": "City of Boynton Beach",
     "title": "CRA Advisory Board Meeting October 21, 2026 100 E. Ocean Avenue Event Details",
     "date": "2026-10-21",
     "type": "added",
@@ -2929,5 +2884,677 @@
     "time": "7:00 PM",
     "type": "removed",
     "detected_at": "2026-11-30T06:49:04.390970+00:00"
+  },
+  {
+    "muni_short": "WPB",
+    "muni_full": "City of West Palm Beach",
+    "title": "Planning Board",
+    "date": "2027-01-19",
+    "type": "added",
+    "time": "6:00 PM",
+    "detected_at": "2026-12-01T14:52:04.133289+00:00"
+  },
+  {
+    "muni_short": "WPB",
+    "muni_full": "City of West Palm Beach",
+    "title": "Plans & Plats Review Committee",
+    "date": "2026-12-10",
+    "type": "modified",
+    "time": "01:00 PM",
+    "fields_changed": {
+      "has_agenda": {
+        "old": false,
+        "new": true
+      }
+    },
+    "detected_at": "2026-12-01T14:52:04.133289+00:00"
+  },
+  {
+    "muni_short": "PBC",
+    "muni_full": "Palm Beach County",
+    "title": "Zoning Commission",
+    "date": "2027-01-07",
+    "type": "added",
+    "time": "9:00 AM",
+    "detected_at": "2026-12-01T14:52:04.133289+00:00"
+  },
+  {
+    "muni_short": "PBC",
+    "muni_full": "Palm Beach County",
+    "title": "Planning Commission Public Hearing",
+    "date": "2027-01-08",
+    "type": "added",
+    "time": "9:00 AM",
+    "detected_at": "2026-12-01T14:52:04.133289+00:00"
+  },
+  {
+    "muni_short": "PBC",
+    "muni_full": "Palm Beach County",
+    "title": "BCC Zoning Hearing",
+    "date": "2027-01-28",
+    "type": "added",
+    "time": "9:30 AM",
+    "detected_at": "2026-12-01T14:52:04.133289+00:00"
+  },
+  {
+    "muni_short": "BOCA",
+    "muni_full": "City of Boca Raton",
+    "title": "Planning and Zoning Board",
+    "date": "2027-01-07",
+    "type": "added",
+    "time": "6:00 PM",
+    "detected_at": "2026-12-01T14:52:04.133289+00:00"
+  },
+  {
+    "muni_short": "BOCA",
+    "muni_full": "City of Boca Raton",
+    "title": "Boca Raton Airport Authority",
+    "date": "2027-01-20",
+    "type": "added",
+    "time": "5:00 PM",
+    "detected_at": "2026-12-01T14:52:04.133289+00:00"
+  },
+  {
+    "muni_short": "BOCA",
+    "muni_full": "City of Boca Raton",
+    "title": "Planning and Zoning Board",
+    "date": "2027-01-21",
+    "type": "added",
+    "time": "6:00 PM",
+    "detected_at": "2026-12-01T14:52:04.133289+00:00"
+  },
+  {
+    "muni_short": "BOYNTON",
+    "muni_full": "City of Boynton Beach",
+    "title": "Joint City Commission and Community Redevelopment Agency Budget Workshop",
+    "date": "2027-01-23",
+    "type": "added",
+    "time": "9:00 AM",
+    "detected_at": "2026-12-01T14:52:04.133289+00:00"
+  },
+  {
+    "muni_short": "BOYNTON",
+    "muni_full": "City of Boynton Beach",
+    "title": "City Commission Agenda Review Workshop",
+    "date": "2027-01-14",
+    "type": "added",
+    "time": "6:00 PM",
+    "detected_at": "2026-12-01T14:52:04.133289+00:00"
+  },
+  {
+    "muni_short": "BOYNTON",
+    "muni_full": "City of Boynton Beach",
+    "title": "Boynton Beach Community Redevelopment Agency Board Meeting",
+    "date": "2027-01-19",
+    "type": "added",
+    "time": "6:00 PM",
+    "detected_at": "2026-12-01T14:52:04.133289+00:00"
+  },
+  {
+    "muni_short": "BOYNTON",
+    "muni_full": "City of Boynton Beach",
+    "title": "City Commission Meeting",
+    "date": "2027-01-19",
+    "type": "added",
+    "time": "6:00 PM",
+    "detected_at": "2026-12-01T14:52:04.133289+00:00"
+  },
+  {
+    "muni_short": "BOYNTON",
+    "muni_full": "City of Boynton Beach",
+    "title": "City Commission Agenda Review Workshop",
+    "date": "2027-01-28",
+    "type": "added",
+    "time": "6:00 PM",
+    "detected_at": "2026-12-01T14:52:04.133289+00:00"
+  },
+  {
+    "muni_short": "PBG",
+    "muni_full": "City of Palm Beach Gardens",
+    "title": "City Council Meeting",
+    "date": "2027-01-14",
+    "type": "added",
+    "time": "6:00 PM",
+    "detected_at": "2026-12-01T14:52:04.133289+00:00"
+  },
+  {
+    "muni_short": "WELL",
+    "muni_full": "Village of Wellington",
+    "title": "Wellington Council Agenda Review Meeting",
+    "date": "2026-12-07",
+    "type": "added",
+    "time": "4:00 PM",
+    "detected_at": "2026-12-01T14:52:04.133289+00:00"
+  },
+  {
+    "muni_short": "WELL",
+    "muni_full": "Village of Wellington",
+    "title": "Wellington Village Council Meeting",
+    "date": "2026-12-08",
+    "type": "added",
+    "time": "6:30 PM",
+    "detected_at": "2026-12-01T14:52:04.133289+00:00"
+  },
+  {
+    "muni_short": "PALMBEACH",
+    "muni_full": "Town of Palm Beach",
+    "title": "Planning and Zoning Commission Meeting",
+    "date": "2027-01-05",
+    "type": "added",
+    "time": "9:30 AM",
+    "detected_at": "2026-12-01T14:52:04.133289+00:00"
+  },
+  {
+    "muni_short": "PALMBEACH",
+    "muni_full": "Town of Palm Beach",
+    "title": "Town Council Regular Meeting",
+    "date": "2027-01-12",
+    "type": "added",
+    "time": "9:30 AM",
+    "detected_at": "2026-12-01T14:52:04.133289+00:00"
+  },
+  {
+    "muni_short": "PALMBEACH",
+    "muni_full": "Town of Palm Beach",
+    "title": "Local Planning Agency (LPA)",
+    "date": "2027-01-13",
+    "type": "added",
+    "time": "9:30 AM",
+    "detected_at": "2026-12-01T14:52:04.133289+00:00"
+  },
+  {
+    "muni_short": "PALMBEACH",
+    "muni_full": "Town of Palm Beach",
+    "title": "Town Council Development Review Meeting",
+    "date": "2027-01-13",
+    "type": "added",
+    "time": "9:30 AM",
+    "detected_at": "2026-12-01T14:52:04.133289+00:00"
+  },
+  {
+    "muni_short": "JUP",
+    "muni_full": "Town of Jupiter",
+    "title": "Town Council Regular Meeting",
+    "date": "2026-12-01",
+    "type": "added",
+    "time": "7:00 PM",
+    "detected_at": "2026-12-01T14:52:04.133289+00:00"
+  },
+  {
+    "muni_short": "JUP",
+    "muni_full": "Town of Jupiter",
+    "title": "Town Council Regular Meeting",
+    "date": "2026-12-15",
+    "type": "added",
+    "time": "7:00 PM",
+    "detected_at": "2026-12-01T14:52:04.133289+00:00"
+  },
+  {
+    "muni_short": "JUP",
+    "muni_full": "Town of Jupiter",
+    "title": "Town Council Regular Meeting",
+    "date": "2027-01-05",
+    "type": "added",
+    "time": "7:00 PM",
+    "detected_at": "2026-12-01T14:52:04.133289+00:00"
+  },
+  {
+    "muni_short": "JUP",
+    "muni_full": "Town of Jupiter",
+    "title": "Town Council Regular Meeting",
+    "date": "2027-01-19",
+    "type": "added",
+    "time": "7:00 PM",
+    "detected_at": "2026-12-01T14:52:04.133289+00:00"
+  },
+  {
+    "muni_short": "MANALAPAN",
+    "muni_full": "Town of Manalapan",
+    "title": "Special Town Commission Meeting",
+    "date": "2026-12-01",
+    "type": "added",
+    "time": "6:00 PM",
+    "detected_at": "2026-12-01T14:52:04.133289+00:00"
+  },
+  {
+    "muni_short": "MANALAPAN",
+    "muni_full": "Town of Manalapan",
+    "title": "Town Commission Meeting",
+    "date": "2026-12-08",
+    "type": "added",
+    "time": "6:00 PM",
+    "detected_at": "2026-12-01T14:52:04.133289+00:00"
+  },
+  {
+    "muni_short": "WPB",
+    "muni_full": "City of West Palm Beach",
+    "title": "City Commission Meeting",
+    "date": "2026-11-09",
+    "time": "05:00 PM",
+    "type": "removed",
+    "detected_at": "2026-12-01T14:52:04.133289+00:00"
+  },
+  {
+    "muni_short": "WPB",
+    "muni_full": "City of West Palm Beach",
+    "title": "City Commission Meeting",
+    "date": "2026-11-23",
+    "time": "05:00 PM",
+    "type": "removed",
+    "detected_at": "2026-12-01T14:52:04.133289+00:00"
+  },
+  {
+    "muni_short": "WPB",
+    "muni_full": "City of West Palm Beach",
+    "title": "Planning Board",
+    "date": "2026-11-17",
+    "time": "06:00 PM",
+    "type": "removed",
+    "detected_at": "2026-12-01T14:52:04.133289+00:00"
+  },
+  {
+    "muni_short": "WPB",
+    "muni_full": "City of West Palm Beach",
+    "title": "Plans & Plats Review Committee",
+    "date": "2026-11-12",
+    "time": "01:00 PM",
+    "type": "removed",
+    "detected_at": "2026-12-01T14:52:04.133289+00:00"
+  },
+  {
+    "muni_short": "PBC",
+    "muni_full": "Palm Beach County",
+    "title": "Board of County Commissioners Meeting",
+    "date": "2026-11-17",
+    "time": "9:30 AM",
+    "type": "removed",
+    "detected_at": "2026-12-01T14:52:04.133289+00:00"
+  },
+  {
+    "muni_short": "PBC",
+    "muni_full": "Palm Beach County",
+    "title": "Board of County Commissioners Meeting",
+    "date": "2026-11-10",
+    "time": "9:30 AM",
+    "type": "removed",
+    "detected_at": "2026-12-01T14:52:04.133289+00:00"
+  },
+  {
+    "muni_short": "PBC",
+    "muni_full": "Palm Beach County",
+    "title": "BCC Comp Plan Public Hearing",
+    "date": "2026-11-04",
+    "time": "9:30 AM",
+    "type": "removed",
+    "detected_at": "2026-12-01T14:52:04.133289+00:00"
+  },
+  {
+    "muni_short": "PBC",
+    "muni_full": "Palm Beach County",
+    "title": "Zoning Commission",
+    "date": "2026-11-05",
+    "time": "9:00 AM",
+    "type": "removed",
+    "detected_at": "2026-12-01T14:52:04.133289+00:00"
+  },
+  {
+    "muni_short": "PBC",
+    "muni_full": "Palm Beach County",
+    "title": "CANCELLED - Planning Commission Public Hearing",
+    "date": "2026-11-13",
+    "time": "9:00 AM",
+    "type": "removed",
+    "detected_at": "2026-12-01T14:52:04.133289+00:00"
+  },
+  {
+    "muni_short": "PBC",
+    "muni_full": "Palm Beach County",
+    "title": "BCC Zoning Hearing",
+    "date": "2026-11-16",
+    "time": "9:30 AM",
+    "type": "removed",
+    "detected_at": "2026-12-01T14:52:04.133289+00:00"
+  },
+  {
+    "muni_short": "PBC",
+    "muni_full": "Palm Beach County",
+    "title": "CANCELLED-BCC Zoning Hearing",
+    "date": "2026-11-26",
+    "time": "9:30 AM",
+    "type": "removed",
+    "detected_at": "2026-12-01T14:52:04.133289+00:00"
+  },
+  {
+    "muni_short": "BOCA",
+    "muni_full": "City of Boca Raton",
+    "title": "CANCELED - Planning & Zoning Board",
+    "date": "2026-11-05",
+    "time": "6:00 PM",
+    "type": "removed",
+    "detected_at": "2026-12-01T14:52:04.133289+00:00"
+  },
+  {
+    "muni_short": "BOCA",
+    "muni_full": "City of Boca Raton",
+    "title": "Community Redevelopment Agency/City Council Workshop",
+    "date": "2026-11-09",
+    "time": "1:30 PM",
+    "type": "removed",
+    "detected_at": "2026-12-01T14:52:04.133289+00:00"
+  },
+  {
+    "muni_short": "BOCA",
+    "muni_full": "City of Boca Raton",
+    "title": "City Council Regular Meeting",
+    "date": "2026-11-10",
+    "time": "6:00 PM",
+    "type": "removed",
+    "detected_at": "2026-12-01T14:52:04.133289+00:00"
+  },
+  {
+    "muni_short": "BOCA",
+    "muni_full": "City of Boca Raton",
+    "title": "Boca Raton Airport Authority",
+    "date": "2026-11-18",
+    "time": "5:00 PM",
+    "type": "removed",
+    "detected_at": "2026-12-01T14:52:04.133289+00:00"
+  },
+  {
+    "muni_short": "BOCA",
+    "muni_full": "City of Boca Raton",
+    "title": "Planning & Zoning Board",
+    "date": "2026-11-19",
+    "time": "6:00 PM",
+    "type": "removed",
+    "detected_at": "2026-12-01T14:52:04.133289+00:00"
+  },
+  {
+    "muni_short": "BOCA",
+    "muni_full": "City of Boca Raton",
+    "title": "Community Redevelopment Agency/City Council Workshop",
+    "date": "2026-11-23",
+    "time": "1:30 PM",
+    "type": "removed",
+    "detected_at": "2026-12-01T14:52:04.133289+00:00"
+  },
+  {
+    "muni_short": "BOCA",
+    "muni_full": "City of Boca Raton",
+    "title": "City Council Regular Meeting",
+    "date": "2026-11-24",
+    "time": "6:00 PM",
+    "type": "removed",
+    "detected_at": "2026-12-01T14:52:04.133289+00:00"
+  },
+  {
+    "muni_short": "BOYNTON",
+    "muni_full": "City of Boynton Beach",
+    "title": "City Commission Meeting",
+    "date": "2026-11-17",
+    "time": "6:00 PM",
+    "type": "removed",
+    "detected_at": "2026-12-01T14:52:04.133289+00:00"
+  },
+  {
+    "muni_short": "BOYNTON",
+    "muni_full": "City of Boynton Beach",
+    "title": "City Commission Meeting",
+    "date": "2026-11-05",
+    "time": "6:00 PM",
+    "type": "removed",
+    "detected_at": "2026-12-01T14:52:04.133289+00:00"
+  },
+  {
+    "muni_short": "BOYNTON",
+    "muni_full": "City of Boynton Beach",
+    "title": "Boynton Beach Community Redevelopment Agency (BBCRA) Board Monthly Meeting",
+    "date": "2026-11-10",
+    "time": "6:00 PM",
+    "type": "removed",
+    "detected_at": "2026-12-01T14:52:04.133289+00:00"
+  },
+  {
+    "muni_short": "BOYNTON",
+    "muni_full": "City of Boynton Beach",
+    "title": "CANCELED - City Commission Agenda Review Workshop",
+    "date": "2026-11-12",
+    "time": "6:00 PM",
+    "type": "removed",
+    "detected_at": "2026-12-01T14:52:04.133289+00:00"
+  },
+  {
+    "muni_short": "BOYNTON",
+    "muni_full": "City of Boynton Beach",
+    "title": "CRA Advisory Board Meeting",
+    "date": "2026-11-18",
+    "time": "6:00 PM",
+    "type": "removed",
+    "detected_at": "2026-12-01T14:52:04.133289+00:00"
+  },
+  {
+    "muni_short": "BOYNTON",
+    "muni_full": "City of Boynton Beach",
+    "title": "City Commission Agenda Review Workshop",
+    "date": "2026-11-24",
+    "time": "11:00 AM",
+    "type": "removed",
+    "detected_at": "2026-12-01T14:52:04.133289+00:00"
+  },
+  {
+    "muni_short": "DELRAY",
+    "muni_full": "City of Delray Beach",
+    "title": "Planning and Zoning Board",
+    "date": "2026-11-16",
+    "time": "5:01 PM",
+    "type": "removed",
+    "detected_at": "2026-12-01T14:52:04.133289+00:00"
+  },
+  {
+    "muni_short": "DELRAY",
+    "muni_full": "City of Delray Beach",
+    "title": "Board of Adjustment",
+    "date": "2026-11-05",
+    "time": "5:01 PM",
+    "type": "removed",
+    "detected_at": "2026-12-01T14:52:04.133289+00:00"
+  },
+  {
+    "muni_short": "DELRAY",
+    "muni_full": "City of Delray Beach",
+    "title": "City Commission",
+    "date": "2026-11-02",
+    "time": "3:30 PM",
+    "type": "removed",
+    "detected_at": "2026-12-01T14:52:04.133289+00:00"
+  },
+  {
+    "muni_short": "DELRAY",
+    "muni_full": "City of Delray Beach",
+    "title": "City Commission",
+    "date": "2026-11-17",
+    "time": "4:00 PM",
+    "type": "removed",
+    "detected_at": "2026-12-01T14:52:04.133289+00:00"
+  },
+  {
+    "muni_short": "DELRAY",
+    "muni_full": "City of Delray Beach",
+    "title": "Community Redevelopment Agency",
+    "date": "2026-11-18",
+    "time": "2:30 PM",
+    "type": "removed",
+    "detected_at": "2026-12-01T14:52:04.133289+00:00"
+  },
+  {
+    "muni_short": "PBG",
+    "muni_full": "City of Palm Beach Gardens",
+    "title": "City Council Meeting",
+    "date": "2026-11-05",
+    "time": "6:00 PM",
+    "type": "removed",
+    "detected_at": "2026-12-01T14:52:04.133289+00:00"
+  },
+  {
+    "muni_short": "WESTLAKE",
+    "muni_full": "City of Westlake",
+    "title": "City Council Regular Meeting",
+    "date": "2026-11-10",
+    "time": "6:00 PM",
+    "type": "removed",
+    "detected_at": "2026-12-01T14:52:04.133289+00:00"
+  },
+  {
+    "muni_short": "WESTLAKE",
+    "muni_full": "City of Westlake",
+    "title": "Local Planning Agency Meeting",
+    "date": "2026-11-10",
+    "time": "5:30 PM",
+    "type": "removed",
+    "detected_at": "2026-12-01T14:52:04.133289+00:00"
+  },
+  {
+    "muni_short": "WESTLAKE",
+    "muni_full": "City of Westlake",
+    "title": "Planning and Zoning Board Meeting",
+    "date": "2026-11-10",
+    "time": "5:00 PM",
+    "type": "removed",
+    "detected_at": "2026-12-01T14:52:04.133289+00:00"
+  },
+  {
+    "muni_short": "WESTLAKE",
+    "muni_full": "City of Westlake",
+    "title": "City Council Workshop",
+    "date": "2026-11-05",
+    "time": "4:00 PM",
+    "type": "removed",
+    "detected_at": "2026-12-01T14:52:04.133289+00:00"
+  },
+  {
+    "muni_short": "PALMBEACH",
+    "muni_full": "Town of Palm Beach",
+    "title": "Planning and Zoning Commission Meeting",
+    "date": "2026-11-03",
+    "time": "9:30 AM",
+    "type": "removed",
+    "detected_at": "2026-12-01T14:52:04.133289+00:00"
+  },
+  {
+    "muni_short": "PALMBEACH",
+    "muni_full": "Town of Palm Beach",
+    "title": "Town Council Regular Meeting",
+    "date": "2026-11-09",
+    "time": "9:30 AM",
+    "type": "removed",
+    "detected_at": "2026-12-01T14:52:04.133289+00:00"
+  },
+  {
+    "muni_short": "PALMBEACH",
+    "muni_full": "Town of Palm Beach",
+    "title": "Local Planning Agency (LPA)",
+    "date": "2026-11-10",
+    "time": "9:30 AM",
+    "type": "removed",
+    "detected_at": "2026-12-01T14:52:04.133289+00:00"
+  },
+  {
+    "muni_short": "PALMBEACH",
+    "muni_full": "Town of Palm Beach",
+    "title": "Town Council Development Review Meeting",
+    "date": "2026-11-10",
+    "time": "9:45 AM",
+    "type": "removed",
+    "detected_at": "2026-12-01T14:52:04.133289+00:00"
+  },
+  {
+    "muni_short": "RIVBEACH",
+    "muni_full": "City of Riviera Beach",
+    "title": "Event,Community Redevelopment Agency",
+    "date": "2026-11-23",
+    "time": "6:00 PM",
+    "type": "removed",
+    "detected_at": "2026-12-01T14:52:04.133289+00:00"
+  },
+  {
+    "muni_short": "RIVBEACH",
+    "muni_full": "City of Riviera Beach",
+    "title": "Event,Planning and Zoning Board Meeting",
+    "date": "2026-11-19",
+    "time": "6:30 PM",
+    "type": "removed",
+    "detected_at": "2026-12-01T14:52:04.133289+00:00"
+  },
+  {
+    "muni_short": "RIVBEACH",
+    "muni_full": "City of Riviera Beach",
+    "title": "Event,Emergency City Council Meeting",
+    "date": "2026-11-16",
+    "time": "6:00 PM",
+    "type": "removed",
+    "detected_at": "2026-12-01T14:52:04.133289+00:00"
+  },
+  {
+    "muni_short": "RIVBEACH",
+    "muni_full": "City of Riviera Beach",
+    "title": "Event,City Council",
+    "date": "2026-11-04",
+    "time": "6:00 PM",
+    "type": "removed",
+    "detected_at": "2026-12-01T14:52:04.133289+00:00"
+  },
+  {
+    "muni_short": "JUNOBEACH",
+    "muni_full": "Town of Juno Beach",
+    "title": "Town Council Regular Meeting",
+    "date": "2026-11-18",
+    "time": "5:30 PM",
+    "type": "removed",
+    "detected_at": "2026-12-01T14:52:04.133289+00:00"
+  },
+  {
+    "muni_short": "JUNOBEACH",
+    "muni_full": "Town of Juno Beach",
+    "title": "Planning and Zoning Board",
+    "date": "2026-11-16",
+    "time": "4:00 PM",
+    "type": "removed",
+    "detected_at": "2026-12-01T14:52:04.133289+00:00"
+  },
+  {
+    "muni_short": "JUIC",
+    "muni_full": "Town of Jupiter Inlet Colony",
+    "title": "Town Commission Meeting",
+    "date": "2026-11-09",
+    "time": "6:00 PM",
+    "type": "removed",
+    "detected_at": "2026-12-01T14:52:04.133289+00:00"
+  },
+  {
+    "muni_short": "JUIC",
+    "muni_full": "Town of Jupiter Inlet Colony",
+    "title": "Regular Town Commission Meeting",
+    "date": "2026-11-09",
+    "time": "6:00 PM",
+    "type": "removed",
+    "detected_at": "2026-12-01T14:52:04.133289+00:00"
+  },
+  {
+    "muni_short": "NPB",
+    "muni_full": "Village of North Palm Beach",
+    "title": "Village Council",
+    "date": "2026-11-05",
+    "time": "12:05 PM",
+    "type": "removed",
+    "detected_at": "2026-12-01T14:52:04.133289+00:00"
+  },
+  {
+    "muni_short": "NPB",
+    "muni_full": "Village of North Palm Beach",
+    "title": "Planning, Zoning, and Adjustment Board",
+    "date": "2026-11-04",
+    "time": "2:59 PM",
+    "type": "removed",
+    "detected_at": "2026-12-01T14:52:04.133289+00:00"
   }
 ]
