@@ -13272,6 +13272,206 @@
    "doc_hash": "0fdf7d3c40af1a7c",
    "analyzed_at": "2026-12-01",
    "items": []
+  },
+  "DELRAY|2026-12-08|city commission": {
+   "doc_hash": "05b3f05809a54f2c",
+   "analyzed_at": "2026-12-02",
+   "items": [
+    {
+     "headline": "Acceptance of right-of-way and utility easements for 354 SE 5th Townhomes",
+     "kind": "easement",
+     "address": "354 SE 5th Avenue",
+     "case_no": "26-1460",
+     "entities": [],
+     "amount": null,
+     "action": "approve",
+     "consent": false,
+     "summary": "Acceptance of a right-of-way dedication for the alley, a public access easement, and a utility easement for the 354 SE 5th Townhomes development.",
+     "evidence": {
+      "quote": "ACCEPTANCE OF A RIGHT-OF-WAY DEDICATION FOR THE ALLEY, A PUBLIC ACCESS EASEMENT, AND A 10-FOOT GENERAL UTILITY EASEMENT (GUE) ASSOCIATED WITH THE DEVELOPMENT KNOWN AS 354 SE 5TH TOWNHOMES",
+      "page": null,
+      "verified": true
+     },
+     "muni_short": "DELRAY",
+     "muni_full": "City of Delray Beach",
+     "body": "City Commission",
+     "date": "2026-12-08",
+     "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4633&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
+    },
+    {
+     "headline": "Acceptance of right-of-way and utility easements for SW 3rd Avenue Townhomes",
+     "kind": "easement",
+     "address": "120 SW 3rd Avenue",
+     "case_no": "26-1493",
+     "entities": [],
+     "amount": null,
+     "action": "approve",
+     "consent": false,
+     "summary": "Acceptance of right-of-way dedications for the alley and SW 3rd Avenue, along with a general utility easement for the SW 3rd Avenue Townhomes development.",
+     "evidence": {
+      "quote": "ACCEPTANCE OF A RIGHT-OF-WAY DEDICATION FOR THE ALLEY, A RIGHT-OF-WAY DEDICATION FOR SW 3RD AVENUE, AND A 10-FOOT GENERAL UTILITY EASEMENT (GUE) ASSOCIATED WITH THE DEVELOPMENT KNOWN AS SW 3RD AVENUE TOWNHOMES",
+      "page": null,
+      "verified": true
+     },
+     "muni_short": "DELRAY",
+     "muni_full": "City of Delray Beach",
+     "body": "City Commission",
+     "date": "2026-12-08",
+     "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4633&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
+    },
+    {
+     "headline": "Acceptance of right-of-way dedications for Delray Bungalows Restaurant",
+     "kind": "easement",
+     "address": "25 SE 3rd Avenue",
+     "case_no": "26-1496",
+     "entities": [],
+     "amount": null,
+     "action": "approve",
+     "consent": false,
+     "summary": "Acceptance of three right-of-way dedications associated with the Delray Bungalows Restaurant development.",
+     "evidence": {
+      "quote": "ACCEPTANCE OF THREE RIGHT-OF-WAY DEDICATIONS ASSOCIATED WITH THE DEVELOPMENT KNOWN AS DELRAY BUNGALOWS RESTAURANT LOCATED AT 25 SE 3RD AVENUE.",
+      "page": null,
+      "verified": true
+     },
+     "muni_short": "DELRAY",
+     "muni_full": "City of Delray Beach",
+     "body": "City Commission",
+     "date": "2026-12-08",
+     "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4633&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
+    },
+    {
+     "headline": "Termination of limited access easement agreement at 1005 Tamarind Road",
+     "kind": "easement",
+     "address": "1005 Tamarind Road",
+     "case_no": "26-1517",
+     "entities": [],
+     "amount": null,
+     "action": "approve",
+     "consent": false,
+     "summary": "Resolution providing for the termination of a limited access easement agreement located at 1005 Tamarind Road.",
+     "evidence": {
+      "quote": "RESOLUTION NO. 176-26: A RESOLUTION OF THE CITY COMMISSION OF THE CITY OF DELRAY BEACH, FLORIDA, PROVIDING FOR THE TERMINATION OF A LIMITED ACCESS EASEMENT AGREEMENT LOCATED AT 1005 TAMARIND ROAD",
+      "page": null,
+      "verified": true
+     },
+     "muni_short": "DELRAY",
+     "muni_full": "City of Delray Beach",
+     "body": "City Commission",
+     "date": "2026-12-08",
+     "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4633&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
+    },
+    {
+     "headline": "Additional spending request for North Swinton Avenue roadway utility improvements",
+     "kind": "contract_vendor",
+     "address": "",
+     "case_no": "26-1483",
+     "entities": [
+      {
+       "name": "Carnahan Proctor and Cross, Inc.",
+       "role": "vendor"
+      }
+     ],
+     "amount": 160600,
+     "action": "approve",
+     "consent": false,
+     "summary": "Approval of an additional spending request for construction engineering and inspection services for the North Swinton Avenue Roadway Underground Utility Improvements Project.",
+     "evidence": {
+      "quote": "APPROVAL OF AN ADDITIONAL SPENDING REQUEST FOR AGREEMENT RFQ NO. 2023-041 WITH CARNAHAN PROCTOR AND CROSS, INC. FOR CONSTRUCTION ENGINEERING, AND INSPECTION SERVICES",
+      "page": null,
+      "verified": true
+     },
+     "muni_short": "DELRAY",
+     "muni_full": "City of Delray Beach",
+     "body": "City Commission",
+     "date": "2026-12-08",
+     "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4633&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
+    },
+    {
+     "headline": "Reimbursement resolution for capital expenditures within the CRA redevelopment area",
+     "kind": "cra_property",
+     "address": "",
+     "case_no": "26-1499",
+     "entities": [],
+     "amount": 100000000,
+     "action": "approve",
+     "consent": false,
+     "summary": "Declaring official intent to seek reimbursement for capital expenditures for infrastructure projects within a portion of the Delray Beach Community Redevelopment Agency area, financed by revenue bonds not exceeding $100,000,000.",
+     "evidence": {
+      "quote": "RESOLUTION NO. 184-26: A RESOLUTION... FINANCED BY REVENUE BONDS OR NOTES... IN A TOTAL PRINCIPAL AMOUNT OF NOT EXCEEDING $100,000,000",
+      "page": null,
+      "verified": false
+     },
+     "muni_short": "DELRAY",
+     "muni_full": "City of Delray Beach",
+     "body": "City Commission",
+     "date": "2026-12-08",
+     "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4633&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
+    },
+    {
+     "headline": "Approval of parking waiver for properties located on SW 9th Avenue",
+     "kind": "variance",
+     "address": "31 SW 9th Avenue, 39 SW 9th Avenue, and 45 SW 9th Avenue",
+     "case_no": "26-1465",
+     "entities": [],
+     "amount": null,
+     "action": "approve",
+     "consent": false,
+     "summary": "Quasi-judicial approval of a waiver to land development regulations to allow eight parking spaces to back-out onto a street or alley.",
+     "evidence": {
+      "quote": "RESOLUTION NO. 171-26: A RESOLUTION... APPROVING A WAIVER TO SECTION 4.6.9(D)(2) OF THE LAND DEVELOPMENT REGULATIONS TO ALLOW EIGHT PARKING SPACES TO BACK-OUT ONTO A STREET OR ALLEY",
+      "page": null,
+      "verified": false
+     },
+     "muni_short": "DELRAY",
+     "muni_full": "City of Delray Beach",
+     "body": "City Commission",
+     "date": "2026-12-08",
+     "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4633&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
+    },
+    {
+     "headline": "Extension and expansion of CBD parking exemption in West Atlantic Neighborhood",
+     "kind": "incentive_abatement",
+     "address": "",
+     "case_no": "26-1412",
+     "entities": [],
+     "amount": null,
+     "action": "second reading/public hearing",
+     "consent": false,
+     "summary": "Ordinance extending the parking exemption for changes in commercial use within existing commercial buildings in the West Atlantic Neighborhood sub-district through December 31, 2031, and expanding its geographic area.",
+     "evidence": {
+      "quote": "ORDINANCE NO. 43-26: AN ORDINANCE... TO EXTEND THE PARKING EXEMPTION FOR CHANGES IN COMMERCIAL USE... WITHIN THE WEST ATLANTIC NEIGHBORHOOD SUB-DISTRICT... THROUGH DECEMBER 31, 2031",
+      "page": null,
+      "verified": false
+     },
+     "muni_short": "DELRAY",
+     "muni_full": "City of Delray Beach",
+     "body": "City Commission",
+     "date": "2026-12-08",
+     "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4633&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
+    },
+    {
+     "headline": "Rezoning three parcels from Planned Commerce Center to Mixed Industrial and Commercial",
+     "kind": "rezoning",
+     "address": "",
+     "case_no": "26-1514",
+     "entities": [],
+     "amount": null,
+     "action": "second reading",
+     "consent": false,
+     "summary": "Quasi-judicial second reading to rezone approximately 5.11 acres of land from Planned Commerce Center District to Mixed Industrial and Commercial District.",
+     "evidence": {
+      "quote": "ORDINANCE NO. 46-26: AN ORDINANCE... REZONING THREE PARCELS OF LAND MEASURING APPROXIMATELY 5.11 ACRES LOCATED AT 1405, 1445 AND 1515 NORTH CONGRESS AVENUE... FROM PLANNED COMMERCE CENTER DISTRICT TO MIXED INDUSTRIAL AND COMMERCIAL DISTRICT",
+      "page": null,
+      "verified": false
+     },
+     "muni_short": "DELRAY",
+     "muni_full": "City of Delray Beach",
+     "body": "City Commission",
+     "date": "2026-12-08",
+     "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4633&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
+    }
+   ]
   }
  },
  "nodoc": {
