@@ -437,142 +437,6 @@
     }
    ]
   },
-  "PBC|2026-11-10|board of county commissioners meeting": {
-   "doc_hash": "b57935d3fe857baa",
-   "analyzed_at": "2026-11-21",
-   "items": [
-    {
-     "headline": "Approve change order for Gateway Boulevard and High Ridge Road project",
-     "kind": "contract_vendor",
-     "address": "",
-     "case_no": "R2020-1314",
-     "entities": [
-      {
-       "name": "Ranger Construction Industries, Inc.",
-       "role": "contractor"
-      }
-     ],
-     "amount": null,
-     "action": "approve",
-     "consent": true,
-     "summary": "Staff recommends a retroactive time extension of 468 days for the Gateway Boulevard and High Ridge Road construction project.",
-     "evidence": {
-      "quote": "Change Order No. 5 to the Contract with Ranger Construction Industries, Inc. (Ranger) dated September 15, 2020 (R2020-1314)",
-      "page": 14,
-      "verified": true
-     },
-     "muni_short": "PBC",
-     "muni_full": "Palm Beach County",
-     "body": "Board of County Commissioners Meeting",
-     "date": "2026-11-10",
-     "link": "https://discover.pbc.gov/countycommissioners/Agenda_Master/20261110.pdf"
-    },
-    {
-     "headline": "Approve legal services contract with Fowler White Burnett",
-     "kind": "contract_vendor",
-     "address": "",
-     "case_no": "",
-     "entities": [
-      {
-       "name": "Fowler White Burnett, P.A.",
-       "role": "contractor"
-      }
-     ],
-     "amount": 50000,
-     "action": "receive and file",
-     "consent": true,
-     "summary": "Receive and file a contract for professional legal services relating to economic development loan closing services.",
-     "evidence": {
-      "quote": "Contract for Professional Legal Services with Fowler White Burnett, P.A., dated September 17, 2026, for legal services relating to economic development loan closing services",
-      "page": 16,
-      "verified": true
-     },
-     "muni_short": "PBC",
-     "muni_full": "Palm Beach County",
-     "body": "Board of County Commissioners Meeting",
-     "date": "2026-11-10",
-     "link": "https://discover.pbc.gov/countycommissioners/Agenda_Master/20261110.pdf"
-    },
-    {
-     "headline": "Approve legal services engagement letter with Troutman Pepper Locke",
-     "kind": "contract_vendor",
-     "address": "",
-     "case_no": "",
-     "entities": [
-      {
-       "name": "Troutman Pepper Locke LLP",
-       "role": "contractor"
-      }
-     ],
-     "amount": 60000,
-     "action": "receive and file",
-     "consent": true,
-     "summary": "Receive and file an engagement letter for legal services rendered in connection with the Donald J. Trump International Airport naming rights.",
-     "evidence": {
-      "quote": "Engagement Letter dated February 18, 2026, executed pursuant to Section 2(b) of the Agreement between Palm Beach County and Troutman Pepper Locke LLP (formerly Locke Lord, LLP) dated July 12, 2022, in the amount of $60,000",
-      "page": 16,
-      "verified": true
-     },
-     "muni_short": "PBC",
-     "muni_full": "Palm Beach County",
-     "body": "Board of County Commissioners Meeting",
-     "date": "2026-11-10",
-     "link": "https://discover.pbc.gov/countycommissioners/Agenda_Master/20261110.pdf"
-    },
-    {
-     "headline": "Approve contract amendment with Whiting-Turner Contracting for airport improvements",
-     "kind": "contract_vendor",
-     "address": "",
-     "case_no": "R2024-1554",
-     "entities": [
-      {
-       "name": "The Whiting-Turner Contracting Company",
-       "role": "contractor"
-      }
-     ],
-     "amount": null,
-     "action": "approve",
-     "consent": true,
-     "summary": "Approve Amendment No. 3 to exercise the first one-year renewal option for construction manager at risk services at the Donald J. Trump International Airport.",
-     "evidence": {
-      "quote": "Amendment No. 3 to the Contract for Construction Manager (CM) at Risk Services (R2024-1554) (Contract) with The Whiting-Turner Contracting Company (WT), exercising the first one (1) year renewal option",
-      "page": 22,
-      "verified": true
-     },
-     "muni_short": "PBC",
-     "muni_full": "Palm Beach County",
-     "body": "Board of County Commissioners Meeting",
-     "date": "2026-11-10",
-     "link": "https://discover.pbc.gov/countycommissioners/Agenda_Master/20261110.pdf"
-    },
-    {
-     "headline": "Approve environmental assessment consulting continuing contracts",
-     "kind": "contract_vendor",
-     "address": "",
-     "case_no": "",
-     "entities": [
-      {
-       "name": "UES Professional Solutions, LLC",
-       "role": "contractor"
-      }
-     ],
-     "amount": null,
-     "action": "approve",
-     "consent": true,
-     "summary": "Approve continuing contracts with two firms to provide environmental assessment consulting services on an as-needed basis.",
-     "evidence": {
-      "quote": "Staff recommends motion to approve: continuing contracts with the following two (2) firms to provide environmental assessment consulting services on an as-needed basis through November 9, 2031.",
-      "page": 26,
-      "verified": true
-     },
-     "muni_short": "PBC",
-     "muni_full": "Palm Beach County",
-     "body": "Board of County Commissioners Meeting",
-     "date": "2026-11-10",
-     "link": "https://discover.pbc.gov/countycommissioners/Agenda_Master/20261110.pdf"
-    }
-   ]
-  },
   "DELRAY|2026-06-15|planning and zoning board": {
    "doc_hash": "d6da202bb12dccc0",
    "analyzed_at": "2026-11-21",
@@ -5146,75 +5010,6 @@
      "body": "City Council Budget Workshop",
      "date": "2026-06-30",
      "link": "https://mccmeetings.blob.core.usgovcloudapi.net/westlakefl-pubu/MEET-Agenda-c64feb2ee5f244c8b257a12f81f3440b.pdf"
-    }
-   ]
-  },
-  "WESTLAKE|2026-06-02|city council regular meeting": {
-   "doc_hash": "eff798f93203bfdc",
-   "analyzed_at": "2026-11-21",
-   "items": [
-    {
-     "headline": "First Reading of Ordinance 2026-03 Amending Chapter 18 Solid Waste Rules for Multifamily Developments",
-     "kind": "other",
-     "address": "",
-     "case_no": "Ordinance 2026-03",
-     "entities": [],
-     "amount": null,
-     "action": "first reading",
-     "consent": false,
-     "summary": "The City Council will consider the first reading of an ordinance amending Chapter 18 regarding solid waste services, including creating a section for multifamily developments to elect residential or commercial collection service.",
-     "evidence": {
-      "quote": "FIRST READING Ordinance 2026-03: Chapter 18 Solid Waste",
-      "page": 2,
-      "verified": true
-     },
-     "muni_short": "WESTLAKE",
-     "muni_full": "City of Westlake",
-     "body": "City Council Regular Meeting",
-     "date": "2026-06-02",
-     "link": "https://mccmeetings.blob.core.usgovcloudapi.net/westlakefl-pubu/MEET-Agenda-feff43c0136540ba864a701307f07b1b.pdf"
-    },
-    {
-     "headline": "Approval of Proposed Revisions to the Housing Assistance Purchase Program Yearly Guidelines",
-     "kind": "incentive_abatement",
-     "address": "",
-     "case_no": "RESOLUTION 2026-10",
-     "entities": [],
-     "amount": null,
-     "action": "approve",
-     "consent": false,
-     "summary": "The City Council will review and vote on a resolution approving proposed revisions to the Housing Assistance Purchase Program Yearly (HAPPY) guidelines.",
-     "evidence": {
-      "quote": "Approval of Proposed Revisions to the Housing Assistance Purchase Program Yearly (HAPPY) Guidelines",
-      "page": 3,
-      "verified": true
-     },
-     "muni_short": "WESTLAKE",
-     "muni_full": "City of Westlake",
-     "body": "City Council Regular Meeting",
-     "date": "2026-06-02",
-     "link": "https://mccmeetings.blob.core.usgovcloudapi.net/westlakefl-pubu/MEET-Agenda-feff43c0136540ba864a701307f07b1b.pdf"
-    },
-    {
-     "headline": "Discussion and Direction Regarding Administrative Office Space Options for the City",
-     "kind": "land_transaction",
-     "address": "",
-     "case_no": "",
-     "entities": [],
-     "amount": null,
-     "action": "discussion",
-     "consent": false,
-     "summary": "The City Manager has submitted an item for discussion and direction regarding potential administrative office space options.",
-     "evidence": {
-      "quote": "Discussion and Direction Regarding Administrative Office Space Options",
-      "page": 3,
-      "verified": true
-     },
-     "muni_short": "WESTLAKE",
-     "muni_full": "City of Westlake",
-     "body": "City Council Regular Meeting",
-     "date": "2026-06-02",
-     "link": "https://mccmeetings.blob.core.usgovcloudapi.net/westlakefl-pubu/MEET-Agenda-feff43c0136540ba864a701307f07b1b.pdf"
     }
    ]
   },
@@ -11730,13 +11525,13 @@
    "items": []
   },
   "WPB|2026-12-07|city commission meeting": {
-   "doc_hash": "5f5475eaa690b029",
-   "analyzed_at": "2026-12-01",
+   "doc_hash": "95135c0f50ebb951",
+   "analyzed_at": "2026-12-03",
    "items": []
   },
   "WPB|2026-12-21|city commission meeting": {
-   "doc_hash": "5f5475eaa690b029",
-   "analyzed_at": "2026-12-01",
+   "doc_hash": "95135c0f50ebb951",
+   "analyzed_at": "2026-12-03",
    "items": []
   },
   "RIVBEACH|2026-11-23|event,community redevelopment agency": {
@@ -11887,13 +11682,13 @@
    ]
   },
   "WPB|2026-12-14|mayor/commission work session": {
-   "doc_hash": "042498641afa3514",
-   "analyzed_at": "2026-12-01",
+   "doc_hash": "0b1f82b21c576cf6",
+   "analyzed_at": "2026-12-03",
    "items": []
   },
   "WPB|2026-12-15|planning board": {
-   "doc_hash": "798c75129a500e1e",
-   "analyzed_at": "2026-12-01",
+   "doc_hash": "9c58b4fa1e5dc2ff",
+   "analyzed_at": "2026-12-03",
    "items": []
   },
   "DELRAY|2026-12-03|board of adjustment": {
@@ -13269,8 +13064,8 @@
    ]
   },
   "WPB|2026-12-10|plans & plats review committee": {
-   "doc_hash": "0fdf7d3c40af1a7c",
-   "analyzed_at": "2026-12-01",
+   "doc_hash": "ac609ca0d92d7e71",
+   "analyzed_at": "2026-12-03",
    "items": []
   },
   "DELRAY|2026-12-08|city commission": {
@@ -13472,6 +13267,246 @@
      "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4633&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
     }
    ]
+  },
+  "PBC|2026-12-08|board of county commissioners meeting": {
+   "doc_hash": "d00b131649fb2511",
+   "analyzed_at": "2026-12-03",
+   "items": [
+    {
+     "headline": "Highway Maintenance Memorandum of Agreement for Palm Beach Lakes Boulevard Improvements",
+     "kind": "contract_vendor",
+     "address": "",
+     "case_no": "FM 413260-1-52-01",
+     "entities": [],
+     "amount": null,
+     "action": "adopt",
+     "consent": false,
+     "summary": "Adoption of a resolution approving a Highway Maintenance Memorandum of Agreement with FDOT for construction of drainage, bike lanes, sidewalks, medians, and traffic signals.",
+     "evidence": {
+      "quote": "adopt a Resolution approving the Highway Maintenance Memorandum of Agreement (HMMOA) with the State of Florida Department of Transportation (FDOT) for the construction of improvements on Palm Beach Lakes Boulevard",
+      "page": 4,
+      "verified": true
+     },
+     "muni_short": "PBC",
+     "muni_full": "Palm Beach County",
+     "body": "Board of County Commissioners Meeting",
+     "date": "2026-12-08",
+     "link": "https://discover.pbc.gov/countycommissioners/Agenda_Master/20261208.pdf"
+    },
+    {
+     "headline": "Reissuance of Multifamily Mortgage Revenue Note for Lakeshore Apartments",
+     "kind": "incentive_abatement",
+     "address": "4660 North Congress Avenue, West Palm Beach, Florida 33407",
+     "case_no": "",
+     "entities": [
+      {
+       "name": "Richman Lakeshore, LLC",
+       "role": "developer"
+      }
+     ],
+     "amount": 28600000,
+     "action": "adopt",
+     "consent": false,
+     "summary": "Approval of the reissuance of a $28,600,000 multifamily mortgage revenue note for the acquisition and rehabilitation of the 192-unit Lakeshore Apartments.",
+     "evidence": {
+      "quote": "APPROVING THE REISSUANCE OF THE $28,600,000 HOUSING FINANCE AUTHORITY OF PALM BEACH COUNTY, FLORIDA MULTIFAMILY MORTGAGE REVENUE NOTE, SERIES 2024 (LAKESHORE APARTMENTS)",
+      "page": 5,
+      "verified": true
+     },
+     "muni_short": "PBC",
+     "muni_full": "Palm Beach County",
+     "body": "Board of County Commissioners Meeting",
+     "date": "2026-12-08",
+     "link": "https://discover.pbc.gov/countycommissioners/Agenda_Master/20261208.pdf"
+    }
+   ]
+  },
+  "RIVBEACH|2026-12-10|event,community redevelopment agency": {
+   "doc_hash": "956a336bd9e895f2",
+   "analyzed_at": "2026-12-03",
+   "items": [
+    {
+     "headline": "Approval of monthly vendor invoices for CRA operations and legal services",
+     "kind": "contract_vendor",
+     "address": "",
+     "case_no": "",
+     "entities": [
+      {
+       "name": "E.L. Waters & Company, LLC",
+       "role": "vendor"
+      },
+      {
+       "name": "Pittman Law Group",
+       "role": "vendor"
+      },
+      {
+       "name": "Bryant Miller Olive",
+       "role": "vendor"
+      }
+     ],
+     "amount": null,
+     "action": "approve",
+     "consent": true,
+     "summary": "Staff requests approval of monthly vendor invoices including payments to E.L. Waters & Company, Pittman Law Group, and Bryant Miller Olive.",
+     "evidence": {
+      "quote": "Staff requests the approval of the monthly vendor invoices.",
+      "page": 3,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,Community Redevelopment Agency",
+     "date": "2026-12-10",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=757"
+    },
+    {
+     "headline": "Status update on the Broadway Gateway Project by Riviera Beach Housing Authority and Exact Capital",
+     "kind": "development_agreement",
+     "address": "2600 and 2601 Broadway",
+     "case_no": "",
+     "entities": [
+      {
+       "name": "Exact Capital",
+       "role": "developer"
+      }
+     ],
+     "amount": null,
+     "action": "approve",
+     "consent": false,
+     "summary": "The board will receive a status update from the Riviera Beach Housing Authority and Exact Capital regarding the Broadway Gateway Project.",
+     "evidence": {
+      "quote": "Status update from the Riviera Beach Housing Authority and Exact Capital regarding 2600 and 2601 Broadway Gateway Project",
+      "page": 4,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,Community Redevelopment Agency",
+     "date": "2026-12-10",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=757"
+    },
+    {
+     "headline": "Approval of payment applications and tenant improvement allowance for Rafiki Tiki Restaurant Build-Out",
+     "kind": "incentive_abatement",
+     "address": "",
+     "case_no": "",
+     "entities": [],
+     "amount": null,
+     "action": "approve",
+     "consent": false,
+     "summary": "Staff requests approval of payment applications and the determination of the improvement allowance for the Rafiki Tiki Restaurant Build-Out.",
+     "evidence": {
+      "quote": "Rafiki Tiki Restaurant Build-Out Approval of Payment Applications and Determination of Improvement Allowance",
+      "page": 4,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,Community Redevelopment Agency",
+     "date": "2026-12-10",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=757"
+    },
+    {
+     "headline": "Resolution No. 2026-22 approving purchase and sale agreement for 1800 Parcel on Broadway with Forest Development Acquisitions",
+     "kind": "land_transaction",
+     "address": "1800 Parcel on Broadway",
+     "case_no": "Resolution No. 2026 - 22",
+     "entities": [
+      {
+       "name": "Forest Development Acquisitions, LLC",
+       "role": "developer"
+      }
+     ],
+     "amount": null,
+     "action": "approve",
+     "consent": false,
+     "summary": "The CRA is asked to approve an agreement for the purchase and sale of real property located on the 1800 Parcel on Broadway with Forest Development Acquisitions, LLC for acquisition and redevelopment.",
+     "evidence": {
+      "quote": "Resolution No. 2026 - 22 Approving the agreement for the purchase and sale of Real Property located on the 1800 Parcel on Broadway between the Riviera Beach CRA and Forest Development Acquisitions, LLC",
+      "page": 4,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,Community Redevelopment Agency",
+     "date": "2026-12-10",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=757"
+    }
+   ]
+  },
+  "RIVBEACH|2026-12-10|event,planning and zoning board meeting": {
+   "doc_hash": "e3c8d2569877b81d",
+   "analyzed_at": "2026-12-03",
+   "items": [
+    {
+     "headline": "Lake Drive Property Owners requests rezoning for Gateway Mixed Use project",
+     "kind": "rezoning",
+     "address": "",
+     "case_no": "VII.a",
+     "entities": [
+      {
+       "name": "Lake Drive Property Owners LLC",
+       "role": "applicant"
+      }
+     ],
+     "amount": null,
+     "action": "recommend to deny approval",
+     "consent": false,
+     "summary": "An ordinance to rezone multiple parcels from Downtown Core and Multiple Family/Hotel District to Inlet Harbor Center-Planned Unit Development (IHC-PUD) for the Gateway Mixed Use project.",
+     "evidence": {
+      "quote": "Planning and Zoning Staff recommend that the Planning and Zoning Board recommend to the City of Riviera Beach City to DENY approval of the Gateway Mixed Use project.",
+      "page": 3,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,Planning and Zoning Board Meeting",
+     "date": "2026-12-10",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=677"
+    },
+    {
+     "headline": "Future land use map amendment from residential to downtown mixed use",
+     "kind": "comp_plan_amendment",
+     "address": "",
+     "case_no": "VII.b",
+     "entities": [],
+     "amount": null,
+     "action": "recommend to deny",
+     "consent": false,
+     "summary": "An ordinance amending the Future Land Use Map to change specific parcels from High Density Multiple Family Residential to Downtown Mixed Use.",
+     "evidence": {
+      "quote": "Planning and Zoning Staff recommend that the Planning and Zoning Board recommend that the Riviera Beach City Council DENY the proposed Future Land Use Map amendment.",
+      "page": null,
+      "verified": false
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,Planning and Zoning Board Meeting",
+     "date": "2026-12-10",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=677"
+    },
+    {
+     "headline": "Special exception and site plan approval for Gateway Mixed-Use development",
+     "kind": "site_plan",
+     "address": "",
+     "case_no": "VII.c",
+     "entities": [],
+     "amount": null,
+     "action": "recommend to deny",
+     "consent": false,
+     "summary": "A resolution for a special exception for a PUD and site plan approval for 266 residential units, retail, commercial, restaurant uses, and a marina.",
+     "evidence": {
+      "quote": "The Planning and Zoning Staff recommend that the Planning and Zoning Board recommend that the Riviera Beach City Council DENY approval of the Special Exception and Site Plan request for the Gateway Mixed Use Project.",
+      "page": 6,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,Planning and Zoning Board Meeting",
+     "date": "2026-12-10",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=677"
+    }
+   ]
   }
  },
  "nodoc": {
@@ -13564,7 +13599,7 @@
   "JUNOBEACH|2026-10-19|planning and zoning board": "2026-11-28",
   "JUNOBEACH|2026-09-30|town council workshop - strategic plan": "2026-11-28",
   "JUIC|2026-06-03|town commission meeting": "2026-11-28",
-  "PBC|2026-11-16|bcc zoning hearing": "2026-11-26",
+  "PBC|2026-11-16|bcc zoning hearing": "2026-12-03",
   "BOCA|2026-11-09|community redevelopment agency/city council workshop": "2026-12-01",
   "BOCA|2026-11-10|city council regular meeting": "2026-12-01",
   "BOCA|2026-11-18|boca raton airport authority": "2026-12-01",
@@ -13602,6 +13637,7 @@
   "PALMBEACH|2026-07-14|town council regular meeting": "2026-12-01",
   "PALMBEACH|2026-07-15|local planning agency (lpa)": "2026-12-01",
   "PALMBEACH|2026-07-15|town council development review meeting": "2026-12-01",
-  "PALMBEACH|2026-07-16|special town council meeting - budget": "2026-12-01"
+  "PALMBEACH|2026-07-16|special town council meeting - budget": "2026-12-01",
+  "PBC|2026-12-03|zoning commission": "2026-12-03"
  }
 }

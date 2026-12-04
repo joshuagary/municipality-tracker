@@ -1,14 +1,14 @@
 {
   "schema": 2,
-  "generated_at": "2026-12-02T20:37:37.556668+00:00",
-  "today": "2026-12-02",
+  "generated_at": "2026-12-04T00:13:43.164531+00:00",
+  "today": "2026-12-03",
   "lookback_months": 6,
-  "meetings_scanned": 355,
+  "meetings_scanned": 360,
   "meetings_pending_analysis": 0,
   "llm_available": true,
   "coverage_by_municipality": {
     "BOCA": {
-      "meetings": 42,
+      "meetings": 44,
       "with_document": 1,
       "with_items": 0,
       "items": 0,
@@ -29,10 +29,10 @@
       "pending": 0
     },
     "DELRAY": {
-      "meetings": 32,
-      "with_document": 32,
-      "with_items": 27,
-      "items": 163,
+      "meetings": 33,
+      "with_document": 33,
+      "with_items": 28,
+      "items": 165,
       "pending": 0
     },
     "GULFSTREAM": {
@@ -85,24 +85,24 @@
       "pending": 0
     },
     "PBC": {
-      "meetings": 25,
+      "meetings": 26,
       "with_document": 3,
       "with_items": 3,
-      "items": 19,
+      "items": 16,
       "pending": 0
     },
     "PBG": {
-      "meetings": 10,
+      "meetings": 11,
       "with_document": 0,
       "with_items": 0,
       "items": 0,
       "pending": 0
     },
     "RIVBEACH": {
-      "meetings": 28,
-      "with_document": 28,
-      "with_items": 28,
-      "items": 101,
+      "meetings": 29,
+      "with_document": 29,
+      "with_items": 29,
+      "items": 103,
       "pending": 0
     },
     "WELL": {
@@ -113,10 +113,10 @@
       "pending": 0
     },
     "WESTLAKE": {
-      "meetings": 19,
-      "with_document": 18,
-      "with_items": 14,
-      "items": 45,
+      "meetings": 18,
+      "with_document": 17,
+      "with_items": 13,
+      "items": 42,
       "pending": 0
     },
     "WPB": {
@@ -128,370 +128,6 @@
     }
   },
   "leads": [
-    {
-      "key": "RIVBEACH|case|ORDINANCENUMBER4321",
-      "type": "address",
-      "title": "Ordinance 4321 for a new program authorizing affordable housing on religious institution property",
-      "address": "Ordinance Number 4321",
-      "munis": [
-        "RIVBEACH"
-      ],
-      "muni_names": "City of Riviera Beach",
-      "body": "Event,City Council",
-      "kind": "rezoning",
-      "kind_label": "Rezoning",
-      "group": "zoning",
-      "signals": [
-        {
-          "id": "kind",
-          "label": "Rezoning",
-          "tone": "warn"
-        },
-        {
-          "id": "repeat",
-          "label": "On 3 agendas",
-          "tone": "warn"
-        },
-        {
-          "id": "upcoming",
-          "label": "On Dec 2 agenda",
-          "tone": "success"
-        },
-        {
-          "id": "wording_changed",
-          "label": "Agenda wording changed",
-          "tone": "warn"
-        }
-      ],
-      "hypothesis": false,
-      "hypothesis_text": null,
-      "hook": "An ordinance is considered to amend zoning definitions and supplemental regulations to implement a local program for the administrative approval of affordable housing on certain properties owned by religious institutions. On agendas 3 times since Aug 13. The agenda wording differs between Aug 13 and Dec 2. Compare the two entries.",
-      "evidence": {
-        "quote": "Ordinance Number 4321: An Ordinance of the City Council of the City of Riviera Beach, Palm Beach County, Florida, amending the Code of Ordinances, Chapter 31",
-        "page": 6,
-        "verified": true,
-        "date": "2026-12-02",
-        "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=783"
-      },
-      "timeline": [
-        {
-          "date": "2026-08-13",
-          "body": "Event,Planning and Zoning Board Meeting",
-          "action": "recommend approval",
-          "summary": "An ordinance amending zoning regulations to create a new section authorizing administrative approval of affordable housing on property owned by religious institutions.",
-          "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=670",
-          "addresses": []
-        },
-        {
-          "date": "2026-09-22",
-          "body": "Event,City Council",
-          "action": "approve",
-          "summary": "An ordinance amending the zoning code to define religious institutions and create a local program authorizing administrative approval of affordable housing on religious property.",
-          "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=781",
-          "addresses": []
-        },
-        {
-          "date": "2026-12-02",
-          "body": "Event,City Council",
-          "action": "second and final reading",
-          "summary": "An ordinance is considered to amend zoning definitions and supplemental regulations to implement a local program for the administrative approval of affordable housing on certain properties owned by religious institutions.",
-          "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=783",
-          "addresses": []
-        }
-      ],
-      "appearance_count": 3,
-      "first_date": "2026-08-13",
-      "latest_date": "2026-12-02",
-      "next_date": "2026-12-02",
-      "next_body_meeting": {
-        "date": "2026-12-02",
-        "title": "Event,City Council",
-        "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=783"
-      },
-      "entities": [],
-      "amount": null,
-      "questions": [
-        "What changed between the Aug 13 and Dec 2 versions of this item?",
-        "What can be built under the new zoning that cannot be built now?",
-        "Who owns the land and who is the applicant?",
-        "What did staff and neighbors say?"
-      ],
-      "score": 77,
-      "web": {
-        "checked": false,
-        "mentions": []
-      },
-      "first_seen": "2026-11-21",
-      "is_new": false
-    },
-    {
-      "key": "RIVBEACH|case|ORDINANCENUMBER4327",
-      "type": "address",
-      "title": "Ordinance 4327 adopting comprehensive plan updates and map series amendments",
-      "address": "Ordinance Number 4327",
-      "munis": [
-        "RIVBEACH"
-      ],
-      "muni_names": "City of Riviera Beach",
-      "body": "Event,City Council",
-      "kind": "comp_plan_amendment",
-      "kind_label": "Comp plan change",
-      "group": "zoning",
-      "signals": [
-        {
-          "id": "kind",
-          "label": "Comp plan change",
-          "tone": "warn"
-        },
-        {
-          "id": "repeat",
-          "label": "On 3 agendas",
-          "tone": "warn"
-        },
-        {
-          "id": "upcoming",
-          "label": "On Dec 2 agenda",
-          "tone": "success"
-        }
-      ],
-      "hypothesis": false,
-      "hypothesis_text": null,
-      "hook": "An ordinance on first reading to adopt amendments to the city's comprehensive plan, incorporating updated goals, objectives, policies, and an updated map series. On agendas 3 times since Sep 24.",
-      "evidence": {
-        "quote": "Ordinance Number 4327: An Ordinance of the City Council of the City of Riviera Beach, Palm Beach County, Florida, adopting amendments to the Comprehensive Plan",
-        "page": 7,
-        "verified": true,
-        "date": "2026-12-02",
-        "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=783"
-      },
-      "timeline": [
-        {
-          "date": "2026-09-24",
-          "body": "Event,Planning and Zoning Board Meeting",
-          "action": "recommend approval",
-          "summary": "The Planning and Zoning Board, acting as the Local Planning Agency, recommends that the City Council approve the update to the Comprehensive Plan, including goals, objectives, policies, and an updated Map Series.",
-          "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=673",
-          "addresses": []
-        },
-        {
-          "date": "2026-11-04",
-          "body": "Event,City Council",
-          "action": "approve",
-          "summary": "Adopts comprehensive plan amendments to update goals, objectives, policies, and the map series.",
-          "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=786",
-          "addresses": []
-        },
-        {
-          "date": "2026-12-02",
-          "body": "Event,City Council",
-          "action": "first reading",
-          "summary": "An ordinance on first reading to adopt amendments to the city's comprehensive plan, incorporating updated goals, objectives, policies, and an updated map series.",
-          "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=783",
-          "addresses": []
-        }
-      ],
-      "appearance_count": 3,
-      "first_date": "2026-09-24",
-      "latest_date": "2026-12-02",
-      "next_date": "2026-12-02",
-      "next_body_meeting": {
-        "date": "2026-12-02",
-        "title": "Event,City Council",
-        "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=783"
-      },
-      "entities": [],
-      "amount": null,
-      "questions": [
-        "Which parcels does this affect and who owns them?",
-        "What density or use change does it allow?",
-        "Is a specific developer behind the request?"
-      ],
-      "score": 63,
-      "web": {
-        "checked": false,
-        "mentions": []
-      },
-      "first_seen": "2026-11-27",
-      "is_new": false
-    },
-    {
-      "key": "RIVBEACH|case|ORDINANCENUMBER4279",
-      "type": "address",
-      "title": "Ordinance 4279 regarding a zoning code text amendment for high density multifamily",
-      "address": "Ordinance Number 4279",
-      "munis": [
-        "RIVBEACH"
-      ],
-      "muni_names": "City of Riviera Beach",
-      "body": "Event,City Council",
-      "kind": "rezoning",
-      "kind_label": "Rezoning",
-      "group": "zoning",
-      "signals": [
-        {
-          "id": "kind",
-          "label": "Rezoning",
-          "tone": "warn"
-        },
-        {
-          "id": "repeat",
-          "label": "On 2 agendas",
-          "tone": "info"
-        },
-        {
-          "id": "upcoming",
-          "label": "On Dec 2 agenda",
-          "tone": "success"
-        }
-      ],
-      "hypothesis": false,
-      "hypothesis_text": null,
-      "hook": "An ordinance is considered on second reading approving a zoning code text amendment for minimum building setbacks and creating a parks and recreation trust fund in the RM-20 High Density Multifamily Dwelling District. On agendas 2 times since Oct 21.",
-      "evidence": {
-        "quote": "Ordinance Number 4279: An Ordinance of the City Council of the City of Riviera Beach, Palm Beach County, Florida, approving a zoning code text amendment (ZA-24-0005)",
-        "page": 5,
-        "verified": true,
-        "date": "2026-12-02",
-        "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=783"
-      },
-      "timeline": [
-        {
-          "date": "2026-10-21",
-          "body": "Event,City Council",
-          "action": "approve",
-          "summary": "The applicant HHC Singer Island, LLC requested a zoning code text amendment to amend minimum building setbacks and create a Parks and Recreation Trust Fund.",
-          "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=787",
-          "addresses": []
-        },
-        {
-          "date": "2026-12-02",
-          "body": "Event,City Council",
-          "action": "second and final reading",
-          "summary": "An ordinance is considered on second reading approving a zoning code text amendment for minimum building setbacks and creating a parks and recreation trust fund in the RM-20 High Density Multifamily Dwelling District.",
-          "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=783",
-          "addresses": []
-        }
-      ],
-      "appearance_count": 2,
-      "first_date": "2026-10-21",
-      "latest_date": "2026-12-02",
-      "next_date": "2026-12-02",
-      "next_body_meeting": {
-        "date": "2026-12-02",
-        "title": "Event,City Council",
-        "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=783"
-      },
-      "entities": [
-        {
-          "name": "HHC Singer Island, LLC",
-          "role": "applicant"
-        }
-      ],
-      "amount": null,
-      "questions": [
-        "What can be built under the new zoning that cannot be built now?",
-        "Who owns the land and who is the applicant?",
-        "What did staff and neighbors say?"
-      ],
-      "score": 55,
-      "web": {
-        "checked": false,
-        "mentions": []
-      },
-      "first_seen": "2026-11-27",
-      "is_new": false
-    },
-    {
-      "key": "RIVBEACH|addr|3930 n ocean dr",
-      "type": "address",
-      "title": "Resolution 54-26 for a site plan to construct a high-rise residential condominium on North Ocean Drive",
-      "address": "3930 North Ocean Drive",
-      "munis": [
-        "RIVBEACH"
-      ],
-      "muni_names": "City of Riviera Beach",
-      "body": "Event,City Council",
-      "kind": "site_plan",
-      "kind_label": "Site plan",
-      "group": "development",
-      "signals": [
-        {
-          "id": "kind",
-          "label": "Site plan",
-          "tone": "info"
-        },
-        {
-          "id": "repeat",
-          "label": "On 2 agendas",
-          "tone": "info"
-        },
-        {
-          "id": "upcoming",
-          "label": "On Dec 2 agenda",
-          "tone": "success"
-        }
-      ],
-      "hypothesis": false,
-      "hypothesis_text": null,
-      "hook": "A resolution to approve a site plan application to construct a 200-foot-tall, 52-unit high-rise residential condominium building over a two-story parking podium with 121 private garage parking spaces. On agendas 2 times since Oct 21.",
-      "evidence": {
-        "quote": "Resolution Number 54-26: A Resolution of the City Council of the City of Riviera Beach, Palm Beach County, Florida, approving a Site Plan application (SP-24-0013)",
-        "page": 8,
-        "verified": true,
-        "date": "2026-12-02",
-        "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=783"
-      },
-      "timeline": [
-        {
-          "date": "2026-10-21",
-          "body": "Event,City Council",
-          "action": "approve",
-          "summary": "HHC Singer Island, LLC applied to construct a 200-foot-tall, 52-unit high-rise residential condominium building over a two-story parking podium.",
-          "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=787",
-          "addresses": [
-            "3930 North Ocean Drive"
-          ]
-        },
-        {
-          "date": "2026-12-02",
-          "body": "Event,City Council",
-          "action": "approve",
-          "summary": "A resolution to approve a site plan application to construct a 200-foot-tall, 52-unit high-rise residential condominium building over a two-story parking podium with 121 private garage parking spaces.",
-          "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=783",
-          "addresses": [
-            "3930 North Ocean Drive"
-          ]
-        }
-      ],
-      "appearance_count": 2,
-      "first_date": "2026-10-21",
-      "latest_date": "2026-12-02",
-      "next_date": "2026-12-02",
-      "next_body_meeting": {
-        "date": "2026-12-02",
-        "title": "Event,City Council",
-        "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=783"
-      },
-      "entities": [
-        {
-          "name": "HHC Singer Island, LLC",
-          "role": "applicant"
-        }
-      ],
-      "amount": null,
-      "questions": [
-        "Who is the developer, and what is the unit count or square footage?",
-        "What conditions were attached to the approval?",
-        "What do the traffic and drainage reviews say?"
-      ],
-      "score": 43,
-      "web": {
-        "checked": false,
-        "mentions": []
-      },
-      "first_seen": "2026-11-27",
-      "is_new": false
-    },
     {
       "key": "DELRAY|addr|1222 vista del mar dr n",
       "type": "address",
@@ -657,6 +293,86 @@
       "is_new": false
     },
     {
+      "key": "PBC|addr|4660 n congress ave",
+      "type": "address",
+      "title": "Reissuance of Multifamily Mortgage Revenue Note for Lakeshore Apartments",
+      "address": "4660 North Congress Avenue, West Palm Beach, Florida 33407",
+      "munis": [
+        "PBC"
+      ],
+      "muni_names": "Palm Beach County",
+      "body": "Board of County Commissioners Meeting",
+      "kind": "incentive_abatement",
+      "kind_label": "Incentive or abatement",
+      "group": "land",
+      "signals": [
+        {
+          "id": "kind",
+          "label": "Incentive or abatement",
+          "tone": "warn"
+        },
+        {
+          "id": "upcoming",
+          "label": "On Dec 8 agenda",
+          "tone": "success"
+        },
+        {
+          "id": "amount",
+          "label": "$28.6M",
+          "tone": "info"
+        }
+      ],
+      "hypothesis": false,
+      "hypothesis_text": null,
+      "hook": "Approval of the reissuance of a $28,600,000 multifamily mortgage revenue note for the acquisition and rehabilitation of the 192-unit Lakeshore Apartments.",
+      "evidence": {
+        "quote": "APPROVING THE REISSUANCE OF THE $28,600,000 HOUSING FINANCE AUTHORITY OF PALM BEACH COUNTY, FLORIDA MULTIFAMILY MORTGAGE REVENUE NOTE, SERIES 2024 (LAKESHORE APARTMENTS)",
+        "page": 5,
+        "verified": true,
+        "date": "2026-12-08",
+        "link": "https://discover.pbc.gov/countycommissioners/Agenda_Master/20261208.pdf"
+      },
+      "timeline": [
+        {
+          "date": "2026-12-08",
+          "body": "Board of County Commissioners Meeting",
+          "action": "adopt",
+          "summary": "Approval of the reissuance of a $28,600,000 multifamily mortgage revenue note for the acquisition and rehabilitation of the 192-unit Lakeshore Apartments.",
+          "link": "https://discover.pbc.gov/countycommissioners/Agenda_Master/20261208.pdf",
+          "addresses": [
+            "4660 North Congress Avenue, West Palm Beach, Florida 33407"
+          ]
+        }
+      ],
+      "appearance_count": 1,
+      "first_date": "2026-12-08",
+      "latest_date": "2026-12-08",
+      "next_date": "2026-12-08",
+      "next_body_meeting": {
+        "date": "2026-12-08",
+        "title": "Board of County Commissioners Meeting",
+        "link": "https://discover.pbc.gov/countycommissioners/Agenda_Master/20261208.pdf"
+      },
+      "entities": [
+        {
+          "name": "Richman Lakeshore, LLC",
+          "role": "developer"
+        }
+      ],
+      "amount": 28600000,
+      "questions": [
+        "What is the dollar value of the incentive, and over how many years?",
+        "What does the recipient have to deliver, and who checks?"
+      ],
+      "score": 63,
+      "web": {
+        "checked": false,
+        "mentions": []
+      },
+      "first_seen": "2026-12-03",
+      "is_new": true
+    },
+    {
       "key": "DELRAY|case|261499",
       "type": "address",
       "title": "Reimbursement resolution for capital expenditures within the CRA redevelopment area",
@@ -727,7 +443,7 @@
         "mentions": []
       },
       "first_seen": "2026-12-02",
-      "is_new": true
+      "is_new": false
     },
     {
       "key": "DELRAY|case|261514",
@@ -796,7 +512,7 @@
         "mentions": []
       },
       "first_seen": "2026-12-02",
-      "is_new": true
+      "is_new": false
     },
     {
       "key": "DELRAY|case|261412",
@@ -864,7 +580,7 @@
         "mentions": []
       },
       "first_seen": "2026-12-02",
-      "is_new": true
+      "is_new": false
     },
     {
       "key": "DELRAY|addr|120 sw 3rd ave",
@@ -955,7 +671,7 @@
         "mentions": []
       },
       "first_seen": "2026-12-02",
-      "is_new": true
+      "is_new": false
     },
     {
       "key": "DELRAY|addr|31 sw 9th ave",
@@ -1026,7 +742,7 @@
         "mentions": []
       },
       "first_seen": "2026-12-02",
-      "is_new": true
+      "is_new": false
     },
     {
       "key": "DELRAY|addr|354 se 5th ave",
@@ -1102,7 +818,7 @@
         "mentions": []
       },
       "first_seen": "2026-12-02",
-      "is_new": true
+      "is_new": false
     },
     {
       "key": "DELRAY|addr|25 se 3rd ave",
@@ -1178,7 +894,7 @@
         "mentions": []
       },
       "first_seen": "2026-12-02",
-      "is_new": true
+      "is_new": false
     },
     {
       "key": "DELRAY|addr|1005 tamarind rd",
@@ -1254,6 +970,385 @@
         "mentions": []
       },
       "first_seen": "2026-12-02",
+      "is_new": false
+    },
+    {
+      "key": "RIVBEACH|addr|1800 parcel on broadway",
+      "type": "address",
+      "title": "Resolution No. 2026-22 approving purchase and sale agreement for 1800 Parcel on Broadway with Forest Development Acquisitions",
+      "address": "1800 Parcel on Broadway",
+      "munis": [
+        "RIVBEACH"
+      ],
+      "muni_names": "City of Riviera Beach",
+      "body": "Event,Community Redevelopment Agency",
+      "kind": "land_transaction",
+      "kind_label": "Land deal",
+      "group": "land",
+      "signals": [
+        {
+          "id": "kind",
+          "label": "Land deal",
+          "tone": "warn"
+        },
+        {
+          "id": "repeat",
+          "label": "On 2 agendas",
+          "tone": "info"
+        },
+        {
+          "id": "upcoming",
+          "label": "On Dec 10 agenda",
+          "tone": "success"
+        }
+      ],
+      "hypothesis": false,
+      "hypothesis_text": null,
+      "hook": "The CRA is asked to approve an agreement for the purchase and sale of real property located on the 1800 Parcel on Broadway with Forest Development Acquisitions, LLC for acquisition and redevelopment. On agendas 2 times since Nov 23.",
+      "evidence": {
+        "quote": "Resolution No. 2026 - 22 Approving the agreement for the purchase and sale of Real Property located on the 1800 Parcel on Broadway between the Riviera Beach CRA and Forest Development Acquisitions, LLC",
+        "page": 4,
+        "verified": true,
+        "date": "2026-12-10",
+        "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=757"
+      },
+      "timeline": [
+        {
+          "date": "2026-11-23",
+          "body": "Event,Community Redevelopment Agency",
+          "action": "approve",
+          "summary": "The CRA is considering a resolution approving the purchase and sale agreement with Forest Development Acquisitions for the acquisition and redevelopment of the 1800 Parcel on Broadway.",
+          "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=796",
+          "addresses": [
+            "1800 Parcel on Broadway"
+          ]
+        },
+        {
+          "date": "2026-12-10",
+          "body": "Event,Community Redevelopment Agency",
+          "action": "approve",
+          "summary": "The CRA is asked to approve an agreement for the purchase and sale of real property located on the 1800 Parcel on Broadway with Forest Development Acquisitions, LLC for acquisition and redevelopment.",
+          "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=757",
+          "addresses": [
+            "1800 Parcel on Broadway"
+          ]
+        }
+      ],
+      "appearance_count": 2,
+      "first_date": "2026-11-23",
+      "latest_date": "2026-12-10",
+      "next_date": "2026-12-10",
+      "next_body_meeting": {
+        "date": "2026-12-10",
+        "title": "Event,Community Redevelopment Agency",
+        "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=757"
+      },
+      "entities": [
+        {
+          "name": "Forest Development Acquisitions, LLC",
+          "role": "developer"
+        }
+      ],
+      "amount": null,
+      "questions": [
+        "Who is buying or leasing, and at what price?",
+        "Was the property appraised or competitively offered?",
+        "Who owned it before and what was it last sold for?"
+      ],
+      "score": 53,
+      "web": {
+        "checked": false,
+        "mentions": []
+      },
+      "first_seen": "2026-12-03",
+      "is_new": true
+    },
+    {
+      "key": "RIVBEACH|addr|2600 and 2601 broadway",
+      "type": "address",
+      "title": "Status update on the Broadway Gateway Project by Riviera Beach Housing Authority and Exact Capital",
+      "address": "2600 and 2601 Broadway",
+      "munis": [
+        "RIVBEACH"
+      ],
+      "muni_names": "City of Riviera Beach",
+      "body": "Event,Community Redevelopment Agency",
+      "kind": "development_agreement",
+      "kind_label": "Development agreement",
+      "group": "development",
+      "signals": [
+        {
+          "id": "kind",
+          "label": "Development agreement",
+          "tone": "warn"
+        },
+        {
+          "id": "upcoming",
+          "label": "On Dec 10 agenda",
+          "tone": "success"
+        }
+      ],
+      "hypothesis": false,
+      "hypothesis_text": null,
+      "hook": "The board will receive a status update from the Riviera Beach Housing Authority and Exact Capital regarding the Broadway Gateway Project.",
+      "evidence": {
+        "quote": "Status update from the Riviera Beach Housing Authority and Exact Capital regarding 2600 and 2601 Broadway Gateway Project",
+        "page": 4,
+        "verified": true,
+        "date": "2026-12-10",
+        "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=757"
+      },
+      "timeline": [
+        {
+          "date": "2026-12-10",
+          "body": "Event,Community Redevelopment Agency",
+          "action": "approve",
+          "summary": "The board will receive a status update from the Riviera Beach Housing Authority and Exact Capital regarding the Broadway Gateway Project.",
+          "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=757",
+          "addresses": [
+            "2600 and 2601 Broadway"
+          ]
+        }
+      ],
+      "appearance_count": 1,
+      "first_date": "2026-12-10",
+      "latest_date": "2026-12-10",
+      "next_date": "2026-12-10",
+      "next_body_meeting": {
+        "date": "2026-12-10",
+        "title": "Event,Community Redevelopment Agency",
+        "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=757"
+      },
+      "entities": [
+        {
+          "name": "Exact Capital",
+          "role": "developer"
+        }
+      ],
+      "amount": null,
+      "questions": [
+        "What does the municipality give up and get in the agreement?",
+        "Who signs for the developer, and who owns the land?",
+        "What are the deadlines and penalties?"
+      ],
+      "score": 45,
+      "web": {
+        "checked": false,
+        "mentions": []
+      },
+      "first_seen": "2026-12-03",
+      "is_new": true
+    },
+    {
+      "key": "RIVBEACH|case|VIIA",
+      "type": "address",
+      "title": "Lake Drive Property Owners requests rezoning for Gateway Mixed Use project",
+      "address": "VII.a",
+      "munis": [
+        "RIVBEACH"
+      ],
+      "muni_names": "City of Riviera Beach",
+      "body": "Event,Planning and Zoning Board Meeting",
+      "kind": "rezoning",
+      "kind_label": "Rezoning",
+      "group": "zoning",
+      "signals": [
+        {
+          "id": "kind",
+          "label": "Rezoning",
+          "tone": "warn"
+        },
+        {
+          "id": "upcoming",
+          "label": "On Dec 10 agenda",
+          "tone": "success"
+        }
+      ],
+      "hypothesis": false,
+      "hypothesis_text": null,
+      "hook": "An ordinance to rezone multiple parcels from Downtown Core and Multiple Family/Hotel District to Inlet Harbor Center-Planned Unit Development (IHC-PUD) for the Gateway Mixed Use project.",
+      "evidence": {
+        "quote": "Planning and Zoning Staff recommend that the Planning and Zoning Board recommend to the City of Riviera Beach City to DENY approval of the Gateway Mixed Use project.",
+        "page": 3,
+        "verified": true,
+        "date": "2026-12-10",
+        "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=677"
+      },
+      "timeline": [
+        {
+          "date": "2026-12-10",
+          "body": "Event,Planning and Zoning Board Meeting",
+          "action": "recommend to deny approval",
+          "summary": "An ordinance to rezone multiple parcels from Downtown Core and Multiple Family/Hotel District to Inlet Harbor Center-Planned Unit Development (IHC-PUD) for the Gateway Mixed Use project.",
+          "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=677",
+          "addresses": []
+        }
+      ],
+      "appearance_count": 1,
+      "first_date": "2026-12-10",
+      "latest_date": "2026-12-10",
+      "next_date": "2026-12-10",
+      "next_body_meeting": {
+        "date": "2026-12-10",
+        "title": "Event,Planning and Zoning Board Meeting",
+        "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=677"
+      },
+      "entities": [
+        {
+          "name": "Lake Drive Property Owners LLC",
+          "role": "applicant"
+        }
+      ],
+      "amount": null,
+      "questions": [
+        "What can be built under the new zoning that cannot be built now?",
+        "Who owns the land and who is the applicant?",
+        "What did staff and neighbors say?"
+      ],
+      "score": 45,
+      "web": {
+        "checked": false,
+        "mentions": []
+      },
+      "first_seen": "2026-12-03",
+      "is_new": true
+    },
+    {
+      "key": "RIVBEACH|case|VIIB",
+      "type": "address",
+      "title": "Future land use map amendment from residential to downtown mixed use",
+      "address": "VII.b",
+      "munis": [
+        "RIVBEACH"
+      ],
+      "muni_names": "City of Riviera Beach",
+      "body": "Event,Planning and Zoning Board Meeting",
+      "kind": "comp_plan_amendment",
+      "kind_label": "Comp plan change",
+      "group": "zoning",
+      "signals": [
+        {
+          "id": "kind",
+          "label": "Comp plan change",
+          "tone": "warn"
+        },
+        {
+          "id": "upcoming",
+          "label": "On Dec 10 agenda",
+          "tone": "success"
+        }
+      ],
+      "hypothesis": false,
+      "hypothesis_text": null,
+      "hook": "An ordinance amending the Future Land Use Map to change specific parcels from High Density Multiple Family Residential to Downtown Mixed Use.",
+      "evidence": {
+        "quote": "Planning and Zoning Staff recommend that the Planning and Zoning Board recommend that the Riviera Beach City Council DENY the proposed Future Land Use Map amendment.",
+        "page": null,
+        "verified": false,
+        "date": "2026-12-10",
+        "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=677"
+      },
+      "timeline": [
+        {
+          "date": "2026-12-10",
+          "body": "Event,Planning and Zoning Board Meeting",
+          "action": "recommend to deny",
+          "summary": "An ordinance amending the Future Land Use Map to change specific parcels from High Density Multiple Family Residential to Downtown Mixed Use.",
+          "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=677",
+          "addresses": []
+        }
+      ],
+      "appearance_count": 1,
+      "first_date": "2026-12-10",
+      "latest_date": "2026-12-10",
+      "next_date": "2026-12-10",
+      "next_body_meeting": {
+        "date": "2026-12-10",
+        "title": "Event,Planning and Zoning Board Meeting",
+        "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=677"
+      },
+      "entities": [],
+      "amount": null,
+      "questions": [
+        "Which parcels does this affect and who owns them?",
+        "What density or use change does it allow?",
+        "Is a specific developer behind the request?"
+      ],
+      "score": 43,
+      "web": {
+        "checked": false,
+        "mentions": []
+      },
+      "first_seen": "2026-12-03",
+      "is_new": true
+    },
+    {
+      "key": "RIVBEACH|case|VIIC",
+      "type": "address",
+      "title": "Special exception and site plan approval for Gateway Mixed-Use development",
+      "address": "VII.c",
+      "munis": [
+        "RIVBEACH"
+      ],
+      "muni_names": "City of Riviera Beach",
+      "body": "Event,Planning and Zoning Board Meeting",
+      "kind": "site_plan",
+      "kind_label": "Site plan",
+      "group": "development",
+      "signals": [
+        {
+          "id": "kind",
+          "label": "Site plan",
+          "tone": "info"
+        },
+        {
+          "id": "upcoming",
+          "label": "On Dec 10 agenda",
+          "tone": "success"
+        }
+      ],
+      "hypothesis": false,
+      "hypothesis_text": null,
+      "hook": "A resolution for a special exception for a PUD and site plan approval for 266 residential units, retail, commercial, restaurant uses, and a marina.",
+      "evidence": {
+        "quote": "The Planning and Zoning Staff recommend that the Planning and Zoning Board recommend that the Riviera Beach City Council DENY approval of the Special Exception and Site Plan request for the Gateway Mixed Use Project.",
+        "page": 6,
+        "verified": true,
+        "date": "2026-12-10",
+        "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=677"
+      },
+      "timeline": [
+        {
+          "date": "2026-12-10",
+          "body": "Event,Planning and Zoning Board Meeting",
+          "action": "recommend to deny",
+          "summary": "A resolution for a special exception for a PUD and site plan approval for 266 residential units, retail, commercial, restaurant uses, and a marina.",
+          "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=677",
+          "addresses": []
+        }
+      ],
+      "appearance_count": 1,
+      "first_date": "2026-12-10",
+      "latest_date": "2026-12-10",
+      "next_date": "2026-12-10",
+      "next_body_meeting": {
+        "date": "2026-12-10",
+        "title": "Event,Planning and Zoning Board Meeting",
+        "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=677"
+      },
+      "entities": [],
+      "amount": null,
+      "questions": [
+        "Who is the developer, and what is the unit count or square footage?",
+        "What conditions were attached to the approval?",
+        "What do the traffic and drainage reviews say?"
+      ],
+      "score": 33,
+      "web": {
+        "checked": false,
+        "mentions": []
+      },
+      "first_seen": "2026-12-03",
       "is_new": true
     },
     {
@@ -1519,7 +1614,11 @@
       "first_date": "2026-07-15",
       "latest_date": "2026-11-19",
       "next_date": null,
-      "next_body_meeting": null,
+      "next_body_meeting": {
+        "date": "2026-12-10",
+        "title": "Event,Planning and Zoning Board Meeting",
+        "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=677"
+      },
       "entities": [
         {
           "name": "Florida Public Utilities Company",
@@ -2214,6 +2313,93 @@
       "is_new": false
     },
     {
+      "key": "RIVBEACH|case|ORDINANCENUMBER4321",
+      "type": "address",
+      "title": "Ordinance 4321 for a new program authorizing affordable housing on religious institution property",
+      "address": "Ordinance Number 4321",
+      "munis": [
+        "RIVBEACH"
+      ],
+      "muni_names": "City of Riviera Beach",
+      "body": "Event,City Council",
+      "kind": "rezoning",
+      "kind_label": "Rezoning",
+      "group": "zoning",
+      "signals": [
+        {
+          "id": "kind",
+          "label": "Rezoning",
+          "tone": "warn"
+        },
+        {
+          "id": "repeat",
+          "label": "On 3 agendas",
+          "tone": "warn"
+        },
+        {
+          "id": "wording_changed",
+          "label": "Agenda wording changed",
+          "tone": "warn"
+        }
+      ],
+      "hypothesis": false,
+      "hypothesis_text": null,
+      "hook": "An ordinance is considered to amend zoning definitions and supplemental regulations to implement a local program for the administrative approval of affordable housing on certain properties owned by religious institutions. On agendas 3 times since Aug 13. The agenda wording differs between Aug 13 and Dec 2. Compare the two entries.",
+      "evidence": {
+        "quote": "Ordinance Number 4321: An Ordinance of the City Council of the City of Riviera Beach, Palm Beach County, Florida, amending the Code of Ordinances, Chapter 31",
+        "page": 6,
+        "verified": true,
+        "date": "2026-12-02",
+        "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=783"
+      },
+      "timeline": [
+        {
+          "date": "2026-08-13",
+          "body": "Event,Planning and Zoning Board Meeting",
+          "action": "recommend approval",
+          "summary": "An ordinance amending zoning regulations to create a new section authorizing administrative approval of affordable housing on property owned by religious institutions.",
+          "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=670",
+          "addresses": []
+        },
+        {
+          "date": "2026-09-22",
+          "body": "Event,City Council",
+          "action": "approve",
+          "summary": "An ordinance amending the zoning code to define religious institutions and create a local program authorizing administrative approval of affordable housing on religious property.",
+          "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=781",
+          "addresses": []
+        },
+        {
+          "date": "2026-12-02",
+          "body": "Event,City Council",
+          "action": "second and final reading",
+          "summary": "An ordinance is considered to amend zoning definitions and supplemental regulations to implement a local program for the administrative approval of affordable housing on certain properties owned by religious institutions.",
+          "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=783",
+          "addresses": []
+        }
+      ],
+      "appearance_count": 3,
+      "first_date": "2026-08-13",
+      "latest_date": "2026-12-02",
+      "next_date": null,
+      "next_body_meeting": null,
+      "entities": [],
+      "amount": null,
+      "questions": [
+        "What changed between the Aug 13 and Dec 2 versions of this item?",
+        "What can be built under the new zoning that cannot be built now?",
+        "Who owns the land and who is the applicant?",
+        "What did staff and neighbors say?"
+      ],
+      "score": 62,
+      "web": {
+        "checked": false,
+        "mentions": []
+      },
+      "first_seen": "2026-11-21",
+      "is_new": false
+    },
+    {
       "key": "WESTLAKE|case|ORDINANCE202609",
       "type": "address",
       "title": "Large-scale future land use map amendment for 22.617 acres at Westlake West",
@@ -2880,11 +3066,7 @@
       "first_date": "2026-06-17",
       "latest_date": "2026-07-15",
       "next_date": null,
-      "next_body_meeting": {
-        "date": "2026-12-02",
-        "title": "Event,City Council",
-        "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=783"
-      },
+      "next_body_meeting": null,
       "entities": [],
       "amount": 115000000,
       "questions": [
@@ -3315,7 +3497,11 @@
       "first_date": "2026-09-09",
       "latest_date": "2026-09-09",
       "next_date": null,
-      "next_body_meeting": null,
+      "next_body_meeting": {
+        "date": "2026-12-10",
+        "title": "Event,Community Redevelopment Agency",
+        "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=757"
+      },
       "entities": [
         {
           "name": "Marina Annex Housing, LLC",
@@ -3389,7 +3575,11 @@
       "first_date": "2026-10-14",
       "latest_date": "2026-10-14",
       "next_date": null,
-      "next_body_meeting": null,
+      "next_body_meeting": {
+        "date": "2026-12-10",
+        "title": "Event,Community Redevelopment Agency",
+        "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=757"
+      },
       "entities": [],
       "amount": 100000,
       "questions": [
@@ -3586,7 +3776,11 @@
       "first_date": "2026-06-10",
       "latest_date": "2026-11-23",
       "next_date": null,
-      "next_body_meeting": null,
+      "next_body_meeting": {
+        "date": "2026-12-10",
+        "title": "Event,Community Redevelopment Agency",
+        "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=757"
+      },
       "entities": [
         {
           "name": "Centurion Security Group, LLC",
@@ -3613,6 +3807,87 @@
         "mentions": []
       },
       "first_seen": "2026-11-21",
+      "is_new": false
+    },
+    {
+      "key": "RIVBEACH|case|ORDINANCENUMBER4327",
+      "type": "address",
+      "title": "Ordinance 4327 adopting comprehensive plan updates and map series amendments",
+      "address": "Ordinance Number 4327",
+      "munis": [
+        "RIVBEACH"
+      ],
+      "muni_names": "City of Riviera Beach",
+      "body": "Event,City Council",
+      "kind": "comp_plan_amendment",
+      "kind_label": "Comp plan change",
+      "group": "zoning",
+      "signals": [
+        {
+          "id": "kind",
+          "label": "Comp plan change",
+          "tone": "warn"
+        },
+        {
+          "id": "repeat",
+          "label": "On 3 agendas",
+          "tone": "warn"
+        }
+      ],
+      "hypothesis": false,
+      "hypothesis_text": null,
+      "hook": "An ordinance on first reading to adopt amendments to the city's comprehensive plan, incorporating updated goals, objectives, policies, and an updated map series. On agendas 3 times since Sep 24.",
+      "evidence": {
+        "quote": "Ordinance Number 4327: An Ordinance of the City Council of the City of Riviera Beach, Palm Beach County, Florida, adopting amendments to the Comprehensive Plan",
+        "page": 7,
+        "verified": true,
+        "date": "2026-12-02",
+        "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=783"
+      },
+      "timeline": [
+        {
+          "date": "2026-09-24",
+          "body": "Event,Planning and Zoning Board Meeting",
+          "action": "recommend approval",
+          "summary": "The Planning and Zoning Board, acting as the Local Planning Agency, recommends that the City Council approve the update to the Comprehensive Plan, including goals, objectives, policies, and an updated Map Series.",
+          "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=673",
+          "addresses": []
+        },
+        {
+          "date": "2026-11-04",
+          "body": "Event,City Council",
+          "action": "approve",
+          "summary": "Adopts comprehensive plan amendments to update goals, objectives, policies, and the map series.",
+          "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=786",
+          "addresses": []
+        },
+        {
+          "date": "2026-12-02",
+          "body": "Event,City Council",
+          "action": "first reading",
+          "summary": "An ordinance on first reading to adopt amendments to the city's comprehensive plan, incorporating updated goals, objectives, policies, and an updated map series.",
+          "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=783",
+          "addresses": []
+        }
+      ],
+      "appearance_count": 3,
+      "first_date": "2026-09-24",
+      "latest_date": "2026-12-02",
+      "next_date": null,
+      "next_body_meeting": null,
+      "entities": [],
+      "amount": null,
+      "questions": [
+        "Which parcels does this affect and who owns them?",
+        "What density or use change does it allow?",
+        "Is a specific developer behind the request?"
+      ],
+      "score": 48,
+      "web": {
+        "checked": false,
+        "mentions": []
+      },
+      "first_seen": "2026-11-27",
       "is_new": false
     },
     {
@@ -4210,11 +4485,7 @@
       "first_date": "2026-08-13",
       "latest_date": "2026-09-22",
       "next_date": null,
-      "next_body_meeting": {
-        "date": "2026-12-02",
-        "title": "Event,City Council",
-        "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=783"
-      },
+      "next_body_meeting": null,
       "entities": [
         {
           "name": "Schmidt Nichols",
@@ -4301,11 +4572,7 @@
       "first_date": "2026-09-02",
       "latest_date": "2026-10-07",
       "next_date": null,
-      "next_body_meeting": {
-        "date": "2026-12-02",
-        "title": "Event,City Council",
-        "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=783"
-      },
+      "next_body_meeting": null,
       "entities": [],
       "amount": null,
       "questions": [
@@ -4693,6 +4960,84 @@
       "is_new": false
     },
     {
+      "key": "RIVBEACH|case|ORDINANCENUMBER4279",
+      "type": "address",
+      "title": "Ordinance 4279 regarding a zoning code text amendment for high density multifamily",
+      "address": "Ordinance Number 4279",
+      "munis": [
+        "RIVBEACH"
+      ],
+      "muni_names": "City of Riviera Beach",
+      "body": "Event,City Council",
+      "kind": "rezoning",
+      "kind_label": "Rezoning",
+      "group": "zoning",
+      "signals": [
+        {
+          "id": "kind",
+          "label": "Rezoning",
+          "tone": "warn"
+        },
+        {
+          "id": "repeat",
+          "label": "On 2 agendas",
+          "tone": "info"
+        }
+      ],
+      "hypothesis": false,
+      "hypothesis_text": null,
+      "hook": "An ordinance is considered on second reading approving a zoning code text amendment for minimum building setbacks and creating a parks and recreation trust fund in the RM-20 High Density Multifamily Dwelling District. On agendas 2 times since Oct 21.",
+      "evidence": {
+        "quote": "Ordinance Number 4279: An Ordinance of the City Council of the City of Riviera Beach, Palm Beach County, Florida, approving a zoning code text amendment (ZA-24-0005)",
+        "page": 5,
+        "verified": true,
+        "date": "2026-12-02",
+        "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=783"
+      },
+      "timeline": [
+        {
+          "date": "2026-10-21",
+          "body": "Event,City Council",
+          "action": "approve",
+          "summary": "The applicant HHC Singer Island, LLC requested a zoning code text amendment to amend minimum building setbacks and create a Parks and Recreation Trust Fund.",
+          "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=787",
+          "addresses": []
+        },
+        {
+          "date": "2026-12-02",
+          "body": "Event,City Council",
+          "action": "second and final reading",
+          "summary": "An ordinance is considered on second reading approving a zoning code text amendment for minimum building setbacks and creating a parks and recreation trust fund in the RM-20 High Density Multifamily Dwelling District.",
+          "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=783",
+          "addresses": []
+        }
+      ],
+      "appearance_count": 2,
+      "first_date": "2026-10-21",
+      "latest_date": "2026-12-02",
+      "next_date": null,
+      "next_body_meeting": null,
+      "entities": [
+        {
+          "name": "HHC Singer Island, LLC",
+          "role": "applicant"
+        }
+      ],
+      "amount": null,
+      "questions": [
+        "What can be built under the new zoning that cannot be built now?",
+        "Who owns the land and who is the applicant?",
+        "What did staff and neighbors say?"
+      ],
+      "score": 40,
+      "web": {
+        "checked": false,
+        "mentions": []
+      },
+      "first_seen": "2026-11-27",
+      "is_new": false
+    },
+    {
       "key": "DELRAY|case|ORDINANCENO3426",
       "type": "address",
       "title": "Ordinance amending land development regulations and establishing new impact fees",
@@ -4985,7 +5330,11 @@
       "first_date": "2026-10-14",
       "latest_date": "2026-10-14",
       "next_date": null,
-      "next_body_meeting": null,
+      "next_body_meeting": {
+        "date": "2026-12-10",
+        "title": "Event,Community Redevelopment Agency",
+        "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=757"
+      },
       "entities": [],
       "amount": 838000,
       "questions": [
@@ -5190,380 +5539,6 @@
       },
       "first_seen": "2026-12-01",
       "is_new": false
-    },
-    {
-      "key": "WESTLAKE|case|ORDINANCENO202611",
-      "type": "address",
-      "title": "Second reading for ordinance establishing regulations and definitions for synthetic turf",
-      "address": "Ordinance No. 2026-11",
-      "munis": [
-        "WESTLAKE"
-      ],
-      "muni_names": "City of Westlake",
-      "body": "City Council Regular Meeting",
-      "kind": "comp_plan_amendment",
-      "kind_label": "Comp plan change",
-      "group": "zoning",
-      "signals": [
-        {
-          "id": "kind",
-          "label": "Comp plan change",
-          "tone": "warn"
-        },
-        {
-          "id": "repeat",
-          "label": "On 2 agendas",
-          "tone": "info"
-        }
-      ],
-      "hypothesis": false,
-      "hypothesis_text": null,
-      "hook": "The City Council is holding a second reading on an ordinance to amend the code of ordinances to establish a definition and regulations for synthetic turf. On agendas 2 times since Nov 10.",
-      "evidence": {
-        "quote": "SECOND READING Ordinance No. 2026-11 - Synthetic Turf Regulations",
-        "page": 2,
-        "verified": true,
-        "date": "2026-12-01",
-        "link": "https://mccmeetings.blob.core.usgovcloudapi.net/westlakefl-pubu/MEET-Agenda-2634067dfa81411f9a3044268d339bb6.pdf"
-      },
-      "timeline": [
-        {
-          "date": "2026-11-10",
-          "body": "City Council Regular Meeting",
-          "action": "first reading",
-          "summary": "An ordinance is introduced to amend landscaping and general code provisions to establish a definition and regulations for synthetic turf.",
-          "link": "https://mccmeetings.blob.core.usgovcloudapi.net/westlakefl-pubu/MEET-Agenda-03996a538be94d01a43e193b329b39f0.pdf",
-          "addresses": []
-        },
-        {
-          "date": "2026-12-01",
-          "body": "City Council Regular Meeting",
-          "action": "second reading",
-          "summary": "The City Council is holding a second reading on an ordinance to amend the code of ordinances to establish a definition and regulations for synthetic turf.",
-          "link": "https://mccmeetings.blob.core.usgovcloudapi.net/westlakefl-pubu/MEET-Agenda-2634067dfa81411f9a3044268d339bb6.pdf",
-          "addresses": []
-        }
-      ],
-      "appearance_count": 2,
-      "first_date": "2026-11-10",
-      "latest_date": "2026-12-01",
-      "next_date": null,
-      "next_body_meeting": null,
-      "entities": [],
-      "amount": null,
-      "questions": [
-        "Which parcels does this affect and who owns them?",
-        "What density or use change does it allow?",
-        "Is a specific developer behind the request?"
-      ],
-      "score": 38,
-      "web": {
-        "checked": false,
-        "mentions": []
-      },
-      "first_seen": "2026-11-24",
-      "is_new": false
-    },
-    {
-      "key": "DELRAY|case|ORDINANCENO4026",
-      "type": "address",
-      "title": "Amendment to the Community Redevelopment Plan for Delray Beach",
-      "address": "ORDINANCE NO. 40-26",
-      "munis": [
-        "DELRAY"
-      ],
-      "muni_names": "City of Delray Beach",
-      "body": "City Commission",
-      "kind": "cra_property",
-      "kind_label": "CRA property",
-      "group": "land",
-      "signals": [
-        {
-          "id": "kind",
-          "label": "CRA property",
-          "tone": "info"
-        },
-        {
-          "id": "repeat",
-          "label": "On 2 agendas",
-          "tone": "info"
-        }
-      ],
-      "hypothesis": false,
-      "hypothesis_text": null,
-      "hook": "The City Commission approved an ordinance amending the Community Redevelopment Plan pursuant to Florida Statute 163.360 on second reading. On agendas 2 times since Sep 8.",
-      "evidence": {
-        "quote": "ORDINANCE NO. 40-26: AN ORDINANCE OF THE CITY COMMISSION OF THE CITY OF DELRAY BEACH, FLORIDA, AMENDING THE COMMUNITY REDEVELOPMENT PLAN",
-        "page": null,
-        "verified": true,
-        "date": "2026-10-06",
-        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4629&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
-      },
-      "timeline": [
-        {
-          "date": "2026-09-08",
-          "body": "City Commission",
-          "action": "approved on first reading",
-          "summary": "An ordinance was approved on first reading to amend the community redevelopment plan, finding modifications consistent with the comprehensive plan and state statutes.",
-          "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4627&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314",
-          "addresses": []
-        },
-        {
-          "date": "2026-10-06",
-          "body": "City Commission",
-          "action": "second reading/public hearing",
-          "summary": "The City Commission approved an ordinance amending the Community Redevelopment Plan pursuant to Florida Statute 163.360 on second reading.",
-          "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4629&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314",
-          "addresses": []
-        }
-      ],
-      "appearance_count": 2,
-      "first_date": "2026-09-08",
-      "latest_date": "2026-10-06",
-      "next_date": null,
-      "next_body_meeting": {
-        "date": "2026-12-08",
-        "title": "City Commission",
-        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4633&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
-      },
-      "entities": [],
-      "amount": null,
-      "questions": [
-        "Who is getting CRA property or money, and on what terms?",
-        "Was it competitively bid or offered?"
-      ],
-      "score": 34,
-      "web": {
-        "checked": false,
-        "mentions": []
-      },
-      "first_seen": "2026-12-02",
-      "is_new": true
-    },
-    {
-      "key": "RIVBEACH|addr|1851 broadway",
-      "type": "address",
-      "title": "Approve transfer of city-owned real property to the Riviera Beach Community Redevelopment Agency",
-      "address": "1851 Broadway",
-      "munis": [
-        "RIVBEACH"
-      ],
-      "muni_names": "City of Riviera Beach",
-      "body": "Event,City Council",
-      "kind": "cra_property",
-      "kind_label": "CRA property",
-      "group": "land",
-      "signals": [
-        {
-          "id": "kind",
-          "label": "CRA property",
-          "tone": "info"
-        },
-        {
-          "id": "repeat",
-          "label": "On 2 agendas",
-          "tone": "info"
-        }
-      ],
-      "hypothesis": false,
-      "hypothesis_text": null,
-      "hook": "The city is authorizing the transfer of certain city-owned real property to the CRA to consolidate with CRA-owned property for the proposed 1851 Development. On agendas 2 times since Oct 7.",
-      "evidence": {
-        "quote": "Resolution Number 122-26: A Resolution of the City Council of the City of Riviera Beach, Florida, authorizing the transfer of certain City-Owned real property to the Riviera Beach Community Redevelopment Agency (RBCRA);",
-        "page": 10,
-        "verified": true,
-        "date": "2026-10-21",
-        "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=787"
-      },
-      "timeline": [
-        {
-          "date": "2026-10-07",
-          "body": "Event,City Council",
-          "action": "approve",
-          "summary": "The city council will consider transferring city-owned real property to the Riviera Beach Community Redevelopment Agency to consolidate with CRA-owned property for redevelopment in connection with the proposed 1851 Development.",
-          "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=788",
-          "addresses": [
-            "1851 Broadway"
-          ]
-        },
-        {
-          "date": "2026-10-21",
-          "body": "Event,City Council",
-          "action": "approve",
-          "summary": "The city is authorizing the transfer of certain city-owned real property to the CRA to consolidate with CRA-owned property for the proposed 1851 Development.",
-          "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=787",
-          "addresses": [
-            "1851 Broadway"
-          ]
-        }
-      ],
-      "appearance_count": 2,
-      "first_date": "2026-10-07",
-      "latest_date": "2026-10-21",
-      "next_date": null,
-      "next_body_meeting": {
-        "date": "2026-12-02",
-        "title": "Event,City Council",
-        "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=783"
-      },
-      "entities": [
-        {
-          "name": "Forest Development",
-          "role": "developer"
-        }
-      ],
-      "amount": null,
-      "questions": [
-        "Who is getting CRA property or money, and on what terms?",
-        "Was it competitively bid or offered?"
-      ],
-      "score": 34,
-      "web": {
-        "checked": false,
-        "mentions": []
-      },
-      "first_seen": "2026-12-02",
-      "is_new": true
-    },
-    {
-      "key": "DELRAY|addr|216 nw 8th ave",
-      "type": "address",
-      "title": "Request to issue RFP for disposition of vacant lot for housing",
-      "address": "216 NW 8th Avenue",
-      "munis": [
-        "DELRAY"
-      ],
-      "muni_names": "City of Delray Beach",
-      "body": "Community Redevelopment Agency",
-      "kind": "cra_property",
-      "kind_label": "CRA property",
-      "group": "land",
-      "signals": [
-        {
-          "id": "kind",
-          "label": "CRA property",
-          "tone": "info"
-        },
-        {
-          "id": "repeat",
-          "label": "On 2 agendas",
-          "tone": "info"
-        }
-      ],
-      "hypothesis": false,
-      "hypothesis_text": null,
-      "hook": "The CRA board is asked to issue an RFP for the disposition of a CRA-owned vacant lot to develop affordable or workforce housing. On agendas 2 times since Jul 23.",
-      "evidence": {
-        "quote": "REQUEST TO ISSUE REQUEST FOR PROPOSALS CRA NO. 2026-08 FOR THE DISPOSITION OF ONE CRA-OWNED VACANT LOT LOCATED AT 216 NW 8th AVENUE FOR THE DEVELOPMENT OF AFFORDABLE/WORKFORCE HOUSING",
-        "page": null,
-        "verified": true,
-        "date": "2026-11-18",
-        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4646&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
-      },
-      "timeline": [
-        {
-          "date": "2026-07-23",
-          "body": "Community Redevelopment Agency",
-          "action": "discuss",
-          "summary": "Discussion and direction regarding the request for proposals for the disposition of a CRA-owned vacant lot for the development of affordable and workforce housing.",
-          "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4643&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314",
-          "addresses": [
-            "216 NW 8th Avenue"
-          ]
-        },
-        {
-          "date": "2026-11-18",
-          "body": "Community Redevelopment Agency",
-          "action": "REQUEST TO ISSUE REQUEST FOR PROPOSALS",
-          "summary": "The CRA board is asked to issue an RFP for the disposition of a CRA-owned vacant lot to develop affordable or workforce housing.",
-          "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4646&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314",
-          "addresses": [
-            "216 NW 8th Avenue"
-          ]
-        }
-      ],
-      "appearance_count": 2,
-      "first_date": "2026-07-23",
-      "latest_date": "2026-11-18",
-      "next_date": null,
-      "next_body_meeting": null,
-      "entities": [],
-      "amount": null,
-      "questions": [
-        "Who is getting CRA property or money, and on what terms?",
-        "Was it competitively bid or offered?"
-      ],
-      "score": 34,
-      "web": {
-        "checked": false,
-        "mentions": []
-      },
-      "first_seen": "2026-12-02",
-      "is_new": true
-    },
-    {
-      "key": "DELRAY|case|260793",
-      "type": "address",
-      "title": "Approve conditional use and waivers for multi-family housing in general commercial district",
-      "address": "26-0793",
-      "munis": [
-        "DELRAY"
-      ],
-      "muni_names": "City of Delray Beach",
-      "body": "City Commission",
-      "kind": "rezoning",
-      "kind_label": "Rezoning",
-      "group": "zoning",
-      "signals": [
-        {
-          "id": "kind",
-          "label": "Rezoning",
-          "tone": "warn"
-        }
-      ],
-      "hypothesis": false,
-      "hypothesis_text": null,
-      "hook": "The city approved a conditional use for free-standing multi-family housing in the general commercial zoning district along with multiple land development regulation waivers.",
-      "evidence": {
-        "quote": "APPROVING A CONDITIONAL USE TO ALLOW FREE-STANDING MULTIPLE-FAMILY HOUSING IN THE GENERAL COMMERCIAL ZONING DISTRICT",
-        "page": null,
-        "verified": true,
-        "date": "2026-07-14",
-        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4621&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
-      },
-      "timeline": [
-        {
-          "date": "2026-07-14",
-          "body": "City Commission",
-          "action": "approve",
-          "summary": "The city approved a conditional use for free-standing multi-family housing in the general commercial zoning district along with multiple land development regulation waivers.",
-          "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4621&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314",
-          "addresses": []
-        }
-      ],
-      "appearance_count": 1,
-      "first_date": "2026-07-14",
-      "latest_date": "2026-07-14",
-      "next_date": null,
-      "next_body_meeting": {
-        "date": "2026-12-08",
-        "title": "City Commission",
-        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4633&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
-      },
-      "entities": [],
-      "amount": null,
-      "questions": [
-        "What can be built under the new zoning that cannot be built now?",
-        "Who owns the land and who is the applicant?",
-        "What did staff and neighbors say?"
-      ],
-      "score": 30,
-      "web": {
-        "checked": false,
-        "mentions": []
-      },
-      "first_seen": "2026-12-02",
-      "is_new": true
     }
   ]
 }

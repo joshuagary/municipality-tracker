@@ -3538,5 +3538,59 @@
     "time": "6:00 PM",
     "type": "removed",
     "detected_at": "2026-12-02T20:34:53.986749+00:00"
+  },
+  {
+    "muni_short": "PBC",
+    "muni_full": "Palm Beach County",
+    "title": "Board of County Commissioners Meeting",
+    "date": "2026-12-08",
+    "type": "added",
+    "time": "9:30 AM",
+    "detected_at": "2026-12-04T00:09:53.088251+00:00"
+  },
+  {
+    "muni_short": "BOCA",
+    "muni_full": "City of Boca Raton",
+    "title": "Boca Raton Housing Authority - Pre-Workshop Meeting",
+    "date": "2027-01-26",
+    "type": "added",
+    "time": "5:30 PM",
+    "detected_at": "2026-12-04T00:09:53.088251+00:00"
+  },
+  {
+    "muni_short": "BOCA",
+    "muni_full": "City of Boca Raton",
+    "title": "Boca Raton Housing Authority",
+    "date": "2027-01-27",
+    "type": "added",
+    "time": "5:30 PM",
+    "detected_at": "2026-12-04T00:09:53.088251+00:00"
+  },
+  {
+    "muni_short": "PBG",
+    "muni_full": "City of Palm Beach Gardens",
+    "title": "Community Development Block Grant Program Year 2025 Consolidated Annual Performance and Evaluation Report (CAPER) Public Hearing",
+    "date": "2026-12-18",
+    "type": "added",
+    "time": "10:00 AM",
+    "detected_at": "2026-12-04T00:09:53.088251+00:00"
+  },
+  {
+    "muni_short": "RIVBEACH",
+    "muni_full": "City of Riviera Beach",
+    "title": "Event,Community Redevelopment Agency",
+    "date": "2026-12-10",
+    "type": "added",
+    "time": "6:00 PM",
+    "detected_at": "2026-12-04T00:09:53.088251+00:00"
+  },
+  {
+    "muni_short": "RIVBEACH",
+    "muni_full": "City of Riviera Beach",
+    "title": "Event,Planning and Zoning Board Meeting",
+    "date": "2026-12-10",
+    "type": "added",
+    "time": "6:30 PM",
+    "detected_at": "2026-12-04T00:09:53.088251+00:00"
   }
 ]
