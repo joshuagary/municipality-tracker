@@ -1,95 +1,5 @@
 [
   {
-    "muni_short": "WPB",
-    "muni_full": "City of West Palm Beach",
-    "title": "Plans & Plats Review Committee",
-    "date": "2026-10-22",
-    "type": "modified",
-    "time": "01:00 PM",
-    "fields_changed": {
-      "has_agenda": {
-        "old": false,
-        "new": true
-      }
-    },
-    "detected_at": "2026-10-20T03:54:01.898084+00:00"
-  },
-  {
-    "muni_short": "WESTLAKE",
-    "muni_full": "City of Westlake",
-    "title": "Local Planning Agency Meeting",
-    "date": "2026-11-10",
-    "type": "added",
-    "time": "5:30 PM",
-    "detected_at": "2026-10-20T03:54:01.898084+00:00"
-  },
-  {
-    "muni_short": "WESTLAKE",
-    "muni_full": "City of Westlake",
-    "title": "Planning and Zoning Board Meeting",
-    "date": "2026-11-10",
-    "type": "added",
-    "time": "5:00 PM",
-    "detected_at": "2026-10-20T03:54:01.898084+00:00"
-  },
-  {
-    "muni_short": "JUNOBEACH",
-    "muni_full": "Town of Juno Beach",
-    "title": "Town Council Regular Meeting",
-    "date": "2026-11-18",
-    "type": "added",
-    "time": "5:30 PM",
-    "detected_at": "2026-10-20T03:54:01.898084+00:00"
-  },
-  {
-    "muni_short": "JUNOBEACH",
-    "muni_full": "Town of Juno Beach",
-    "title": "Town Council Special Meeting",
-    "date": "2026-10-28",
-    "type": "added",
-    "time": "5:30 PM",
-    "detected_at": "2026-10-20T03:54:01.898084+00:00"
-  },
-  {
-    "muni_short": "BOYNTON",
-    "muni_full": "City of Boynton Beach",
-    "title": "City Commission Meeting October 20, 2026 100 E. Ocean Avenue Event Details",
-    "date": "2026-10-20",
-    "type": "modified",
-    "time": "9:00 AM",
-    "fields_changed": {
-      "time": {
-        "old": "6:00 PM",
-        "new": "9:00 AM"
-      }
-    },
-    "detected_at": "2026-10-21T03:43:59.967251+00:00"
-  },
-  {
-    "muni_short": "DELRAY",
-    "muni_full": "City of Delray Beach",
-    "title": "Community Redevelopment Agency",
-    "date": "2026-10-27",
-    "type": "added",
-    "time": "4:00 PM",
-    "detected_at": "2026-10-21T03:43:59.967251+00:00"
-  },
-  {
-    "muni_short": "NPB",
-    "muni_full": "Village of North Palm Beach",
-    "title": "Village Council Meeting",
-    "date": "2026-10-22",
-    "type": "modified",
-    "time": "2:37 PM",
-    "fields_changed": {
-      "time": {
-        "old": "6:00 PM",
-        "new": "2:37 PM"
-      }
-    },
-    "detected_at": "2026-10-21T03:43:59.967251+00:00"
-  },
-  {
     "muni_short": "PALMBEACH",
     "muni_full": "Town of Palm Beach",
     "title": "Local Planning Agency (LPA)",
@@ -3592,5 +3502,83 @@
     "type": "added",
     "time": "6:30 PM",
     "detected_at": "2026-12-04T00:09:53.088251+00:00"
+  },
+  {
+    "muni_short": "BOYNTON",
+    "muni_full": "City of Boynton Beach",
+    "title": "City Commission Agenda Review Workshop December 10, 2026 100 E. Ocean Avenue Event Details",
+    "date": "2026-12-10",
+    "type": "added",
+    "time": "6:00 PM",
+    "detected_at": "2026-12-05T06:33:34.207174+00:00"
+  },
+  {
+    "muni_short": "DELRAY",
+    "muni_full": "City of Delray Beach",
+    "title": "Planning and Zoning Board",
+    "date": "2026-12-14",
+    "type": "added",
+    "time": "5:01 PM",
+    "detected_at": "2026-12-05T06:33:34.207174+00:00"
+  },
+  {
+    "muni_short": "RIVBEACH",
+    "muni_full": "City of Riviera Beach",
+    "title": "Event,Community Redevelopment Agency",
+    "date": "2026-12-15",
+    "type": "added",
+    "time": "6:00 PM",
+    "detected_at": "2026-12-05T06:33:34.207174+00:00"
+  },
+  {
+    "muni_short": "JUNOBEACH",
+    "muni_full": "Town of Juno Beach",
+    "title": "Planning and Zoning Board",
+    "date": "2027-01-04",
+    "type": "added",
+    "time": "4:00 PM",
+    "detected_at": "2026-12-05T06:33:34.207174+00:00"
+  },
+  {
+    "muni_short": "MANALAPAN",
+    "muni_full": "Town of Manalapan",
+    "title": "Town Commission Meeting",
+    "date": "2026-12-08",
+    "type": "modified",
+    "time": "6:00 PM",
+    "fields_changed": {
+      "has_agenda": {
+        "old": false,
+        "new": true
+      }
+    },
+    "detected_at": "2026-12-05T06:33:34.207174+00:00"
+  },
+  {
+    "muni_short": "NPB",
+    "muni_full": "Village of North Palm Beach",
+    "title": "Village Council Regular Session",
+    "date": "2026-12-10",
+    "type": "added",
+    "time": "6:00 PM",
+    "detected_at": "2026-12-05T06:33:34.207174+00:00"
+  },
+  {
+    "muni_short": "WPB",
+    "muni_full": "City of West Palm Beach",
+    "title": "Mayor/Commission Work Session",
+    "date": "2026-12-14",
+    "time": "10:00 AM",
+    "type": "removed",
+    "detected_at": "2026-12-05T06:33:34.207174+00:00"
+  },
+  {
+    "muni_short": "RIVBEACH",
+    "muni_full": "City of Riviera Beach",
+    "title": "Event,Community Redevelopment Agency",
+    "date": "2026-12-10",
+    "time": "6:00 PM",
+    "type": "removed",
+    "detected_at": "2026-12-05T06:33:34.207174+00:00"
   }
 ]

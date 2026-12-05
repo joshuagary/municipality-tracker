@@ -11525,13 +11525,13 @@
    "items": []
   },
   "WPB|2026-12-07|city commission meeting": {
-   "doc_hash": "95135c0f50ebb951",
-   "analyzed_at": "2026-12-03",
+   "doc_hash": "e45eaa06d804557d",
+   "analyzed_at": "2026-12-05",
    "items": []
   },
   "WPB|2026-12-21|city commission meeting": {
-   "doc_hash": "95135c0f50ebb951",
-   "analyzed_at": "2026-12-03",
+   "doc_hash": "e45eaa06d804557d",
+   "analyzed_at": "2026-12-05",
    "items": []
   },
   "RIVBEACH|2026-11-23|event,community redevelopment agency": {
@@ -11680,11 +11680,6 @@
      "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=796"
     }
    ]
-  },
-  "WPB|2026-12-14|mayor/commission work session": {
-   "doc_hash": "0b1f82b21c576cf6",
-   "analyzed_at": "2026-12-03",
-   "items": []
   },
   "WPB|2026-12-15|planning board": {
    "doc_hash": "9c58b4fa1e5dc2ff",
@@ -13069,19 +13064,45 @@
    "items": []
   },
   "DELRAY|2026-12-08|city commission": {
-   "doc_hash": "05b3f05809a54f2c",
-   "analyzed_at": "2026-12-02",
+   "doc_hash": "14c7a8730d9f33fa",
+   "analyzed_at": "2026-12-05",
    "items": [
     {
-     "headline": "Acceptance of right-of-way and utility easements for 354 SE 5th Townhomes",
+     "headline": "City approves tree planting program agreement with Community Greening Corp.",
+     "kind": "contract_vendor",
+     "address": "",
+     "case_no": "RESOLUTION NO. 175-26",
+     "entities": [
+      {
+       "name": "Community Greening Corp.",
+       "role": "vendor"
+      }
+     ],
+     "amount": null,
+     "action": "approve",
+     "consent": false,
+     "summary": "Resolution approving an agreement with Community Greening Corp. for a tree planting program pursuant to RFP No. 2026-038.",
+     "evidence": {
+      "quote": "RESOLUTION NO. 175-26: A RESOLUTION OF THE CITY COMMISSION OF THE CITY OF DELRAY BEACH, FLORIDA APPROVING AN AGREEMENT WITH COMMUNITY GREENING CORP. FOR A TREE PLANTING PROGRAM",
+      "page": null,
+      "verified": true
+     },
+     "muni_short": "DELRAY",
+     "muni_full": "City of Delray Beach",
+     "body": "City Commission",
+     "date": "2026-12-08",
+     "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4633&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
+    },
+    {
+     "headline": "City accepts right-of-way and easements for 354 SE 5th Townhomes development",
      "kind": "easement",
      "address": "354 SE 5th Avenue",
      "case_no": "26-1460",
      "entities": [],
      "amount": null,
-     "action": "approve",
+     "action": "accept",
      "consent": false,
-     "summary": "Acceptance of a right-of-way dedication for the alley, a public access easement, and a utility easement for the 354 SE 5th Townhomes development.",
+     "summary": "Acceptance of a right-of-way dedication for the alley, a public access easement, and a 10-foot general utility easement for 354 SE 5th Townhomes.",
      "evidence": {
       "quote": "ACCEPTANCE OF A RIGHT-OF-WAY DEDICATION FOR THE ALLEY, A PUBLIC ACCESS EASEMENT, AND A 10-FOOT GENERAL UTILITY EASEMENT (GUE) ASSOCIATED WITH THE DEVELOPMENT KNOWN AS 354 SE 5TH TOWNHOMES",
       "page": null,
@@ -13094,15 +13115,15 @@
      "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4633&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
     },
     {
-     "headline": "Acceptance of right-of-way and utility easements for SW 3rd Avenue Townhomes",
+     "headline": "City accepts right-of-way and utility easements for SW 3rd Avenue Townhomes",
      "kind": "easement",
      "address": "120 SW 3rd Avenue",
      "case_no": "26-1493",
      "entities": [],
      "amount": null,
-     "action": "approve",
+     "action": "accept",
      "consent": false,
-     "summary": "Acceptance of right-of-way dedications for the alley and SW 3rd Avenue, along with a general utility easement for the SW 3rd Avenue Townhomes development.",
+     "summary": "Acceptance of right-of-way dedications for the alley and SW 3rd Avenue, plus a 10-foot general utility easement for SW 3rd Avenue Townhomes.",
      "evidence": {
       "quote": "ACCEPTANCE OF A RIGHT-OF-WAY DEDICATION FOR THE ALLEY, A RIGHT-OF-WAY DEDICATION FOR SW 3RD AVENUE, AND A 10-FOOT GENERAL UTILITY EASEMENT (GUE) ASSOCIATED WITH THE DEVELOPMENT KNOWN AS SW 3RD AVENUE TOWNHOMES",
       "page": null,
@@ -13115,15 +13136,15 @@
      "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4633&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
     },
     {
-     "headline": "Acceptance of right-of-way dedications for Delray Bungalows Restaurant",
+     "headline": "City accepts three right-of-way dedications for Delray Bungalows Restaurant",
      "kind": "easement",
      "address": "25 SE 3rd Avenue",
      "case_no": "26-1496",
      "entities": [],
      "amount": null,
-     "action": "approve",
+     "action": "accept",
      "consent": false,
-     "summary": "Acceptance of three right-of-way dedications associated with the Delray Bungalows Restaurant development.",
+     "summary": "Acceptance of three right-of-way dedications associated with the development known as Delray Bungalows Restaurant.",
      "evidence": {
       "quote": "ACCEPTANCE OF THREE RIGHT-OF-WAY DEDICATIONS ASSOCIATED WITH THE DEVELOPMENT KNOWN AS DELRAY BUNGALOWS RESTAURANT LOCATED AT 25 SE 3RD AVENUE.",
       "page": null,
@@ -13136,10 +13157,10 @@
      "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4633&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
     },
     {
-     "headline": "Termination of limited access easement agreement at 1005 Tamarind Road",
+     "headline": "City approves termination of limited access easement agreement at Tamarind Road",
      "kind": "easement",
      "address": "1005 Tamarind Road",
-     "case_no": "26-1517",
+     "case_no": "RESOLUTION NO. 176-26",
      "entities": [],
      "amount": null,
      "action": "approve",
@@ -13157,7 +13178,7 @@
      "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4633&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
     },
     {
-     "headline": "Additional spending request for North Swinton Avenue roadway utility improvements",
+     "headline": "City approves additional spending for Carnahan Proctor and Cross engineering agreement",
      "kind": "contract_vendor",
      "address": "",
      "case_no": "26-1483",
@@ -13170,9 +13191,51 @@
      "amount": 160600,
      "action": "approve",
      "consent": false,
-     "summary": "Approval of an additional spending request for construction engineering and inspection services for the North Swinton Avenue Roadway Underground Utility Improvements Project.",
+     "summary": "Approval of an additional spending request of $160,600.05 for construction engineering and inspection services for the North Swinton Avenue Roadway Underground Utility Improvements Project.",
      "evidence": {
-      "quote": "APPROVAL OF AN ADDITIONAL SPENDING REQUEST FOR AGREEMENT RFQ NO. 2023-041 WITH CARNAHAN PROCTOR AND CROSS, INC. FOR CONSTRUCTION ENGINEERING, AND INSPECTION SERVICES",
+      "quote": "APPROVAL OF AN ADDITIONAL SPENDING REQUEST FOR AGREEMENT RFQ NO. 2023-041 WITH CARNAHAN PROCTOR AND CROSS, INC. FOR CONSTRUCTION ENGINEERING, AND INSPECTION SERVICES... IN THE AMOUNT OF $160,600.05",
+      "page": null,
+      "verified": false
+     },
+     "muni_short": "DELRAY",
+     "muni_full": "City of Delray Beach",
+     "body": "City Commission",
+     "date": "2026-12-08",
+     "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4633&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
+    },
+    {
+     "headline": "City issues $100 million bond resolution for capital projects within CRA redevelopment area",
+     "kind": "cra_property",
+     "address": "",
+     "case_no": "RESOLUTION NO. 184-26",
+     "entities": [],
+     "amount": 100000000,
+     "action": "approve",
+     "consent": false,
+     "summary": "Resolution declaring the city's official intent to seek reimbursement and finance capital expenditures up to $100 million within a portion of the Delray Beach Community Redevelopment Agency area.",
+     "evidence": {
+      "quote": "RESOLUTION NO. 184-26: A RESOLUTION OF THE CITY COMMISSION OF THE CITY OF DELRAY BEACH... IN A TOTAL PRINCIPAL AMOUNT OF NOT EXCEEDING $100,000,000",
+      "page": null,
+      "verified": false
+     },
+     "muni_short": "DELRAY",
+     "muni_full": "City of Delray Beach",
+     "body": "City Commission",
+     "date": "2026-12-08",
+     "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4633&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
+    },
+    {
+     "headline": "City approves parking space waiver for properties on SW 9th Avenue",
+     "kind": "variance",
+     "address": "31 SW 9th Avenue, 39 SW 9th Avenue, and 45 SW 9th Avenue",
+     "case_no": "RESOLUTION NO. 171-26",
+     "entities": [],
+     "amount": null,
+     "action": "approve",
+     "consent": false,
+     "summary": "Quasi-judicial resolution approving a waiver to land development regulations to allow eight parking spaces to back-out onto a street or alley.",
+     "evidence": {
+      "quote": "RESOLUTION NO. 171-26: A RESOLUTION OF THE CITY COMMISSION OF THE CITY OF DELRAY BEACH, FLORIDA, APPROVING A WAIVER TO SECTION 4.6.9(D)(2) OF THE LAND DEVELOPMENT REGULATIONS TO ALLOW EIGHT PARKING SPACES TO BACK-OUT ONTO A STREET OR ALLEY",
       "page": null,
       "verified": true
      },
@@ -13183,82 +13246,40 @@
      "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4633&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
     },
     {
-     "headline": "Reimbursement resolution for capital expenditures within the CRA redevelopment area",
-     "kind": "cra_property",
+     "headline": "City considers second reading of ordinance extending CBD parking exemption in West Atlantic",
+     "kind": "comp_plan_amendment",
      "address": "",
-     "case_no": "26-1499",
-     "entities": [],
-     "amount": 100000000,
-     "action": "approve",
-     "consent": false,
-     "summary": "Declaring official intent to seek reimbursement for capital expenditures for infrastructure projects within a portion of the Delray Beach Community Redevelopment Agency area, financed by revenue bonds not exceeding $100,000,000.",
-     "evidence": {
-      "quote": "RESOLUTION NO. 184-26: A RESOLUTION... FINANCED BY REVENUE BONDS OR NOTES... IN A TOTAL PRINCIPAL AMOUNT OF NOT EXCEEDING $100,000,000",
-      "page": null,
-      "verified": false
-     },
-     "muni_short": "DELRAY",
-     "muni_full": "City of Delray Beach",
-     "body": "City Commission",
-     "date": "2026-12-08",
-     "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4633&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
-    },
-    {
-     "headline": "Approval of parking waiver for properties located on SW 9th Avenue",
-     "kind": "variance",
-     "address": "31 SW 9th Avenue, 39 SW 9th Avenue, and 45 SW 9th Avenue",
-     "case_no": "26-1465",
-     "entities": [],
-     "amount": null,
-     "action": "approve",
-     "consent": false,
-     "summary": "Quasi-judicial approval of a waiver to land development regulations to allow eight parking spaces to back-out onto a street or alley.",
-     "evidence": {
-      "quote": "RESOLUTION NO. 171-26: A RESOLUTION... APPROVING A WAIVER TO SECTION 4.6.9(D)(2) OF THE LAND DEVELOPMENT REGULATIONS TO ALLOW EIGHT PARKING SPACES TO BACK-OUT ONTO A STREET OR ALLEY",
-      "page": null,
-      "verified": false
-     },
-     "muni_short": "DELRAY",
-     "muni_full": "City of Delray Beach",
-     "body": "City Commission",
-     "date": "2026-12-08",
-     "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4633&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
-    },
-    {
-     "headline": "Extension and expansion of CBD parking exemption in West Atlantic Neighborhood",
-     "kind": "incentive_abatement",
-     "address": "",
-     "case_no": "26-1412",
-     "entities": [],
-     "amount": null,
-     "action": "second reading/public hearing",
-     "consent": false,
-     "summary": "Ordinance extending the parking exemption for changes in commercial use within existing commercial buildings in the West Atlantic Neighborhood sub-district through December 31, 2031, and expanding its geographic area.",
-     "evidence": {
-      "quote": "ORDINANCE NO. 43-26: AN ORDINANCE... TO EXTEND THE PARKING EXEMPTION FOR CHANGES IN COMMERCIAL USE... WITHIN THE WEST ATLANTIC NEIGHBORHOOD SUB-DISTRICT... THROUGH DECEMBER 31, 2031",
-      "page": null,
-      "verified": false
-     },
-     "muni_short": "DELRAY",
-     "muni_full": "City of Delray Beach",
-     "body": "City Commission",
-     "date": "2026-12-08",
-     "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4633&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
-    },
-    {
-     "headline": "Rezoning three parcels from Planned Commerce Center to Mixed Industrial and Commercial",
-     "kind": "rezoning",
-     "address": "",
-     "case_no": "26-1514",
+     "case_no": "ORDINANCE NO. 43-26",
      "entities": [],
      "amount": null,
      "action": "second reading",
      "consent": false,
-     "summary": "Quasi-judicial second reading to rezone approximately 5.11 acres of land from Planned Commerce Center District to Mixed Industrial and Commercial District.",
+     "summary": "Ordinance amending land development regulations to extend the parking exemption for changes in commercial use within the West Atlantic Neighborhood Sub-District through December 31, 2031.",
      "evidence": {
-      "quote": "ORDINANCE NO. 46-26: AN ORDINANCE... REZONING THREE PARCELS OF LAND MEASURING APPROXIMATELY 5.11 ACRES LOCATED AT 1405, 1445 AND 1515 NORTH CONGRESS AVENUE... FROM PLANNED COMMERCE CENTER DISTRICT TO MIXED INDUSTRIAL AND COMMERCIAL DISTRICT",
+      "quote": "ORDINANCE NO. 43-26: AN ORDINANCE OF THE CITY COMMISSION OF THE CITY OF DELRAY BEACH, FLORIDA, AMENDING THE LAND DEVELOPMENT REGULATIONS... TO EXTEND THE PARKING EXEMPTION... THROUGH DECEMBER 31, 2031",
       "page": null,
       "verified": false
+     },
+     "muni_short": "DELRAY",
+     "muni_full": "City of Delray Beach",
+     "body": "City Commission",
+     "date": "2026-12-08",
+     "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4633&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
+    },
+    {
+     "headline": "City considers rezoning three parcels on North Congress Avenue to Mixed Industrial and Commercial",
+     "kind": "rezoning",
+     "address": "",
+     "case_no": "ORDINANCE NO. 46-26",
+     "entities": [],
+     "amount": null,
+     "action": "second reading",
+     "consent": false,
+     "summary": "Quasi-judicial second reading to rezone approximately 5.11 acres from Planned Commerce Center District to Mixed Industrial and Commercial District.",
+     "evidence": {
+      "quote": "ORDINANCE NO. 46-26: AN ORDINANCE OF THE CITY COMMISSION OF THE CITY OF DELRAY BEACH, FLORIDA, REZONING THREE PARCELS OF LAND MEASURING APPROXIMATELY 5.11 ACRES LOCATED AT 1405, 1445 AND 1515 NORTH CONGRESS AVENUE",
+      "page": null,
+      "verified": true
      },
      "muni_short": "DELRAY",
      "muni_full": "City of Delray Beach",
@@ -13318,119 +13339,6 @@
      "body": "Board of County Commissioners Meeting",
      "date": "2026-12-08",
      "link": "https://discover.pbc.gov/countycommissioners/Agenda_Master/20261208.pdf"
-    }
-   ]
-  },
-  "RIVBEACH|2026-12-10|event,community redevelopment agency": {
-   "doc_hash": "956a336bd9e895f2",
-   "analyzed_at": "2026-12-03",
-   "items": [
-    {
-     "headline": "Approval of monthly vendor invoices for CRA operations and legal services",
-     "kind": "contract_vendor",
-     "address": "",
-     "case_no": "",
-     "entities": [
-      {
-       "name": "E.L. Waters & Company, LLC",
-       "role": "vendor"
-      },
-      {
-       "name": "Pittman Law Group",
-       "role": "vendor"
-      },
-      {
-       "name": "Bryant Miller Olive",
-       "role": "vendor"
-      }
-     ],
-     "amount": null,
-     "action": "approve",
-     "consent": true,
-     "summary": "Staff requests approval of monthly vendor invoices including payments to E.L. Waters & Company, Pittman Law Group, and Bryant Miller Olive.",
-     "evidence": {
-      "quote": "Staff requests the approval of the monthly vendor invoices.",
-      "page": 3,
-      "verified": true
-     },
-     "muni_short": "RIVBEACH",
-     "muni_full": "City of Riviera Beach",
-     "body": "Event,Community Redevelopment Agency",
-     "date": "2026-12-10",
-     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=757"
-    },
-    {
-     "headline": "Status update on the Broadway Gateway Project by Riviera Beach Housing Authority and Exact Capital",
-     "kind": "development_agreement",
-     "address": "2600 and 2601 Broadway",
-     "case_no": "",
-     "entities": [
-      {
-       "name": "Exact Capital",
-       "role": "developer"
-      }
-     ],
-     "amount": null,
-     "action": "approve",
-     "consent": false,
-     "summary": "The board will receive a status update from the Riviera Beach Housing Authority and Exact Capital regarding the Broadway Gateway Project.",
-     "evidence": {
-      "quote": "Status update from the Riviera Beach Housing Authority and Exact Capital regarding 2600 and 2601 Broadway Gateway Project",
-      "page": 4,
-      "verified": true
-     },
-     "muni_short": "RIVBEACH",
-     "muni_full": "City of Riviera Beach",
-     "body": "Event,Community Redevelopment Agency",
-     "date": "2026-12-10",
-     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=757"
-    },
-    {
-     "headline": "Approval of payment applications and tenant improvement allowance for Rafiki Tiki Restaurant Build-Out",
-     "kind": "incentive_abatement",
-     "address": "",
-     "case_no": "",
-     "entities": [],
-     "amount": null,
-     "action": "approve",
-     "consent": false,
-     "summary": "Staff requests approval of payment applications and the determination of the improvement allowance for the Rafiki Tiki Restaurant Build-Out.",
-     "evidence": {
-      "quote": "Rafiki Tiki Restaurant Build-Out Approval of Payment Applications and Determination of Improvement Allowance",
-      "page": 4,
-      "verified": true
-     },
-     "muni_short": "RIVBEACH",
-     "muni_full": "City of Riviera Beach",
-     "body": "Event,Community Redevelopment Agency",
-     "date": "2026-12-10",
-     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=757"
-    },
-    {
-     "headline": "Resolution No. 2026-22 approving purchase and sale agreement for 1800 Parcel on Broadway with Forest Development Acquisitions",
-     "kind": "land_transaction",
-     "address": "1800 Parcel on Broadway",
-     "case_no": "Resolution No. 2026 - 22",
-     "entities": [
-      {
-       "name": "Forest Development Acquisitions, LLC",
-       "role": "developer"
-      }
-     ],
-     "amount": null,
-     "action": "approve",
-     "consent": false,
-     "summary": "The CRA is asked to approve an agreement for the purchase and sale of real property located on the 1800 Parcel on Broadway with Forest Development Acquisitions, LLC for acquisition and redevelopment.",
-     "evidence": {
-      "quote": "Resolution No. 2026 - 22 Approving the agreement for the purchase and sale of Real Property located on the 1800 Parcel on Broadway between the Riviera Beach CRA and Forest Development Acquisitions, LLC",
-      "page": 4,
-      "verified": true
-     },
-     "muni_short": "RIVBEACH",
-     "muni_full": "City of Riviera Beach",
-     "body": "Event,Community Redevelopment Agency",
-     "date": "2026-12-10",
-     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=757"
     }
    ]
   },
@@ -13507,98 +13415,596 @@
      "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=677"
     }
    ]
+  },
+  "DELRAY|2026-12-14|planning and zoning board": {
+   "doc_hash": "74dfecd4eaff7f40",
+   "analyzed_at": "2026-12-05",
+   "items": [
+    {
+     "headline": "Proposed one-story office building at 32 NW 6th Avenue",
+     "kind": "site_plan",
+     "address": "32 NW 6th Avenue",
+     "case_no": "PZ-000910-2026",
+     "entities": [
+      {
+       "name": "Hatcher Construction and Development, Inc.",
+       "role": "developer"
+      },
+      {
+       "name": "William Hatcher",
+       "role": "owner"
+      },
+      {
+       "name": "Jeffrey A. Costello",
+       "role": "attorney"
+      }
+     ],
+     "amount": null,
+     "action": "approve",
+     "consent": false,
+     "summary": "Hatcher Construction and Development is seeking a Level 4 Site Plan and Conditional Use approval to allow a 2,788 square foot office building beyond the commercial limit.",
+     "evidence": {
+      "quote": "Provide a recommendation to the City Commission on Resolution No. 179-26, approving a request for a Level 4 Site Plan Application with Architectural Elevations and Landscape Plan",
+      "page": null,
+      "verified": true
+     },
+     "muni_short": "DELRAY",
+     "muni_full": "City of Delray Beach",
+     "body": "Planning and Zoning Board",
+     "date": "2026-12-14",
+     "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4455&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
+    },
+    {
+     "headline": "Proposed automatic car wash at 5200 W. Atlantic Avenue",
+     "kind": "site_plan",
+     "address": "5200 W. Atlantic Avenue",
+     "case_no": "PZ-000383-2026",
+     "entities": [
+      {
+       "name": "5200 W Atlantic, LLC",
+       "role": "developer"
+      },
+      {
+       "name": "National Express Wash II, LLC",
+       "role": "owner"
+      },
+      {
+       "name": "Damian Brink",
+       "role": "attorney"
+      },
+      {
+       "name": "Miskel Backman, LLP",
+       "role": "attorney"
+      }
+     ],
+     "amount": null,
+     "action": "approve",
+     "consent": false,
+     "summary": "National Express Wash II is requesting a Level 4 Site Plan, landscape waivers, parking reduction, and a conditional use for a 7,576 square foot automatic car wash.",
+     "evidence": {
+      "quote": "Provide a recommendation to the City Commission on a request for a Level 4 Site Plan Application including Architectural Elevations, Landscape Plan, and Landscape Waiver, Parking Reduction, and a Conditional Use",
+      "page": null,
+      "verified": true
+     },
+     "muni_short": "DELRAY",
+     "muni_full": "City of Delray Beach",
+     "body": "Planning and Zoning Board",
+     "date": "2026-12-14",
+     "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4455&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
+    },
+    {
+     "headline": "Proposed 25-unit multi-family townhome development at 4652 133rd Road South",
+     "kind": "site_plan",
+     "address": "4652 133rd Road South",
+     "case_no": "PZ-000613-2026",
+     "entities": [
+      {
+       "name": "Ocean Ridge Rentals LLC",
+       "role": "owner"
+      },
+      {
+       "name": "John D\u2019Amore",
+       "role": "engineer"
+      },
+      {
+       "name": "Jason Webber",
+       "role": "engineer"
+      },
+      {
+       "name": "Kimley Horn and Associates",
+       "role": "engineer"
+      }
+     ],
+     "amount": null,
+     "action": "approve",
+     "consent": false,
+     "summary": "Ocean Ridge Rentals is seeking a Level 3 Site Plan, architectural elevations, landscape plan, landscape waiver, and loading determination for a 25-unit multi-family project.",
+     "evidence": {
+      "quote": "Consideration of a Level 3 Site Plan Application, including Architectural Elevations, a Landscape Plan, Landscape Waiver, and Loading Determination, for a 25-unit multi-family development.",
+      "page": null,
+      "verified": true
+     },
+     "muni_short": "DELRAY",
+     "muni_full": "City of Delray Beach",
+     "body": "Planning and Zoning Board",
+     "date": "2026-12-14",
+     "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4455&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
+    },
+    {
+     "headline": "Privately initiated rezoning of Delray Place Special Activities District",
+     "kind": "rezoning",
+     "address": "1801 South Federal Highway",
+     "case_no": "PZ-000715-2026",
+     "entities": [
+      {
+       "name": "Retail Property Group Inc.",
+       "role": "developer"
+      },
+      {
+       "name": "Miskel Backman LLP",
+       "role": "attorney"
+      }
+     ],
+     "amount": null,
+     "action": "approve",
+     "consent": false,
+     "summary": "Retail Property Group is requesting a rezoning of the Delray Place Special Activities District by repealing Ordinance No. 41-12 and re-adopting amended regulations.",
+     "evidence": {
+      "quote": "Provide a recommendation to the City Commission on Ordinance No. 47-26, a privately initiated rezoning of the Delray Place Special Activities District (SAD)",
+      "page": null,
+      "verified": true
+     },
+     "muni_short": "DELRAY",
+     "muni_full": "City of Delray Beach",
+     "body": "Planning and Zoning Board",
+     "date": "2026-12-14",
+     "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4455&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
+    }
+   ]
+  },
+  "RIVBEACH|2026-12-15|event,community redevelopment agency": {
+   "doc_hash": "4a68d7c57fad762f",
+   "analyzed_at": "2026-12-05",
+   "items": [
+    {
+     "headline": "Approve monthly vendor invoices for legal and consulting services",
+     "kind": "contract_vendor",
+     "address": "",
+     "case_no": "",
+     "entities": [
+      {
+       "name": "E.L. Waters & Company, LLC",
+       "role": "vendor"
+      },
+      {
+       "name": "Pittman Law Group",
+       "role": "vendor"
+      },
+      {
+       "name": "Bryant Miller Olive",
+       "role": "vendor"
+      }
+     ],
+     "amount": null,
+     "action": "approve",
+     "consent": true,
+     "summary": "Staff requests approval of monthly vendor invoices totaling $43,077.50 for services rendered by E.L. Waters & Company, Pittman Law Group, and Bryant Miller Olive.",
+     "evidence": {
+      "quote": "Staff requests the approval of the monthly vendor invoices.",
+      "page": 3,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,Community Redevelopment Agency",
+     "date": "2026-12-15",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=757"
+    },
+    {
+     "headline": "Receive status update on the Broadway Gateway Project at 2600 and 2601 Broadway",
+     "kind": "development_agreement",
+     "address": "2600 and 2601 Broadway",
+     "case_no": "",
+     "entities": [
+      {
+       "name": "Exact Capital",
+       "role": "developer"
+      },
+      {
+       "name": "Riviera Gateway, LLC",
+       "role": "developer"
+      }
+     ],
+     "amount": null,
+     "action": "approve",
+     "consent": false,
+     "summary": "The board will receive a status update from the Riviera Beach Housing Authority and Exact Capital regarding the 2600 and 2601 Broadway Gateway Project.",
+     "evidence": {
+      "quote": "Status update from the Riviera Beach Housing Authority and Exact Capital regarding 2600 and 2601 Broadway Gateway Project",
+      "page": 4,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,Community Redevelopment Agency",
+     "date": "2026-12-15",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=757"
+    },
+    {
+     "headline": "Approve payment applications and tenant improvement allowance for Rafiki Tiki Bar & Grill",
+     "kind": "cra_property",
+     "address": "",
+     "case_no": "",
+     "entities": [],
+     "amount": null,
+     "action": "approve",
+     "consent": false,
+     "summary": "Staff requests the approval of payment applications and the determination of an improvement allowance for the Rafiki Tiki Restaurant build-out.",
+     "evidence": {
+      "quote": "Rafiki Tiki Restaurant Build-Out Approval of Payment Applications and Determination of Improvement Allowance",
+      "page": 4,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,Community Redevelopment Agency",
+     "date": "2026-12-15",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=757"
+    },
+    {
+     "headline": "Approve purchase and sale agreement for the 1800 Parcel on Broadway with Forest Development Acquisitions",
+     "kind": "land_transaction",
+     "address": "1800 Parcel on Broadway",
+     "case_no": "Resolution No. 2026 - 22",
+     "entities": [
+      {
+       "name": "Forest Development Acquisitions, LLC",
+       "role": "developer"
+      }
+     ],
+     "amount": null,
+     "action": "approve",
+     "consent": false,
+     "summary": "Resolution No. 2026-22 approves the agreement for the purchase and sale of real property located on the 1800 Parcel on Broadway between the Riviera Beach CRA and Forest Development Acquisitions, LLC.",
+     "evidence": {
+      "quote": "Resolution No. 2026 - 22 Approving the agreement for the purchase and sale of Real Property located on the 1800 Parcel on Broadway between the Riviera Beach CRA and Forest Development Acquisitions, LLC",
+      "page": 4,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,Community Redevelopment Agency",
+     "date": "2026-12-15",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=757"
+    }
+   ]
+  },
+  "MANALAPAN|2026-12-08|town commission meeting": {
+   "doc_hash": "8bf39543e47b37b6",
+   "analyzed_at": "2026-12-05",
+   "items": [
+    {
+     "headline": "Mock Roos Construction Services Agreement for water utility infrastructure project",
+     "kind": "contract_vendor",
+     "address": "",
+     "case_no": "CSA #125",
+     "entities": [
+      {
+       "name": "Mock Roos Construction Services",
+       "role": "vendor"
+      }
+     ],
+     "amount": null,
+     "action": "approve",
+     "consent": true,
+     "summary": "Approval of Construction Services Agreement #125 with Mock Roos for R/O Injection Well Rehabilitation, Well Construction, and Hydropneumatic Tank Removal Design, Permitting and Bidding Services.",
+     "evidence": {
+      "quote": "Mock Roos Construction Services Agreement (CSA) #125 for R/O Injection Well Rehabilitation, Well Construction, and Hydropneumatic Tank Removal Design, Permitting and Bidding Services",
+      "page": 1,
+      "verified": true
+     },
+     "muni_short": "MANALAPAN",
+     "muni_full": "Town of Manalapan",
+     "body": "Town Commission Meeting",
+     "date": "2026-12-08",
+     "link": "https://manalapan.org/wp-content/uploads/2026/07/2026_1208-Agenda.pdf"
+    },
+    {
+     "headline": "Review ARCOM Town Hall Option recommendations for town facilities",
+     "kind": "design_review",
+     "address": "",
+     "case_no": "",
+     "entities": [],
+     "amount": null,
+     "action": "review",
+     "consent": false,
+     "summary": "The commission will review recommendations from ARCOM regarding Town Hall options under old business.",
+     "evidence": {
+      "quote": "Review of ARCOM Town Hall Option recommendations",
+      "page": 1,
+      "verified": true
+     },
+     "muni_short": "MANALAPAN",
+     "muni_full": "Town of Manalapan",
+     "body": "Town Commission Meeting",
+     "date": "2026-12-08",
+     "link": "https://manalapan.org/wp-content/uploads/2026/07/2026_1208-Agenda.pdf"
+    },
+    {
+     "headline": "Selection committee recommendation regarding Request For Qualifications No. 2027-001",
+     "kind": "contract_vendor",
+     "address": "",
+     "case_no": "RFQ No. 2027-001",
+     "entities": [],
+     "amount": null,
+     "action": "recommendation",
+     "consent": false,
+     "summary": "Review of a recommendation from the Selection Committee regarding RFQ No. 2027-001 under new business.",
+     "evidence": {
+      "quote": "Recommendation from Selection Committee regarding RFQ No. 2027-001",
+      "page": 1,
+      "verified": true
+     },
+     "muni_short": "MANALAPAN",
+     "muni_full": "Town of Manalapan",
+     "body": "Town Commission Meeting",
+     "date": "2026-12-08",
+     "link": "https://manalapan.org/wp-content/uploads/2026/07/2026_1208-Agenda.pdf"
+    },
+    {
+     "headline": "Mock Roos update regarding surrounding potential water utility partners",
+     "kind": "contract_vendor",
+     "address": "",
+     "case_no": "",
+     "entities": [
+      {
+       "name": "Mock Roos",
+       "role": "vendor"
+      }
+     ],
+     "amount": null,
+     "action": "update",
+     "consent": false,
+     "summary": "An update from Mock Roos concerning surrounding potential water utility partners.",
+     "evidence": {
+      "quote": "Mock Roos update regarding surrounding potential water utility partners",
+      "page": 1,
+      "verified": true
+     },
+     "muni_short": "MANALAPAN",
+     "muni_full": "Town of Manalapan",
+     "body": "Town Commission Meeting",
+     "date": "2026-12-08",
+     "link": "https://manalapan.org/wp-content/uploads/2026/07/2026_1208-Agenda.pdf"
+    },
+    {
+     "headline": "Second reading of Ordinance 408 adopting updated water supply facilities work plan",
+     "kind": "comp_plan_amendment",
+     "address": "",
+     "case_no": "Ordinance #408",
+     "entities": [],
+     "amount": null,
+     "action": "Second Reading",
+     "consent": false,
+     "summary": "Second reading of an ordinance amending the comprehensive development plan to adopt an updated ten-year water supply facilities work plan.",
+     "evidence": {
+      "quote": "PH 1 \u2013 Ordinance #408 - AN ORDINANCE OF THE TOWN COMMISSION OF THE TOWN OF MANALAPAN, FLORIDA, AMENDING ITS COMPREHENSIVE DEVELOPMENT PLAN TO ADOPT AN UPDATED TEN YEAR WATER SUPPLY FACILITIES WORK PLAN",
+      "page": 1,
+      "verified": true
+     },
+     "muni_short": "MANALAPAN",
+     "muni_full": "Town of Manalapan",
+     "body": "Town Commission Meeting",
+     "date": "2026-12-08",
+     "link": "https://manalapan.org/wp-content/uploads/2026/07/2026_1208-Agenda.pdf"
+    }
+   ]
+  },
+  "NPB|2026-12-10|village council regular session": {
+   "doc_hash": "b7c9aa1f5a2b770e",
+   "analyzed_at": "2026-12-05",
+   "items": [
+    {
+     "headline": "Approve change order for Marina Drive infrastructure improvements project",
+     "kind": "contract_vendor",
+     "address": "",
+     "case_no": "SA-R2528",
+     "entities": [
+      {
+       "name": "Deevan, Inc.",
+       "role": "contractor"
+      },
+      {
+       "name": "Holtz Consulting Engineers, Inc.",
+       "role": "engineer"
+      }
+     ],
+     "amount": null,
+     "action": "approve",
+     "consent": true,
+     "summary": "The Village Council is asked to approve and ratify Change Order No. 1 for the Marina Drive Infrastructure Improvements Project, bringing the revised total Village contract cost to $259,163.33.",
+     "evidence": {
+      "quote": "MOTION \u2013 Approving and ratifying Change Order No. 1 to the Interlocal Agreement with Seacoast Utility Authority for Joint Participation and Project Funding for the Marina Drive Infrastructure Improvements Project in the total amount of $37,303.72",
+      "page": 2,
+      "verified": true
+     },
+     "muni_short": "NPB",
+     "muni_full": "Village of North Palm Beach",
+     "body": "Village Council Regular Session",
+     "date": "2026-12-10",
+     "link": "https://www.village-npb.org/AgendaCenter/ViewFile/Agenda/_12102026-1398"
+    },
+    {
+     "headline": "Accept bid proposal for Buoy Road improvements project",
+     "kind": "contract_vendor",
+     "address": "",
+     "case_no": "",
+     "entities": [
+      {
+       "name": "Socal Shaker Plates & Construction Site Services, LLC D/B/A National General Construction",
+       "role": "contractor"
+      }
+     ],
+     "amount": 455328,
+     "action": "approve",
+     "consent": false,
+     "summary": "Consideration of a resolution to accept a bid proposal from National General Construction for the Buoy Road Improvements Project at a cost not to exceed $455,328.27.",
+     "evidence": {
+      "quote": "RESOLUTION \u2013 BUOY ROAD IMPROVEMENTS PROJECT Consider a motion to adopt a resolution accepting a bid proposal from Socal Shaker Plates & Construction Site Services, LLC D/B/A National General Construction for the Buoy Road Improvements Project at a cost not to exceed $455,328.27",
+      "page": 2,
+      "verified": true
+     },
+     "muni_short": "NPB",
+     "muni_full": "Village of North Palm Beach",
+     "body": "Village Council Regular Session",
+     "date": "2026-12-10",
+     "link": "https://www.village-npb.org/AgendaCenter/ViewFile/Agenda/_12102026-1398"
+    },
+    {
+     "headline": "Approve Sixth Amendment to Professional Services Agreement with Chen Moore & Associates",
+     "kind": "contract_vendor",
+     "address": "",
+     "case_no": "",
+     "entities": [
+      {
+       "name": "Chen Moore & Associates, Inc.",
+       "role": "vendor"
+      }
+     ],
+     "amount": null,
+     "action": "approve",
+     "consent": true,
+     "summary": "Approval of the Sixth Amendment to the Professional Services Agreement with Chen Moore & Associates, Inc. to modify the hourly rate schedule.",
+     "evidence": {
+      "quote": "Resolution approving a Sixth Amendment to the Professional Services Agreement with Chen Moore & Associates, Inc. to modify the hourly rate schedule; and authorizing execution of the Sixth Amendment.",
+      "page": 4,
+      "verified": true
+     },
+     "muni_short": "NPB",
+     "muni_full": "Village of North Palm Beach",
+     "body": "Village Council Regular Session",
+     "date": "2026-12-10",
+     "link": "https://www.village-npb.org/AgendaCenter/ViewFile/Agenda/_12102026-1398"
+    },
+    {
+     "headline": "Approve holiday lighting contract amendment with Rileighs Outdoor",
+     "kind": "contract_vendor",
+     "address": "",
+     "case_no": "RESOLUTION 2026-57",
+     "entities": [
+      {
+       "name": "Rileighs Outdoor, LLC D/B/A Holiday Outdoor D\u00e9cor",
+       "role": "vendor"
+      }
+     ],
+     "amount": null,
+     "action": "approve",
+     "consent": false,
+     "summary": "Adoption of a resolution approving an amendment to the holiday lighting contract with Rileighs Outdoor, LLC to revise the scope of work and increase compensation.",
+     "evidence": {
+      "quote": "A RESOLUTION OF THE VILLAGE COUNCIL OF THE VILLAGE OF NORTH PALM BEACH, FLORIDA, APPROVING AN AMENDMENT TO THE CONTRACT WITH RILEIGHS OUTDOOR, LLC D/B/A HOLIDAY OUTDOOR D\u00c9COR TO REVISE THE SCOPE OF WORK FOR THE 2026 HOLIDAY SEASON AND INCREASE THE COMPENSATION",
+      "page": 5,
+      "verified": true
+     },
+     "muni_short": "NPB",
+     "muni_full": "Village of North Palm Beach",
+     "body": "Village Council Regular Session",
+     "date": "2026-12-10",
+     "link": "https://www.village-npb.org/AgendaCenter/ViewFile/Agenda/_12102026-1398"
+    }
+   ]
   }
  },
  "nodoc": {
-  "BOCA|2026-10-01|planning & zoning board": "2026-11-28",
-  "BOCA|2026-10-13|community redevelopment agency/city council workshop/city council regular meeting": "2026-11-28",
-  "BOCA|2026-10-14|mayor's town hall": "2026-11-28",
-  "BOCA|2026-10-15|planning & zoning board": "2026-11-28",
-  "BOCA|2026-10-21|boca raton airport authority": "2026-11-28",
-  "BOCA|2026-10-26|community redevelopment agency/city council workshop": "2026-11-28",
-  "BOCA|2026-10-27|city council regular meeting": "2026-11-28",
-  "BOCA|2026-09-03|planning & zoning board": "2026-11-28",
-  "BOCA|2026-09-08|community redevelopment agency/city council workshop/city council regular meeting": "2026-11-28",
-  "BOCA|2026-09-22|community redevelopment agency/city council workshop/city council regular meeting": "2026-11-28",
-  "BOCA|2026-09-23|boca raton airport authority": "2026-11-28",
-  "BOCA|2026-09-29|boca raton housing authority workshop": "2026-11-28",
-  "BOCA|2026-09-30|boca raton housing authority": "2026-11-28",
-  "BOCA|2026-08-04|boca raton airport authority - special meeting": "2026-11-28",
-  "BOCA|2026-08-19|boca raton airport authority": "2026-11-28",
-  "BOCA|2026-08-24|community redevelopment agency/city council workshop": "2026-11-28",
-  "BOCA|2026-08-25|boca raton housing authority workshop": "2026-11-28",
-  "BOCA|2026-08-25|city council regular meeting": "2026-11-28",
-  "BOCA|2026-08-26|boca raton housing authority": "2026-11-28",
-  "BOCA|2026-07-16|planning & zoning board": "2026-11-28",
-  "BOCA|2026-07-22|boca raton housing authority - special board meeting": "2026-11-28",
-  "BOCA|2026-07-27|community redevelopment agency/city council workshop": "2026-11-28",
-  "BOCA|2026-07-28|city council regular meeting": "2026-11-28",
-  "BOCA|2026-06-09|cra regular meeting/city council workshop/city council regular meeting": "2026-11-28",
-  "BOCA|2026-06-17|boca raton airport authority": "2026-11-28",
-  "BOCA|2026-06-18|special city council meeting: budget workshop": "2026-11-28",
-  "BOYNTON|2026-10-06|city commission meeting": "2026-11-28",
-  "BOYNTON|2026-10-08|city commission agenda review workshop": "2026-11-28",
-  "BOYNTON|2026-10-13|boynton beach community redevelopment agency (bbcra) board monthly meeting": "2026-11-28",
-  "BOYNTON|2026-10-20|city commission meeting": "2026-11-28",
-  "BOYNTON|2026-10-21|cra advisory board meeting": "2026-11-28",
-  "BOYNTON|2026-10-29|city commission agenda review workshop": "2026-11-28",
-  "BOYNTON|2026-09-08|boynton beach community redevelopment agency (bbcra) board monthly meeting": "2026-11-28",
-  "BOYNTON|2026-09-10|city commission agenda review workshop": "2026-11-28",
-  "BOYNTON|2026-09-16|city commission meeting": "2026-11-28",
-  "BOYNTON|2026-09-16|cra advisory board meeting": "2026-11-28",
-  "BOYNTON|2026-09-24|city commission agenda review workshop": "2026-11-28",
-  "BOYNTON|2026-08-11|boynton beach community redevelopment agency (bbcra) board monthly meeting": "2026-11-28",
-  "BOYNTON|2026-08-19|cra advisory board meeting": "2026-11-28",
-  "BOYNTON|2026-08-20|city commission agenda review workshop": "2026-11-28",
-  "BOYNTON|2026-08-25|city commission meeting": "2026-11-28",
-  "BOYNTON|2026-08-11|special city commission meeting": "2026-11-28",
-  "BOYNTON|2026-07-02|city commission agenda review workshop": "2026-11-28",
-  "BOYNTON|2026-07-07|city commission meeting": "2026-11-28",
-  "BOYNTON|2026-07-14|boynton beach community redevelopment agency (bbcra) board monthly meeting": "2026-11-28",
-  "BOYNTON|2026-07-15|cra advisory board meeting": "2026-11-28",
-  "BOYNTON|2026-07-16|city commission agenda review workshop": "2026-11-28",
-  "BOYNTON|2026-06-02|city commission meeting": "2026-11-28",
-  "BOYNTON|2026-06-09|boynton beach community redevelopment agency (bbcra) board monthly meeting": "2026-11-28",
-  "BOYNTON|2026-06-11|city commission agenda review workshop": "2026-11-28",
-  "BOYNTON|2026-06-16|city commission meeting": "2026-11-28",
-  "BOYNTON|2026-06-17|cra advisory board meeting": "2026-11-28",
-  "PBG|2026-10-01|city council meeting": "2026-11-28",
-  "PBG|2026-09-10|city council meeting": "2026-11-28",
-  "PBG|2026-09-24|city council meeting": "2026-11-28",
-  "PBG|2026-08-06|city council meeting": "2026-11-28",
-  "PBG|2026-08-27|city council workshop": "2026-11-28",
-  "PBG|2026-07-09|city council meeting": "2026-11-28",
-  "PBG|2026-06-04|city council meeting": "2026-11-28",
-  "WPB|2026-10-08|plans & plats review committee": "2026-11-28",
-  "PBC|2026-11-04|bcc comp plan public hearing": "2026-11-28",
-  "PBC|2026-11-05|zoning commission": "2026-11-28",
-  "PBC|2026-07-02|zoning commission": "2026-11-28",
-  "PBC|2026-07-10|planning commission public hearing": "2026-11-28",
-  "PBC|2026-07-14|bcc zoning hearing - regular agenda": "2026-11-28",
-  "PBC|2026-07-15|bcc zoning hearing - project tango": "2026-11-28",
-  "PBC|2026-08-06|zoning commission": "2026-11-28",
-  "PBC|2026-08-14|planning commission public hearing": "2026-11-28",
-  "PBC|2026-08-26|bcc comp plan public hearing": "2026-11-28",
-  "PBC|2026-08-27|bcc zoning hearing": "2026-11-28",
-  "PBC|2026-09-03|zoning commission": "2026-11-28",
-  "PBC|2026-09-11|planning commission public hearing": "2026-11-28",
-  "PBC|2026-09-24|bcc zoning hearing": "2026-11-28",
-  "PBC|2026-10-01|zoning commission": "2026-11-28",
-  "PBC|2026-10-09|planning commission public hearing": "2026-11-28",
-  "PBC|2026-10-22|bcc zoning hearing": "2026-11-28",
-  "DDA-WPB|2026-09-15|downtown development authority (dda) board meeting": "2026-11-28",
-  "DDA-WPB|2026-07-21|downtown development authority (dda) board meeting": "2026-11-28",
-  "PALMBEACH|2026-06-02|planning and zoning commission meeting": "2026-11-28",
-  "PALMBEACH|2026-06-09|town council regular meeting": "2026-11-28",
-  "PALMBEACH|2026-06-10|local planning agency (lpa)": "2026-11-28",
-  "PALMBEACH|2026-06-10|town council development review meeting": "2026-11-28",
-  "JUNOBEACH|2026-11-18|town council regular meeting": "2026-11-28",
-  "JUNOBEACH|2026-11-16|planning and zoning board": "2026-11-28",
-  "JUNOBEACH|2026-10-28|town council special meeting": "2026-11-28",
-  "JUNOBEACH|2026-10-21|town council regular meeting": "2026-11-28",
-  "JUNOBEACH|2026-10-19|planning and zoning board": "2026-11-28",
-  "JUNOBEACH|2026-09-30|town council workshop - strategic plan": "2026-11-28",
-  "JUIC|2026-06-03|town commission meeting": "2026-11-28",
+  "BOCA|2026-10-01|planning & zoning board": "2026-12-05",
+  "BOCA|2026-10-13|community redevelopment agency/city council workshop/city council regular meeting": "2026-12-05",
+  "BOCA|2026-10-14|mayor's town hall": "2026-12-05",
+  "BOCA|2026-10-15|planning & zoning board": "2026-12-05",
+  "BOCA|2026-10-21|boca raton airport authority": "2026-12-05",
+  "BOCA|2026-10-26|community redevelopment agency/city council workshop": "2026-12-05",
+  "BOCA|2026-10-27|city council regular meeting": "2026-12-05",
+  "BOCA|2026-09-03|planning & zoning board": "2026-12-05",
+  "BOCA|2026-09-08|community redevelopment agency/city council workshop/city council regular meeting": "2026-12-05",
+  "BOCA|2026-09-22|community redevelopment agency/city council workshop/city council regular meeting": "2026-12-05",
+  "BOCA|2026-09-23|boca raton airport authority": "2026-12-05",
+  "BOCA|2026-09-29|boca raton housing authority workshop": "2026-12-05",
+  "BOCA|2026-09-30|boca raton housing authority": "2026-12-05",
+  "BOCA|2026-08-04|boca raton airport authority - special meeting": "2026-12-05",
+  "BOCA|2026-08-19|boca raton airport authority": "2026-12-05",
+  "BOCA|2026-08-24|community redevelopment agency/city council workshop": "2026-12-05",
+  "BOCA|2026-08-25|boca raton housing authority workshop": "2026-12-05",
+  "BOCA|2026-08-25|city council regular meeting": "2026-12-05",
+  "BOCA|2026-08-26|boca raton housing authority": "2026-12-05",
+  "BOCA|2026-07-16|planning & zoning board": "2026-12-05",
+  "BOCA|2026-07-22|boca raton housing authority - special board meeting": "2026-12-05",
+  "BOCA|2026-07-27|community redevelopment agency/city council workshop": "2026-12-05",
+  "BOCA|2026-07-28|city council regular meeting": "2026-12-05",
+  "BOCA|2026-06-09|cra regular meeting/city council workshop/city council regular meeting": "2026-12-05",
+  "BOCA|2026-06-17|boca raton airport authority": "2026-12-05",
+  "BOCA|2026-06-18|special city council meeting: budget workshop": "2026-12-05",
+  "BOYNTON|2026-10-06|city commission meeting": "2026-12-05",
+  "BOYNTON|2026-10-08|city commission agenda review workshop": "2026-12-05",
+  "BOYNTON|2026-10-13|boynton beach community redevelopment agency (bbcra) board monthly meeting": "2026-12-05",
+  "BOYNTON|2026-10-20|city commission meeting": "2026-12-05",
+  "BOYNTON|2026-10-21|cra advisory board meeting": "2026-12-05",
+  "BOYNTON|2026-10-29|city commission agenda review workshop": "2026-12-05",
+  "BOYNTON|2026-09-08|boynton beach community redevelopment agency (bbcra) board monthly meeting": "2026-12-05",
+  "BOYNTON|2026-09-10|city commission agenda review workshop": "2026-12-05",
+  "BOYNTON|2026-09-16|city commission meeting": "2026-12-05",
+  "BOYNTON|2026-09-16|cra advisory board meeting": "2026-12-05",
+  "BOYNTON|2026-09-24|city commission agenda review workshop": "2026-12-05",
+  "BOYNTON|2026-08-11|boynton beach community redevelopment agency (bbcra) board monthly meeting": "2026-12-05",
+  "BOYNTON|2026-08-19|cra advisory board meeting": "2026-12-05",
+  "BOYNTON|2026-08-20|city commission agenda review workshop": "2026-12-05",
+  "BOYNTON|2026-08-25|city commission meeting": "2026-12-05",
+  "BOYNTON|2026-08-11|special city commission meeting": "2026-12-05",
+  "BOYNTON|2026-07-02|city commission agenda review workshop": "2026-12-05",
+  "BOYNTON|2026-07-07|city commission meeting": "2026-12-05",
+  "BOYNTON|2026-07-14|boynton beach community redevelopment agency (bbcra) board monthly meeting": "2026-12-05",
+  "BOYNTON|2026-07-15|cra advisory board meeting": "2026-12-05",
+  "BOYNTON|2026-07-16|city commission agenda review workshop": "2026-12-05",
+  "BOYNTON|2026-06-02|city commission meeting": "2026-12-05",
+  "BOYNTON|2026-06-09|boynton beach community redevelopment agency (bbcra) board monthly meeting": "2026-12-05",
+  "BOYNTON|2026-06-11|city commission agenda review workshop": "2026-12-05",
+  "BOYNTON|2026-06-16|city commission meeting": "2026-12-05",
+  "BOYNTON|2026-06-17|cra advisory board meeting": "2026-12-05",
+  "PBG|2026-10-01|city council meeting": "2026-12-05",
+  "PBG|2026-09-10|city council meeting": "2026-12-05",
+  "PBG|2026-09-24|city council meeting": "2026-12-05",
+  "PBG|2026-08-06|city council meeting": "2026-12-05",
+  "PBG|2026-08-27|city council workshop": "2026-12-05",
+  "PBG|2026-07-09|city council meeting": "2026-12-05",
+  "PBG|2026-06-04|city council meeting": "2026-12-05",
+  "WPB|2026-10-08|plans & plats review committee": "2026-12-05",
+  "PBC|2026-11-04|bcc comp plan public hearing": "2026-12-05",
+  "PBC|2026-11-05|zoning commission": "2026-12-05",
+  "PBC|2026-07-02|zoning commission": "2026-12-05",
+  "PBC|2026-07-10|planning commission public hearing": "2026-12-05",
+  "PBC|2026-07-14|bcc zoning hearing - regular agenda": "2026-12-05",
+  "PBC|2026-07-15|bcc zoning hearing - project tango": "2026-12-05",
+  "PBC|2026-08-06|zoning commission": "2026-12-05",
+  "PBC|2026-08-14|planning commission public hearing": "2026-12-05",
+  "PBC|2026-08-26|bcc comp plan public hearing": "2026-12-05",
+  "PBC|2026-08-27|bcc zoning hearing": "2026-12-05",
+  "PBC|2026-09-03|zoning commission": "2026-12-05",
+  "PBC|2026-09-11|planning commission public hearing": "2026-12-05",
+  "PBC|2026-09-24|bcc zoning hearing": "2026-12-05",
+  "PBC|2026-10-01|zoning commission": "2026-12-05",
+  "PBC|2026-10-09|planning commission public hearing": "2026-12-05",
+  "PBC|2026-10-22|bcc zoning hearing": "2026-12-05",
+  "DDA-WPB|2026-09-15|downtown development authority (dda) board meeting": "2026-12-05",
+  "DDA-WPB|2026-07-21|downtown development authority (dda) board meeting": "2026-12-05",
+  "PALMBEACH|2026-06-02|planning and zoning commission meeting": "2026-12-05",
+  "PALMBEACH|2026-06-09|town council regular meeting": "2026-12-05",
+  "PALMBEACH|2026-06-10|local planning agency (lpa)": "2026-12-05",
+  "PALMBEACH|2026-06-10|town council development review meeting": "2026-12-05",
+  "JUNOBEACH|2026-11-18|town council regular meeting": "2026-12-05",
+  "JUNOBEACH|2026-11-16|planning and zoning board": "2026-12-05",
+  "JUNOBEACH|2026-10-28|town council special meeting": "2026-12-05",
+  "JUNOBEACH|2026-10-21|town council regular meeting": "2026-12-05",
+  "JUNOBEACH|2026-10-19|planning and zoning board": "2026-12-05",
+  "JUNOBEACH|2026-09-30|town council workshop - strategic plan": "2026-12-05",
+  "JUIC|2026-06-03|town commission meeting": "2026-12-05",
   "PBC|2026-11-16|bcc zoning hearing": "2026-12-03",
   "BOCA|2026-11-09|community redevelopment agency/city council workshop": "2026-12-01",
   "BOCA|2026-11-10|city council regular meeting": "2026-12-01",
