@@ -1,9 +1,9 @@
 {
   "schema": 2,
-  "generated_at": "2026-12-05T06:37:33.291007+00:00",
-  "today": "2026-12-05",
+  "generated_at": "2026-12-06T06:22:15.161046+00:00",
+  "today": "2026-12-06",
   "lookback_months": 6,
-  "meetings_scanned": 358,
+  "meetings_scanned": 359,
   "meetings_pending_analysis": 0,
   "llm_available": true,
   "coverage_by_municipality": {
@@ -113,7 +113,7 @@
       "pending": 0
     },
     "WESTLAKE": {
-      "meetings": 18,
+      "meetings": 19,
       "with_document": 17,
       "with_items": 13,
       "items": 42,
@@ -279,7 +279,7 @@
         "mentions": []
       },
       "first_seen": "2026-12-05",
-      "is_new": true
+      "is_new": false
     },
     {
       "key": "MANALAPAN|case|ORDINANCE408",
@@ -361,7 +361,7 @@
         "mentions": []
       },
       "first_seen": "2026-12-05",
-      "is_new": true
+      "is_new": false
     },
     {
       "key": "DELRAY|case|ORDINANCENO4626",
@@ -430,7 +430,7 @@
         "mentions": []
       },
       "first_seen": "2026-12-05",
-      "is_new": true
+      "is_new": false
     },
     {
       "key": "DELRAY|case|ORDINANCENO4326",
@@ -499,7 +499,7 @@
         "mentions": []
       },
       "first_seen": "2026-12-05",
-      "is_new": true
+      "is_new": false
     },
     {
       "key": "DELRAY|addr|120 sw 3rd ave",
@@ -980,7 +980,7 @@
         "mentions": []
       },
       "first_seen": "2026-12-05",
-      "is_new": true
+      "is_new": false
     },
     {
       "key": "RIVBEACH|case|VIIA",
@@ -1513,7 +1513,7 @@
         "mentions": []
       },
       "first_seen": "2026-12-05",
-      "is_new": true
+      "is_new": false
     },
     {
       "key": "DELRAY|addr|5200 w atlantic ave",
@@ -1601,7 +1601,7 @@
         "mentions": []
       },
       "first_seen": "2026-12-05",
-      "is_new": true
+      "is_new": false
     },
     {
       "key": "DELRAY|addr|4652 133rd rd s",
@@ -1689,7 +1689,7 @@
         "mentions": []
       },
       "first_seen": "2026-12-05",
-      "is_new": true
+      "is_new": false
     },
     {
       "key": "RIVBEACH|addr|1800 parcel on broadway",

@@ -1,47 +1,5 @@
 [
   {
-    "muni_short": "PALMBEACH",
-    "muni_full": "Town of Palm Beach",
-    "title": "Local Planning Agency (LPA)",
-    "date": "2026-11-10",
-    "type": "added",
-    "time": "9:30 AM",
-    "detected_at": "2026-10-22T03:43:14.875374+00:00"
-  },
-  {
-    "muni_short": "PALMBEACH",
-    "muni_full": "Town of Palm Beach",
-    "title": "Town Council Development Review Meeting",
-    "date": "2026-11-10",
-    "type": "modified",
-    "time": "9:45 AM",
-    "fields_changed": {
-      "time": {
-        "old": "9:30 AM",
-        "new": "9:45 AM"
-      }
-    },
-    "detected_at": "2026-10-22T03:43:14.875374+00:00"
-  },
-  {
-    "muni_short": "BOYNTON",
-    "muni_full": "City of Boynton Beach",
-    "title": "City Commission Meeting October 20, 2026 100 E. Ocean Avenue Event Details",
-    "date": "2026-10-20",
-    "time": "9:00 AM",
-    "type": "removed",
-    "detected_at": "2026-10-22T03:43:14.875374+00:00"
-  },
-  {
-    "muni_short": "PALMBEACH",
-    "muni_full": "Town of Palm Beach",
-    "title": "Local Planning Agency (LPA)",
-    "date": "2026-11-11",
-    "time": "9:30 AM",
-    "type": "removed",
-    "detected_at": "2026-10-22T03:43:14.875374+00:00"
-  },
-  {
     "muni_short": "WESTLAKE",
     "muni_full": "City of Westlake",
     "title": "City Council Workshop",
@@ -3580,5 +3538,14 @@
     "time": "6:00 PM",
     "type": "removed",
     "detected_at": "2026-12-05T06:33:34.207174+00:00"
+  },
+  {
+    "muni_short": "WESTLAKE",
+    "muni_full": "City of Westlake",
+    "title": "City Council Regular Meeting",
+    "date": "2027-01-05",
+    "type": "added",
+    "time": "6:00 PM",
+    "detected_at": "2026-12-06T06:20:00.737897+00:00"
   }
 ]
