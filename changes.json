@@ -1,23 +1,5 @@
 [
   {
-    "muni_short": "WESTLAKE",
-    "muni_full": "City of Westlake",
-    "title": "City Council Workshop",
-    "date": "2026-11-05",
-    "type": "added",
-    "time": "4:00 PM",
-    "detected_at": "2026-10-23T03:48:04.222287+00:00"
-  },
-  {
-    "muni_short": "BOYNTON",
-    "muni_full": "City of Boynton Beach",
-    "title": "CRA Advisory Board Meeting October 21, 2026 100 E. Ocean Avenue Event Details",
-    "date": "2026-10-21",
-    "time": "6:00 PM",
-    "type": "removed",
-    "detected_at": "2026-10-23T03:48:04.222287+00:00"
-  },
-  {
     "muni_short": "MANALAPAN",
     "muni_full": "Town of Manalapan",
     "title": "Town Commission Meeting",
@@ -3547,5 +3529,32 @@
     "type": "added",
     "time": "6:00 PM",
     "detected_at": "2026-12-06T06:20:00.737897+00:00"
+  },
+  {
+    "muni_short": "DELRAY",
+    "muni_full": "City of Delray Beach",
+    "title": "Planning and Zoning Board",
+    "date": "2026-12-14",
+    "time": "5:01 PM",
+    "type": "removed",
+    "detected_at": "2026-12-07T06:49:01.757273+00:00"
+  },
+  {
+    "muni_short": "DELRAY",
+    "muni_full": "City of Delray Beach",
+    "title": "Board of Adjustment",
+    "date": "2026-12-03",
+    "time": "5:01 PM",
+    "type": "removed",
+    "detected_at": "2026-12-07T06:49:01.757273+00:00"
+  },
+  {
+    "muni_short": "DELRAY",
+    "muni_full": "City of Delray Beach",
+    "title": "City Commission",
+    "date": "2026-12-08",
+    "time": "3:30 PM",
+    "type": "removed",
+    "detected_at": "2026-12-07T06:49:01.757273+00:00"
   }
 ]
