@@ -1,14 +1,14 @@
 {
   "schema": 2,
-  "generated_at": "2026-12-07T06:51:13.891542+00:00",
-  "today": "2026-12-07",
+  "generated_at": "2026-12-08T10:13:59.734076+00:00",
+  "today": "2026-12-08",
   "lookback_months": 6,
-  "meetings_scanned": 328,
+  "meetings_scanned": 331,
   "meetings_pending_analysis": 0,
   "llm_available": true,
   "coverage_by_municipality": {
     "BOCA": {
-      "meetings": 43,
+      "meetings": 42,
       "with_document": 1,
       "with_items": 0,
       "items": 0,
@@ -36,14 +36,14 @@
       "pending": 0
     },
     "JUIC": {
-      "meetings": 20,
-      "with_document": 19,
-      "with_items": 19,
-      "items": 65,
+      "meetings": 22,
+      "with_document": 20,
+      "with_items": 20,
+      "items": 68,
       "pending": 0
     },
     "JUNOBEACH": {
-      "meetings": 26,
+      "meetings": 25,
       "with_document": 16,
       "with_items": 10,
       "items": 26,
@@ -57,10 +57,10 @@
       "pending": 0
     },
     "MANALAPAN": {
-      "meetings": 8,
-      "with_document": 8,
-      "with_items": 8,
-      "items": 35,
+      "meetings": 11,
+      "with_document": 11,
+      "with_items": 11,
+      "items": 42,
       "pending": 0
     },
     "NPB": {
@@ -78,10 +78,10 @@
       "pending": 0
     },
     "PBC": {
-      "meetings": 25,
-      "with_document": 3,
-      "with_items": 3,
-      "items": 16,
+      "meetings": 26,
+      "with_document": 4,
+      "with_items": 4,
+      "items": 18,
       "pending": 0
     },
     "PBG": {
@@ -92,14 +92,14 @@
       "pending": 0
     },
     "RIVBEACH": {
-      "meetings": 29,
-      "with_document": 29,
+      "meetings": 30,
+      "with_document": 30,
       "with_items": 29,
       "items": 103,
       "pending": 0
     },
     "WELL": {
-      "meetings": 2,
+      "meetings": 1,
       "with_document": 0,
       "with_items": 0,
       "items": 0,
@@ -113,8 +113,8 @@
       "pending": 0
     },
     "WPB": {
-      "meetings": 41,
-      "with_document": 39,
+      "meetings": 40,
+      "with_document": 38,
       "with_items": 5,
       "items": 5,
       "pending": 0
@@ -282,6 +282,87 @@
       },
       "first_seen": "2026-12-05",
       "is_new": false
+    },
+    {
+      "key": "MANALAPAN|case|CASENO260062",
+      "type": "address",
+      "title": "Town of Manalapan holds executive session regarding active litigation against Palm Beach County",
+      "address": "Case No. 26-0062",
+      "munis": [
+        "MANALAPAN"
+      ],
+      "muni_names": "Town of Manalapan",
+      "body": "Town Commission Executive Session",
+      "kind": "other",
+      "kind_label": "Property item",
+      "group": "development",
+      "signals": [
+        {
+          "id": "kind",
+          "label": "Property item",
+          "tone": "info"
+        },
+        {
+          "id": "upcoming",
+          "label": "On Dec 8 agenda",
+          "tone": "success"
+        }
+      ],
+      "hypothesis": false,
+      "hypothesis_text": null,
+      "hook": "The Town Commission is holding a closed attorney-client executive session to obtain advice regarding settlement negotiations and litigation expenditures concerning an active case in the State of Florida Division of Administrative Hearings.",
+      "evidence": {
+        "quote": "obtain advice regarding settlement negotiations and/s strategy related to litigation expenditures concerning the case Town of Manalapan \u2013 Petitioner, v. Palm Beach County",
+        "page": null,
+        "verified": false,
+        "date": "2026-12-08",
+        "link": "https://manalapan.org/wp-content/uploads/2026/12/TOWN-COMMISSION-EXECUTIVE-SESSION-12082026-DOAH-Hearing.pdf"
+      },
+      "timeline": [
+        {
+          "date": "2026-12-08",
+          "body": "Town Commission Executive Session",
+          "action": "approve",
+          "summary": "The Town Commission is holding a closed attorney-client executive session to obtain advice regarding settlement negotiations and litigation expenditures concerning an active case in the State of Florida Division of Administrative Hearings.",
+          "link": "https://manalapan.org/wp-content/uploads/2026/12/TOWN-COMMISSION-EXECUTIVE-SESSION-12082026-DOAH-Hearing.pdf",
+          "addresses": []
+        }
+      ],
+      "appearance_count": 1,
+      "first_date": "2026-12-08",
+      "latest_date": "2026-12-08",
+      "next_date": "2026-12-08",
+      "next_body_meeting": {
+        "date": "2026-12-08",
+        "title": "Town Commission Executive Session",
+        "link": "https://manalapan.org/wp-content/uploads/2026/12/TOWN-COMMISSION-EXECUTIVE-SESSION-12082026-DOAH-Hearing.pdf"
+      },
+      "entities": [
+        {
+          "name": "Keith W. Davis",
+          "role": "attorney"
+        },
+        {
+          "name": "John Fumero",
+          "role": "attorney"
+        },
+        {
+          "name": "Keith Williams",
+          "role": "attorney"
+        }
+      ],
+      "amount": null,
+      "questions": [
+        "Who owns the property and who is the applicant?",
+        "What is the next decision and when?"
+      ],
+      "score": 19,
+      "web": {
+        "checked": false,
+        "mentions": []
+      },
+      "first_seen": "2026-12-08",
+      "is_new": true
     },
     {
       "key": "RIVBEACH|case|VIIA",
@@ -494,6 +575,97 @@
       },
       "first_seen": "2026-12-03",
       "is_new": false
+    },
+    {
+      "key": "ENTITY|civicplus",
+      "type": "entity",
+      "title": "CivicPlus, LLC appears on agendas in 2 municipalities",
+      "address": "CivicPlus, LLC",
+      "munis": [
+        "JUIC",
+        "RIVBEACH"
+      ],
+      "muni_names": "City of Riviera Beach and Town of Jupiter Inlet Colony",
+      "body": "Regular Town Commission Meeting",
+      "kind": "contract_vendor",
+      "kind_label": "Vendor",
+      "group": "entity",
+      "signals": [
+        {
+          "id": "cross_town",
+          "label": "2 municipalities",
+          "tone": "warn"
+        },
+        {
+          "id": "kind",
+          "label": "Vendor",
+          "tone": "info"
+        },
+        {
+          "id": "upcoming",
+          "label": "On Dec 14 agenda",
+          "tone": "success"
+        },
+        {
+          "id": "amount",
+          "label": "$165K",
+          "tone": "info"
+        }
+      ],
+      "hypothesis": false,
+      "hypothesis_text": null,
+      "hook": "Oct 14 (RIVBEACH): Approve the award of RFP No. 26-014 for CRA website redesign and development services to CivicPlus, LLC for an amount not to exceed $165,344.28. Dec 14 (JUIC): The Town Commission is scheduled to vote on approving an agreement with CivicPlus to utilize the Palm Beach County website for legal advertisements.",
+      "evidence": {
+        "quote": "Approving an Agreement with CivicPlus to Utilize the Palm Beach County Website for Legal Advertisements.",
+        "page": 2,
+        "verified": true,
+        "date": "2026-12-14",
+        "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_12142026-75"
+      },
+      "timeline": [
+        {
+          "date": "2026-10-14",
+          "body": "Event,Community Redevelopment Agency",
+          "action": "approve",
+          "summary": "Approve the award of RFP No. 26-014 for CRA website redesign and development services to CivicPlus, LLC for an amount not to exceed $165,344.28.",
+          "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=755",
+          "addresses": [],
+          "muni": "RIVBEACH"
+        },
+        {
+          "date": "2026-12-14",
+          "body": "Regular Town Commission Meeting",
+          "action": "vote",
+          "summary": "The Town Commission is scheduled to vote on approving an agreement with CivicPlus to utilize the Palm Beach County website for legal advertisements.",
+          "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_12142026-75",
+          "addresses": [],
+          "muni": "JUIC"
+        }
+      ],
+      "appearance_count": 2,
+      "first_date": "2026-10-14",
+      "latest_date": "2026-12-14",
+      "next_date": "2026-12-14",
+      "next_body_meeting": null,
+      "entities": [
+        {
+          "name": "CivicPlus, LLC",
+          "role": "vendor"
+        }
+      ],
+      "amount": 165344,
+      "questions": [
+        "What are the contract or project amounts in the agenda backup?",
+        "Does this party also appear on private development applications?",
+        "Which other municipalities have they worked with?"
+      ],
+      "score": 81,
+      "web": {
+        "checked": false,
+        "mentions": []
+      },
+      "first_seen": "2026-12-08",
+      "is_new": true
     },
     {
       "key": "RIVBEACH|addr|1800 parcel on broadway",
@@ -1097,7 +1269,11 @@
       "first_date": "2026-06-16",
       "latest_date": "2026-11-09",
       "next_date": null,
-      "next_body_meeting": null,
+      "next_body_meeting": {
+        "date": "2026-12-14",
+        "title": "Town Commission Meeting",
+        "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_12142026-76?html=true"
+      },
       "entities": [
         {
           "name": "Marie Rosner",
@@ -2283,7 +2459,11 @@
       "first_date": "2026-09-14",
       "latest_date": "2026-11-09",
       "next_date": null,
-      "next_body_meeting": null,
+      "next_body_meeting": {
+        "date": "2026-12-14",
+        "title": "Regular Town Commission Meeting",
+        "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_12142026-75"
+      },
       "entities": [
         {
           "name": "Studio Green",
@@ -3455,7 +3635,11 @@
       "first_date": "2026-07-21",
       "latest_date": "2026-09-14",
       "next_date": null,
-      "next_body_meeting": null,
+      "next_body_meeting": {
+        "date": "2026-12-14",
+        "title": "Regular Town Commission Meeting",
+        "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_12142026-75"
+      },
       "entities": [
         {
           "name": "Marie Rosner",
@@ -3541,7 +3725,7 @@
         "mentions": []
       },
       "first_seen": "2026-12-07",
-      "is_new": true
+      "is_new": false
     },
     {
       "key": "WESTLAKE|case|ORDINANCENO202611",
@@ -3618,7 +3802,7 @@
         "mentions": []
       },
       "first_seen": "2026-12-07",
-      "is_new": true
+      "is_new": false
     },
     {
       "key": "RIVBEACH|addr|1851 broadway",
@@ -3699,7 +3883,7 @@
         "mentions": []
       },
       "first_seen": "2026-12-07",
-      "is_new": true
+      "is_new": false
     },
     {
       "key": "JUIC|addr|74 lighthouse dr",
@@ -3772,7 +3956,11 @@
       "first_date": "2026-06-16",
       "latest_date": "2026-07-21",
       "next_date": null,
-      "next_body_meeting": null,
+      "next_body_meeting": {
+        "date": "2026-12-14",
+        "title": "Town Commission Meeting",
+        "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_12142026-76?html=true"
+      },
       "entities": [
         {
           "name": "Andre M. Webster",
@@ -3839,7 +4027,7 @@
         "mentions": []
       },
       "first_seen": "2026-12-07",
-      "is_new": true
+      "is_new": false
     },
     {
       "key": "RIVBEACH|case|ORDINANCE4320",
@@ -3903,7 +4091,7 @@
         "mentions": []
       },
       "first_seen": "2026-12-07",
-      "is_new": true
+      "is_new": false
     },
     {
       "key": "RIVBEACH|addr|1621 w blue heron blvd",
@@ -3974,7 +4162,7 @@
         "mentions": []
       },
       "first_seen": "2026-12-07",
-      "is_new": true
+      "is_new": false
     },
     {
       "key": "JUNOBEACH|addr|350 celestial way",
@@ -4040,7 +4228,7 @@
         "mentions": []
       },
       "first_seen": "2026-12-07",
-      "is_new": true
+      "is_new": false
     },
     {
       "key": "RIVBEACH|case|202609",
@@ -4104,7 +4292,7 @@
         "mentions": []
       },
       "first_seen": "2026-12-07",
-      "is_new": true
+      "is_new": false
     },
     {
       "key": "RIVBEACH|case|RESOLUTIONNUMBER7626",
@@ -4163,7 +4351,7 @@
         "mentions": []
       },
       "first_seen": "2026-12-07",
-      "is_new": true
+      "is_new": false
     },
     {
       "key": "RIVBEACH|case|RESOLUTIONNUMBER8226",
@@ -4223,7 +4411,7 @@
         "mentions": []
       },
       "first_seen": "2026-12-07",
-      "is_new": true
+      "is_new": false
     },
     {
       "key": "WESTLAKE|case|ORDINANCE202508",
@@ -4287,7 +4475,7 @@
         "mentions": []
       },
       "first_seen": "2026-12-07",
-      "is_new": true
+      "is_new": false
     },
     {
       "key": "WESTLAKE|case|ORDINANCE202509",
@@ -4351,7 +4539,7 @@
         "mentions": []
       },
       "first_seen": "2026-12-07",
-      "is_new": true
+      "is_new": false
     },
     {
       "key": "JUNOBEACH|case|RESOLUTIONNO202615",
@@ -4415,7 +4603,7 @@
         "mentions": []
       },
       "first_seen": "2026-12-07",
-      "is_new": true
+      "is_new": false
     },
     {
       "key": "JUNOBEACH|addr|401 olympus dr",
@@ -4486,7 +4674,7 @@
       "latest_date": "2026-09-21",
       "next_date": null,
       "next_body_meeting": {
-        "date": "2026-12-07",
+        "date": "2027-01-04",
         "title": "Planning and Zoning Board",
         "link": "https://www.juno-beach.fl.us/1203/Agendas-Minutes"
       },
@@ -4504,7 +4692,7 @@
         "mentions": []
       },
       "first_seen": "2026-12-07",
-      "is_new": true
+      "is_new": false
     },
     {
       "key": "RIVBEACH|case|ORDINANCENUMBER4324",
@@ -4563,7 +4751,7 @@
         "mentions": []
       },
       "first_seen": "2026-12-07",
-      "is_new": true
+      "is_new": false
     },
     {
       "key": "JUNOBEACH|case|ORDINANCENO798",
@@ -4627,7 +4815,7 @@
         "mentions": []
       },
       "first_seen": "2026-12-07",
-      "is_new": true
+      "is_new": false
     },
     {
       "key": "MANALAPAN|addr|1940 s ocean blvd",
@@ -4717,7 +4905,7 @@
         "mentions": []
       },
       "first_seen": "2026-12-07",
-      "is_new": true
+      "is_new": false
     },
     {
       "key": "RIVBEACH|addr|1100 e blue heron blvd",
@@ -4792,7 +4980,7 @@
         "mentions": []
       },
       "first_seen": "2026-12-07",
-      "is_new": true
+      "is_new": false
     },
     {
       "key": "RIVBEACH|addr|1177 w blue heron blvd",
@@ -4863,7 +5051,7 @@
         "mentions": []
       },
       "first_seen": "2026-12-07",
-      "is_new": true
+      "is_new": false
     },
     {
       "key": "JUIC|addr|250 300 beach rd",
@@ -4911,7 +5099,11 @@
       "first_date": "2026-10-19",
       "latest_date": "2026-10-19",
       "next_date": null,
-      "next_body_meeting": null,
+      "next_body_meeting": {
+        "date": "2026-12-14",
+        "title": "Town Commission Meeting",
+        "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_12142026-76?html=true"
+      },
       "entities": [],
       "amount": null,
       "questions": [
@@ -4925,7 +5117,7 @@
         "mentions": []
       },
       "first_seen": "2026-12-07",
-      "is_new": true
+      "is_new": false
     },
     {
       "key": "RIVBEACH|addr|1585 ac evans st",
@@ -5007,7 +5199,7 @@
         "mentions": []
       },
       "first_seen": "2026-12-07",
-      "is_new": true
+      "is_new": false
     },
     {
       "key": "MANALAPAN|addr|600 s ocean blvd",
@@ -5069,149 +5261,7 @@
         "mentions": []
       },
       "first_seen": "2026-12-07",
-      "is_new": true
-    },
-    {
-      "key": "RIVBEACH|case|ORDINANCENUMBER4312",
-      "type": "address",
-      "title": "Amend the comprehensive plan to implement its Evaluation and Appraisal Report",
-      "address": "Ordinance Number 4312",
-      "munis": [
-        "RIVBEACH"
-      ],
-      "muni_names": "City of Riviera Beach",
-      "body": "Event,City Council",
-      "kind": "comp_plan_amendment",
-      "kind_label": "Comp plan change",
-      "group": "zoning",
-      "signals": [
-        {
-          "id": "kind",
-          "label": "Comp plan change",
-          "tone": "warn"
-        }
-      ],
-      "hypothesis": false,
-      "hypothesis_text": null,
-      "hook": "Amends the comprehensive plan to implement the Evaluation and Appraisal Report, changing the long-range planning horizon to ten and twenty years.",
-      "evidence": {
-        "quote": "Ordinance Number 4312: An Ordinance of the City Council of the City of Riviera Beach, Florida, amending the Comprehensive Plan of the City of Riviera Beach to implement its Evaluation and Appraisal Report",
-        "page": 6,
-        "verified": true,
-        "date": "2026-11-04",
-        "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=786"
-      },
-      "timeline": [
-        {
-          "date": "2026-11-04",
-          "body": "Event,City Council",
-          "action": "approves",
-          "summary": "Amends the comprehensive plan to implement the Evaluation and Appraisal Report, changing the long-range planning horizon to ten and twenty years.",
-          "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=786",
-          "addresses": []
-        }
-      ],
-      "appearance_count": 1,
-      "first_date": "2026-11-04",
-      "latest_date": "2026-11-04",
-      "next_date": null,
-      "next_body_meeting": null,
-      "entities": [],
-      "amount": null,
-      "questions": [
-        "Which parcels does this affect and who owns them?",
-        "What density or use change does it allow?",
-        "Is a specific developer behind the request?"
-      ],
-      "score": 28,
-      "web": {
-        "checked": false,
-        "mentions": []
-      },
-      "first_seen": "2026-12-07",
-      "is_new": true
-    },
-    {
-      "key": "NPB|addr|2601 conroy dr",
-      "type": "address",
-      "title": "Variance requested for side setbacks to construct single-family home addition",
-      "address": "2601 Conroy Drive",
-      "munis": [
-        "NPB"
-      ],
-      "muni_names": "Village of North Palm Beach",
-      "body": "Planning, Zoning, and Adjustment Board",
-      "kind": "variance",
-      "kind_label": "Variance",
-      "group": "zoning",
-      "signals": [
-        {
-          "id": "kind",
-          "label": "Variance",
-          "tone": "info"
-        },
-        {
-          "id": "repeat",
-          "label": "On 2 agendas",
-          "tone": "info"
-        }
-      ],
-      "hypothesis": false,
-      "hypothesis_text": null,
-      "hook": "The property owner requested a variance to allow a residential addition to encroach into the required 10-foot side setbacks using existing walls of the main structure. On agendas 2 times since Oct 6.",
-      "evidence": {
-        "quote": "Consideration of Approval: A request from Elizabeth Melanson, property owner, for a variance to allow the construction of an addition that encroaches into the required 10-foot side setbacks by 0.3 feet (4 inches) on the west side and 0.8 feet (9 inches) on the east side.",
-        "page": 9,
-        "verified": true,
-        "date": "2026-11-04",
-        "link": "https://www.village-npb.org/AgendaCenter/ViewFile/Agenda/_11042026-1387"
-      },
-      "timeline": [
-        {
-          "date": "2026-10-06",
-          "body": "Planning, Zoning and Adjustment Board",
-          "action": "approve",
-          "summary": "A property owner is seeking a variance to allow a home addition to encroach into the required side setbacks using existing walls of the main structure.",
-          "link": "https://www.village-npb.org/AgendaCenter/ViewFile/Agenda/_10062026-1377",
-          "addresses": [
-            "2601 Conroy Drive"
-          ]
-        },
-        {
-          "date": "2026-11-04",
-          "body": "Planning, Zoning, and Adjustment Board",
-          "action": "approve",
-          "summary": "The property owner requested a variance to allow a residential addition to encroach into the required 10-foot side setbacks using existing walls of the main structure.",
-          "link": "https://www.village-npb.org/AgendaCenter/ViewFile/Agenda/_11042026-1387",
-          "addresses": [
-            "2601 Conroy Drive"
-          ]
-        }
-      ],
-      "appearance_count": 2,
-      "first_date": "2026-10-06",
-      "latest_date": "2026-11-04",
-      "next_date": null,
-      "next_body_meeting": null,
-      "entities": [
-        {
-          "name": "Elizabeth Melanson",
-          "role": "applicant"
-        }
-      ],
-      "amount": null,
-      "questions": [
-        "What exactly is being waived, and what did staff recommend?",
-        "Who is the applicant and what do they plan to build or change?",
-        "Have there been code or permit issues at this address?"
-      ],
-      "score": 28,
-      "web": {
-        "checked": false,
-        "mentions": []
-      },
-      "first_seen": "2026-12-07",
-      "is_new": true
+      "is_new": false
     }
   ]
 }

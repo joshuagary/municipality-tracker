@@ -1,20 +1,5 @@
 [
   {
-    "muni_short": "MANALAPAN",
-    "muni_full": "Town of Manalapan",
-    "title": "Town Commission Meeting",
-    "date": "2026-10-27",
-    "type": "modified",
-    "time": "6:00 PM",
-    "fields_changed": {
-      "has_agenda": {
-        "old": false,
-        "new": true
-      }
-    },
-    "detected_at": "2026-10-24T03:42:24.211305+00:00"
-  },
-  {
     "muni_short": "DELRAY",
     "muni_full": "City of Delray Beach",
     "title": "City Commission",
@@ -3556,5 +3541,41 @@
     "time": "3:30 PM",
     "type": "removed",
     "detected_at": "2026-12-07T06:49:01.757273+00:00"
+  },
+  {
+    "muni_short": "RIVBEACH",
+    "muni_full": "City of Riviera Beach",
+    "title": "Event,Special City Council Meeting",
+    "date": "2026-12-09",
+    "type": "added",
+    "time": "6:30 PM",
+    "detected_at": "2026-12-08T10:10:22.127205+00:00"
+  },
+  {
+    "muni_short": "JUIC",
+    "muni_full": "Town of Jupiter Inlet Colony",
+    "title": "Regular Town Commission Meeting",
+    "date": "2026-12-14",
+    "type": "added",
+    "time": "6:00 PM",
+    "detected_at": "2026-12-08T10:10:22.127205+00:00"
+  },
+  {
+    "muni_short": "JUIC",
+    "muni_full": "Town of Jupiter Inlet Colony",
+    "title": "Town Commission Meeting",
+    "date": "2026-12-14",
+    "type": "added",
+    "time": "6:00 PM",
+    "detected_at": "2026-12-08T10:10:22.127205+00:00"
+  },
+  {
+    "muni_short": "MANALAPAN",
+    "muni_full": "Town of Manalapan",
+    "title": "Town Commission Executive Session",
+    "date": "2026-12-08",
+    "type": "added",
+    "time": "6:00 PM",
+    "detected_at": "2026-12-08T10:10:22.127205+00:00"
   }
 ]

@@ -7792,8 +7792,8 @@
    "items": []
   },
   "WPB|2026-12-21|city commission meeting": {
-   "doc_hash": "e45eaa06d804557d",
-   "analyzed_at": "2026-12-05",
+   "doc_hash": "0136b53dc233bae1",
+   "analyzed_at": "2026-12-08",
    "items": []
   },
   "RIVBEACH|2026-11-23|event,community redevelopment agency": {
@@ -9733,6 +9733,125 @@
      "link": "https://www.village-npb.org/AgendaCenter/ViewFile/Agenda/_12102026-1398"
     }
    ]
+  },
+  "MANALAPAN|2026-12-08|town commission executive session": {
+   "doc_hash": "158045b9bcf50f56",
+   "analyzed_at": "2026-12-08",
+   "items": [
+    {
+     "headline": "Town of Manalapan holds executive session regarding active litigation against Palm Beach County",
+     "kind": "other",
+     "address": "",
+     "case_no": "Case No. 26-0062",
+     "entities": [
+      {
+       "name": "Keith W. Davis",
+       "role": "attorney"
+      },
+      {
+       "name": "John Fumero",
+       "role": "attorney"
+      },
+      {
+       "name": "Keith Williams",
+       "role": "attorney"
+      }
+     ],
+     "amount": null,
+     "action": "approve",
+     "consent": false,
+     "summary": "The Town Commission is holding a closed attorney-client executive session to obtain advice regarding settlement negotiations and litigation expenditures concerning an active case in the State of Florida Division of Administrative Hearings.",
+     "evidence": {
+      "quote": "obtain advice regarding settlement negotiations and/s strategy related to litigation expenditures concerning the case Town of Manalapan \u2013 Petitioner, v. Palm Beach County",
+      "page": null,
+      "verified": false
+     },
+     "muni_short": "MANALAPAN",
+     "muni_full": "Town of Manalapan",
+     "body": "Town Commission Executive Session",
+     "date": "2026-12-08",
+     "link": "https://manalapan.org/wp-content/uploads/2026/12/TOWN-COMMISSION-EXECUTIVE-SESSION-12082026-DOAH-Hearing.pdf"
+    }
+   ]
+  },
+  "RIVBEACH|2026-12-09|event,special city council meeting": {
+   "doc_hash": "0e932adac99f96b8",
+   "analyzed_at": "2026-12-08",
+   "items": []
+  },
+  "JUIC|2026-12-14|regular town commission meeting": {
+   "doc_hash": "b7d8c481f56372aa",
+   "analyzed_at": "2026-12-08",
+   "items": [
+    {
+     "headline": "Town considers agreement for independent audit services with highest-ranking firm",
+     "kind": "contract_vendor",
+     "address": "",
+     "case_no": "Resolution 2026-22",
+     "entities": [],
+     "amount": null,
+     "action": "vote",
+     "consent": false,
+     "summary": "The Town Commission will vote on a resolution authorizing the Town Manager to negotiate and enter into an agreement for independent audit services with the highest-ranking firm.",
+     "evidence": {
+      "quote": "Resolution 2026-22 A Resolution of The Town Commission of the Town of Jupiter Inlet Colony, Florida, Authorizing the Town Manager to Negotiate and Enter into1 an Agreement for Independent Audit Services with the Highest Ranking Firm",
+      "page": null,
+      "verified": true
+     },
+     "muni_short": "JUIC",
+     "muni_full": "Town of Jupiter Inlet Colony",
+     "body": "Regular Town Commission Meeting",
+     "date": "2026-12-14",
+     "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_12142026-75"
+    },
+    {
+     "headline": "Interlocal agreement with Village of Tequesta for joint participation and project funding",
+     "kind": "contract_vendor",
+     "address": "",
+     "case_no": "",
+     "entities": [],
+     "amount": null,
+     "action": "vote",
+     "consent": false,
+     "summary": "The Commission will vote on an interlocal agreement between the Village of Tequesta and the Town of Jupiter Inlet Colony for joint participation and project funding.",
+     "evidence": {
+      "quote": "Interlocal Agreement Between the Village of Tequesta and the Town of Jupiter Inlet Colony for Joint Participation and Project Funding.",
+      "page": 2,
+      "verified": true
+     },
+     "muni_short": "JUIC",
+     "muni_full": "Town of Jupiter Inlet Colony",
+     "body": "Regular Town Commission Meeting",
+     "date": "2026-12-14",
+     "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_12142026-75"
+    },
+    {
+     "headline": "Agreement with CivicPlus to utilize Palm Beach County website for legal advertisements",
+     "kind": "contract_vendor",
+     "address": "",
+     "case_no": "",
+     "entities": [
+      {
+       "name": "CivicPlus",
+       "role": "vendor"
+      }
+     ],
+     "amount": null,
+     "action": "vote",
+     "consent": false,
+     "summary": "The Town Commission is scheduled to vote on approving an agreement with CivicPlus to utilize the Palm Beach County website for legal advertisements.",
+     "evidence": {
+      "quote": "Approving an Agreement with CivicPlus to Utilize the Palm Beach County Website for Legal Advertisements.",
+      "page": 2,
+      "verified": true
+     },
+     "muni_short": "JUIC",
+     "muni_full": "Town of Jupiter Inlet Colony",
+     "body": "Regular Town Commission Meeting",
+     "date": "2026-12-14",
+     "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_12142026-75"
+    }
+   ]
   }
  },
  "nodoc": {
@@ -9826,44 +9945,44 @@
   "JUNOBEACH|2026-09-30|town council workshop - strategic plan": "2026-12-05",
   "JUIC|2026-06-03|town commission meeting": "2026-12-05",
   "PBC|2026-11-16|bcc zoning hearing": "2026-12-03",
-  "BOCA|2026-11-09|community redevelopment agency/city council workshop": "2026-12-01",
-  "BOCA|2026-11-10|city council regular meeting": "2026-12-01",
-  "BOCA|2026-11-18|boca raton airport authority": "2026-12-01",
-  "BOCA|2026-11-19|planning & zoning board": "2026-12-01",
-  "BOCA|2026-11-23|community redevelopment agency/city council workshop": "2026-12-01",
-  "BOCA|2026-11-24|city council regular meeting": "2026-12-01",
-  "BOYNTON|2026-11-17|city commission meeting": "2026-12-01",
-  "BOYNTON|2026-11-05|city commission meeting": "2026-12-01",
-  "BOYNTON|2026-11-10|boynton beach community redevelopment agency (bbcra) board monthly meeting": "2026-12-01",
-  "BOYNTON|2026-11-18|cra advisory board meeting": "2026-12-01",
-  "BOYNTON|2026-11-24|city commission agenda review workshop": "2026-12-01",
-  "PBG|2026-11-05|city council meeting": "2026-12-01",
-  "JUP|2026-11-05|community redevelopment agency (cra) regular meeting": "2026-12-01",
-  "JUP|2026-11-05|town council regular meeting": "2026-12-01",
-  "JUP|2026-11-17|town council regular meeting": "2026-12-01",
-  "JUP|2026-10-06|town council regular meeting": "2026-12-01",
-  "JUP|2026-10-20|town council regular meeting": "2026-12-01",
-  "JUP|2026-10-29|town council special meeting": "2026-12-01",
-  "JUP|2026-09-08|community redevelopment agency (cra) regular meeting": "2026-12-01",
-  "JUP|2026-09-08|town council special meeting": "2026-12-01",
-  "JUP|2026-09-17|town council workshop": "2026-12-01",
-  "JUP|2026-09-22|community redevelopment agency (cra) regular meeting": "2026-12-01",
-  "JUP|2026-09-22|town council special meeting": "2026-12-01",
-  "JUP|2026-08-06|town council special meeting": "2026-12-01",
-  "JUP|2026-08-13|community redevelopment agency (cra) workshop": "2026-12-01",
-  "JUP|2026-08-13|town council budget workshop": "2026-12-01",
-  "JUP|2026-08-18|town council regular meeting": "2026-12-01",
-  "JUP|2026-07-07|town council regular meeting": "2026-12-01",
-  "JUP|2026-07-21|town council regular meeting": "2026-12-01",
-  "JUP|2026-07-23|town council workshop": "2026-12-01",
-  "JUP|2026-06-02|town council regular meeting": "2026-12-01",
-  "JUP|2026-06-16|town council regular meeting": "2026-12-01",
-  "JUP|2026-06-18|town council budget workshop": "2026-12-01",
-  "PALMBEACH|2026-07-07|planning and zoning commission meeting": "2026-12-01",
-  "PALMBEACH|2026-07-14|town council regular meeting": "2026-12-01",
-  "PALMBEACH|2026-07-15|local planning agency (lpa)": "2026-12-01",
-  "PALMBEACH|2026-07-15|town council development review meeting": "2026-12-01",
-  "PALMBEACH|2026-07-16|special town council meeting - budget": "2026-12-01",
+  "BOCA|2026-11-09|community redevelopment agency/city council workshop": "2026-12-08",
+  "BOCA|2026-11-10|city council regular meeting": "2026-12-08",
+  "BOCA|2026-11-18|boca raton airport authority": "2026-12-08",
+  "BOCA|2026-11-19|planning & zoning board": "2026-12-08",
+  "BOCA|2026-11-23|community redevelopment agency/city council workshop": "2026-12-08",
+  "BOCA|2026-11-24|city council regular meeting": "2026-12-08",
+  "BOYNTON|2026-11-17|city commission meeting": "2026-12-08",
+  "BOYNTON|2026-11-05|city commission meeting": "2026-12-08",
+  "BOYNTON|2026-11-10|boynton beach community redevelopment agency (bbcra) board monthly meeting": "2026-12-08",
+  "BOYNTON|2026-11-18|cra advisory board meeting": "2026-12-08",
+  "BOYNTON|2026-11-24|city commission agenda review workshop": "2026-12-08",
+  "PBG|2026-11-05|city council meeting": "2026-12-08",
+  "JUP|2026-11-05|community redevelopment agency (cra) regular meeting": "2026-12-08",
+  "JUP|2026-11-05|town council regular meeting": "2026-12-08",
+  "JUP|2026-11-17|town council regular meeting": "2026-12-08",
+  "JUP|2026-10-06|town council regular meeting": "2026-12-08",
+  "JUP|2026-10-20|town council regular meeting": "2026-12-08",
+  "JUP|2026-10-29|town council special meeting": "2026-12-08",
+  "JUP|2026-09-08|community redevelopment agency (cra) regular meeting": "2026-12-08",
+  "JUP|2026-09-08|town council special meeting": "2026-12-08",
+  "JUP|2026-09-17|town council workshop": "2026-12-08",
+  "JUP|2026-09-22|community redevelopment agency (cra) regular meeting": "2026-12-08",
+  "JUP|2026-09-22|town council special meeting": "2026-12-08",
+  "JUP|2026-08-06|town council special meeting": "2026-12-08",
+  "JUP|2026-08-13|community redevelopment agency (cra) workshop": "2026-12-08",
+  "JUP|2026-08-13|town council budget workshop": "2026-12-08",
+  "JUP|2026-08-18|town council regular meeting": "2026-12-08",
+  "JUP|2026-07-07|town council regular meeting": "2026-12-08",
+  "JUP|2026-07-21|town council regular meeting": "2026-12-08",
+  "JUP|2026-07-23|town council workshop": "2026-12-08",
+  "JUP|2026-06-02|town council regular meeting": "2026-12-08",
+  "JUP|2026-06-16|town council regular meeting": "2026-12-08",
+  "JUP|2026-06-18|town council budget workshop": "2026-12-08",
+  "PALMBEACH|2026-07-07|planning and zoning commission meeting": "2026-12-08",
+  "PALMBEACH|2026-07-14|town council regular meeting": "2026-12-08",
+  "PALMBEACH|2026-07-15|local planning agency (lpa)": "2026-12-08",
+  "PALMBEACH|2026-07-15|town council development review meeting": "2026-12-08",
+  "PALMBEACH|2026-07-16|special town council meeting - budget": "2026-12-08",
   "PBC|2026-12-03|zoning commission": "2026-12-03",
   "JUNOBEACH|2026-12-07|planning and zoning board": "2026-12-07"
  }
