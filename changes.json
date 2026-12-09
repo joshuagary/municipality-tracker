@@ -3577,5 +3577,41 @@
     "type": "added",
     "time": "6:00 PM",
     "detected_at": "2026-12-08T10:10:22.127205+00:00"
+  },
+  {
+    "muni_short": "DELRAY",
+    "muni_full": "City of Delray Beach",
+    "title": "Planning and Zoning Board",
+    "date": "2026-12-14",
+    "type": "added",
+    "time": "5:01 PM",
+    "detected_at": "2026-12-09T10:10:04.678658+00:00"
+  },
+  {
+    "muni_short": "DELRAY",
+    "muni_full": "City of Delray Beach",
+    "title": "Board of Adjustment",
+    "date": "2026-12-03",
+    "type": "added",
+    "time": "5:01 PM",
+    "detected_at": "2026-12-09T10:10:04.678658+00:00"
+  },
+  {
+    "muni_short": "DELRAY",
+    "muni_full": "City of Delray Beach",
+    "title": "City Commission",
+    "date": "2026-12-08",
+    "type": "added",
+    "time": "3:30 PM",
+    "detected_at": "2026-12-09T10:10:04.678658+00:00"
+  },
+  {
+    "muni_short": "DELRAY",
+    "muni_full": "City of Delray Beach",
+    "title": "City Commission",
+    "date": "2026-12-15",
+    "type": "added",
+    "time": "4:00 PM",
+    "detected_at": "2026-12-09T10:10:04.678658+00:00"
   }
 ]
