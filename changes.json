@@ -3613,5 +3613,20 @@
     "type": "added",
     "time": "4:00 PM",
     "detected_at": "2026-12-09T10:10:04.678658+00:00"
+  },
+  {
+    "muni_short": "BOYNTON",
+    "muni_full": "City of Boynton Beach",
+    "title": "City Commission Agenda Review Workshop December 10, 2026 100 E. Ocean Avenue Event Details",
+    "date": "2026-12-10",
+    "type": "modified",
+    "time": "9:00 AM",
+    "fields_changed": {
+      "time": {
+        "old": "6:00 PM",
+        "new": "9:00 AM"
+      }
+    },
+    "detected_at": "2026-12-10T13:30:27.969767+00:00"
   }
 ]
