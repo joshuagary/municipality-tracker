@@ -1,32 +1,5 @@
 [
   {
-    "muni_short": "DELRAY",
-    "muni_full": "City of Delray Beach",
-    "title": "City Commission",
-    "date": "2026-11-02",
-    "type": "added",
-    "time": "3:30 PM",
-    "detected_at": "2026-10-27T04:06:53.517792+00:00"
-  },
-  {
-    "muni_short": "MANALAPAN",
-    "muni_full": "Town of Manalapan",
-    "title": "Town Commission Meeting \u2013 2 PM at the Library",
-    "date": "2026-10-27",
-    "type": "added",
-    "time": "6:00 PM",
-    "detected_at": "2026-10-27T04:06:53.517792+00:00"
-  },
-  {
-    "muni_short": "MANALAPAN",
-    "muni_full": "Town of Manalapan",
-    "title": "Town Commission Meeting",
-    "date": "2026-10-27",
-    "time": "6:00 PM",
-    "type": "removed",
-    "detected_at": "2026-10-27T04:06:53.517792+00:00"
-  },
-  {
     "muni_short": "WPB",
     "muni_full": "City of West Palm Beach",
     "title": "Mayor/Commission Work Session",
@@ -3628,5 +3601,65 @@
       }
     },
     "detected_at": "2026-12-10T13:30:27.969767+00:00"
+  },
+  {
+    "muni_short": "JUNOBEACH",
+    "muni_full": "Town of Juno Beach",
+    "title": "Special Town Council Meeting",
+    "date": "2026-12-21",
+    "type": "added",
+    "time": "4:00 PM",
+    "detected_at": "2026-12-11T14:01:18.937214+00:00"
+  },
+  {
+    "muni_short": "NPB",
+    "muni_full": "Village of North Palm Beach",
+    "title": "Village Council Regular Session",
+    "date": "2026-12-10",
+    "type": "modified",
+    "time": "1:22 PM",
+    "fields_changed": {
+      "time": {
+        "old": "6:00 PM",
+        "new": "1:22 PM"
+      }
+    },
+    "detected_at": "2026-12-11T14:01:18.937214+00:00"
+  },
+  {
+    "muni_short": "BOYNTON",
+    "muni_full": "City of Boynton Beach",
+    "title": "City Commission Agenda Review Workshop December 10, 2026 100 E. Ocean Avenue Event Details",
+    "date": "2026-12-10",
+    "time": "9:00 AM",
+    "type": "removed",
+    "detected_at": "2026-12-11T14:01:18.937214+00:00"
+  },
+  {
+    "muni_short": "MANALAPAN",
+    "muni_full": "Town of Manalapan",
+    "title": "Special Town Commission Meeting",
+    "date": "2026-12-01",
+    "time": "6:00 PM",
+    "type": "removed",
+    "detected_at": "2026-12-11T14:01:18.937214+00:00"
+  },
+  {
+    "muni_short": "MANALAPAN",
+    "muni_full": "Town of Manalapan",
+    "title": "Town Commission Meeting",
+    "date": "2026-12-08",
+    "time": "6:00 PM",
+    "type": "removed",
+    "detected_at": "2026-12-11T14:01:18.937214+00:00"
+  },
+  {
+    "muni_short": "MANALAPAN",
+    "muni_full": "Town of Manalapan",
+    "title": "Town Commission Executive Session",
+    "date": "2026-12-08",
+    "time": "6:00 PM",
+    "type": "removed",
+    "detected_at": "2026-12-11T14:01:18.937214+00:00"
   }
 ]
