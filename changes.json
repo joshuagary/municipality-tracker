@@ -3661,5 +3661,92 @@
     "time": "6:00 PM",
     "type": "removed",
     "detected_at": "2026-12-11T14:01:18.937214+00:00"
+  },
+  {
+    "muni_short": "BOYNTON",
+    "muni_full": "City of Boynton Beach",
+    "title": "City Commission Meeting December 15, 2026 100 E. Ocean Avenue Event Details",
+    "date": "2026-12-15",
+    "type": "added",
+    "time": "6:00 PM",
+    "detected_at": "2026-12-12T13:58:56.703216+00:00"
+  },
+  {
+    "muni_short": "DELRAY",
+    "muni_full": "City of Delray Beach",
+    "title": "City Commission",
+    "date": "2026-12-14",
+    "type": "added",
+    "time": "11:30 AM",
+    "detected_at": "2026-12-12T13:58:56.703216+00:00"
+  },
+  {
+    "muni_short": "WESTLAKE",
+    "muni_full": "City of Westlake",
+    "title": "City Council Workshop",
+    "date": "2026-12-15",
+    "type": "modified",
+    "time": "4:00 PM",
+    "fields_changed": {
+      "has_agenda": {
+        "old": false,
+        "new": true
+      }
+    },
+    "detected_at": "2026-12-12T13:58:56.703216+00:00"
+  },
+  {
+    "muni_short": "JUIC",
+    "muni_full": "Town of Jupiter Inlet Colony",
+    "title": "Town Commission Meeting",
+    "date": "2026-12-17",
+    "type": "added",
+    "time": "6:00 PM",
+    "detected_at": "2026-12-12T13:58:56.703216+00:00"
+  },
+  {
+    "muni_short": "MANALAPAN",
+    "muni_full": "Town of Manalapan",
+    "title": "Special Town Commission Meeting",
+    "date": "2026-12-01",
+    "type": "added",
+    "time": "6:00 PM",
+    "detected_at": "2026-12-12T13:58:56.703216+00:00"
+  },
+  {
+    "muni_short": "MANALAPAN",
+    "muni_full": "Town of Manalapan",
+    "title": "Town Commission Meeting",
+    "date": "2026-12-08",
+    "type": "added",
+    "time": "6:00 PM",
+    "detected_at": "2026-12-12T13:58:56.703216+00:00"
+  },
+  {
+    "muni_short": "MANALAPAN",
+    "muni_full": "Town of Manalapan",
+    "title": "Town Commission Executive Session",
+    "date": "2026-12-08",
+    "type": "added",
+    "time": "6:00 PM",
+    "detected_at": "2026-12-12T13:58:56.703216+00:00"
+  },
+  {
+    "muni_short": "JUIC",
+    "muni_full": "Town of Jupiter Inlet Colony",
+    "title": "Town Commission Meeting",
+    "date": "2026-12-14",
+    "time": "6:00 PM",
+    "type": "removed",
+    "detected_at": "2026-12-12T13:58:56.703216+00:00"
+  },
+  {
+    "muni_short": "GULFSTREAM",
+    "muni_full": "Town of Gulf Stream",
+    "title": "Regular Town Commission Meeting",
+    "date": "2026-12-11",
+    "time": "9:00 AM",
+    "type": "removed",
+    "detected_at": "2026-12-12T13:58:56.703216+00:00"
   }
 ]

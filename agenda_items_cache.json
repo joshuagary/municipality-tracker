@@ -7944,8 +7944,8 @@
    ]
   },
   "WPB|2026-12-15|planning board": {
-   "doc_hash": "7fc6f7e7dec79d84",
-   "analyzed_at": "2026-12-11",
+   "doc_hash": "e14ce3946b0602db",
+   "analyzed_at": "2026-12-12",
    "items": []
   },
   "WESTLAKE|2026-12-01|city council regular meeting": {
@@ -8844,11 +8844,11 @@
    "items": []
   },
   "JUIC|2026-12-14|regular town commission meeting": {
-   "doc_hash": "b7d8c481f56372aa",
-   "analyzed_at": "2026-12-08",
+   "doc_hash": "8064a4e16fafe00d",
+   "analyzed_at": "2026-12-12",
    "items": [
     {
-     "headline": "Town considers agreement for independent audit services with highest-ranking firm",
+     "headline": "Town considers approval of an agreement for independent audit services",
      "kind": "contract_vendor",
      "address": "",
      "case_no": "Resolution 2026-22",
@@ -8858,9 +8858,9 @@
      "consent": false,
      "summary": "The Town Commission will vote on a resolution authorizing the Town Manager to negotiate and enter into an agreement for independent audit services with the highest-ranking firm.",
      "evidence": {
-      "quote": "Resolution 2026-22 A Resolution of The Town Commission of the Town of Jupiter Inlet Colony, Florida, Authorizing the Town Manager to Negotiate and Enter into1 an Agreement for Independent Audit Services with the Highest Ranking Firm",
+      "quote": "Resolution 2026-22 A Resolution of The Town Commission of the Town of Jupiter Inlet Colony, Florida, Authorizing the Town Manager to Negotiate and Enter into an Agreement for Independent Audit Services with the Highest Ranking Firm",
       "page": null,
-      "verified": true
+      "verified": false
      },
      "muni_short": "JUIC",
      "muni_full": "Town of Jupiter Inlet Colony",
@@ -8869,7 +8869,7 @@
      "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_12142026-75"
     },
     {
-     "headline": "Interlocal agreement with Village of Tequesta for joint participation and project funding",
+     "headline": "Interlocal agreement for joint participation and project funding with Tequesta",
      "kind": "contract_vendor",
      "address": "",
      "case_no": "",
@@ -8877,7 +8877,7 @@
      "amount": null,
      "action": "vote",
      "consent": false,
-     "summary": "The Commission will vote on an interlocal agreement between the Village of Tequesta and the Town of Jupiter Inlet Colony for joint participation and project funding.",
+     "summary": "The Town Commission will vote on an interlocal agreement between the Village of Tequesta and the Town of Jupiter Inlet Colony for joint participation and project funding.",
      "evidence": {
       "quote": "Interlocal Agreement Between the Village of Tequesta and the Town of Jupiter Inlet Colony for Joint Participation and Project Funding.",
       "page": 2,
@@ -8890,7 +8890,7 @@
      "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_12142026-75"
     },
     {
-     "headline": "Agreement with CivicPlus to utilize Palm Beach County website for legal advertisements",
+     "headline": "Approval of agreement with CivicPlus for website legal advertisements",
      "kind": "contract_vendor",
      "address": "",
      "case_no": "",
@@ -8903,7 +8903,7 @@
      "amount": null,
      "action": "vote",
      "consent": false,
-     "summary": "The Town Commission is scheduled to vote on approving an agreement with CivicPlus to utilize the Palm Beach County website for legal advertisements.",
+     "summary": "The Town Commission will vote on approving an agreement with CivicPlus to utilize the Palm Beach County website for legal advertisements.",
      "evidence": {
       "quote": "Approving an Agreement with CivicPlus to Utilize the Palm Beach County Website for Legal Advertisements.",
       "page": 2,
@@ -13118,98 +13118,1076 @@
      "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4455&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
     }
    ]
+  },
+  "MANALAPAN|2026-06-23|town commission meeting": {
+   "doc_hash": "43d3bbf400a3843a",
+   "analyzed_at": "2026-12-12",
+   "items": [
+    {
+     "headline": "Florida Realty requests a variance to expand the tennis building at 2000 South Ocean Boulevard",
+     "kind": "variance",
+     "address": "2000 South Ocean Boulevard",
+     "case_no": "VAR-26-03",
+     "entities": [
+      {
+       "name": "Florida Realty, LLC",
+       "role": "applicant"
+      }
+     ],
+     "amount": null,
+     "action": "Quasi-Judicial Hearing",
+     "consent": false,
+     "summary": "Florida Realty, LLC is requesting variance approval to expand and improve the Tennis Building with the addition of a second story at 2000 South Ocean Boulevard.",
+     "evidence": {
+      "quote": "Variance VAR-26-03 2000 SOB - Florida Realty, LLC is requesting variance approval in order to expand and improve the Tennis Building with the addition of a second story",
+      "page": 1,
+      "verified": true
+     },
+     "muni_short": "MANALAPAN",
+     "muni_full": "Town of Manalapan",
+     "body": "Town Commission Meeting",
+     "date": "2026-06-23",
+     "link": "https://manalapan.org/wp-content/uploads/2026/05/2026_0623-Agenda.pdf"
+    },
+    {
+     "headline": "MPB Property seeks site plan modification for signage at Eau Resort at 100 South Ocean Boulevard",
+     "kind": "site_plan",
+     "address": "100 South Ocean Boulevard Eau Resort",
+     "case_no": "SPR 26-01",
+     "entities": [
+      {
+       "name": "Timothy Nardi",
+       "role": "applicant"
+      },
+      {
+       "name": "MPB Property, LLC",
+       "role": "developer"
+      }
+     ],
+     "amount": null,
+     "action": "Quasi-Judicial Hearing",
+     "consent": false,
+     "summary": "Timothy Nardi, agent for MPB Property, LLC, is requesting Site Plan Modification Approval to modify the prior approved site plan by changing the existing monument sign and wall sign.",
+     "evidence": {
+      "quote": "Site Plan Review SPR 26-01 100 SOB - Timothy Nardi, agent for MPB Property, LLC, is requesting Site Plan Modification Approval to modify the prior approved site plan by changing the existing copy of the monument sign",
+      "page": 1,
+      "verified": true
+     },
+     "muni_short": "MANALAPAN",
+     "muni_full": "Town of Manalapan",
+     "body": "Town Commission Meeting",
+     "date": "2026-06-23",
+     "link": "https://manalapan.org/wp-content/uploads/2026/05/2026_0623-Agenda.pdf"
+    },
+    {
+     "headline": "Ordinance 401 proposes combining zoning districts R1-F and portions of R3-A into R1-D",
+     "kind": "rezoning",
+     "address": "",
+     "case_no": "Ordinance #401",
+     "entities": [],
+     "amount": null,
+     "action": "First Reading",
+     "consent": false,
+     "summary": "An ordinance amending the zoning code to provide for a revised official zoning map that combines zoning district R1-F and portions of R3-A into zoning district R1-D.",
+     "evidence": {
+      "quote": "Ordinance #401 \u2013 AN ORDINANCE OF THE TOWN COMMISSION OF THE TOWN OF MANALAPAN, FLORIDA, AMENDING THE MANALAPAN CODE OF ORDINANCES AT CHAPTER 151. ZONING. TO PROVIDE FOR A REVISED AND AMENDED OFFICIAL ZONING MAP",
+      "page": 1,
+      "verified": true
+     },
+     "muni_short": "MANALAPAN",
+     "muni_full": "Town of Manalapan",
+     "body": "Town Commission Meeting",
+     "date": "2026-06-23",
+     "link": "https://manalapan.org/wp-content/uploads/2026/05/2026_0623-Agenda.pdf"
+    },
+    {
+     "headline": "Ordinance 402 creates a new consolidated zoning division for boats, boathouses, docks, and bulkheads",
+     "kind": "rezoning",
+     "address": "",
+     "case_no": "Ordinance #402",
+     "entities": [],
+     "amount": null,
+     "action": "First Reading",
+     "consent": false,
+     "summary": "An ordinance creating a new division for boats, boathouses, docks, and bulkheads, dividing the town into 16 waterway zones and relocating existing regulations.",
+     "evidence": {
+      "quote": "Ordinance #402 - AN ORDINANCE OF THE TOWN COMMISSION OF THE TOWN OF MANALAPAN, FLORIDA, AMENDING THE MANALAPAN CODE OF ORDINANCES AT CHAPTER 151. ZONING. CREATING AN ENTIRELY NEW DIVISION \u201cBOATS, BOATHOUSES, DOCKS, BULKHEADS\u201d",
+      "page": 2,
+      "verified": true
+     },
+     "muni_short": "MANALAPAN",
+     "muni_full": "Town of Manalapan",
+     "body": "Town Commission Meeting",
+     "date": "2026-06-23",
+     "link": "https://manalapan.org/wp-content/uploads/2026/05/2026_0623-Agenda.pdf"
+    },
+    {
+     "headline": "Ordinance 403 adopts a newly revised and amended official zoning map and waterway zones map",
+     "kind": "rezoning",
+     "address": "",
+     "case_no": "Ordinance #403",
+     "entities": [],
+     "amount": null,
+     "action": "First Reading",
+     "consent": false,
+     "summary": "An ordinance adopting a newly revised and amended official zoning map re-zoning R1-F and certain R3-A properties into R1-D, and adopting a new map for waterway zones.",
+     "evidence": {
+      "quote": "Ordinance #403 - AN ORDINANCE OF THE TOWN COMMISSION OF THE TOWN OF MANALAPAN, FLORIDA, ADOPTING A NEWLY REVISED AND AMENDED OFFICIAL ZONING MAP FOR THE TOWN OF MANALAPAN",
+      "page": 2,
+      "verified": true
+     },
+     "muni_short": "MANALAPAN",
+     "muni_full": "Town of Manalapan",
+     "body": "Town Commission Meeting",
+     "date": "2026-06-23",
+     "link": "https://manalapan.org/wp-content/uploads/2026/05/2026_0623-Agenda.pdf"
+    }
+   ]
+  },
+  "MANALAPAN|2026-07-14|town commission meeting": {
+   "doc_hash": "28064b623f13f61f",
+   "analyzed_at": "2026-12-12",
+   "items": [
+    {
+     "headline": "Town considers updated fee schedule for municipal services and permits",
+     "kind": "other",
+     "address": "",
+     "case_no": "RES 06-2026",
+     "entities": [],
+     "amount": null,
+     "action": "approve",
+     "consent": true,
+     "summary": "The town is considering an updated fee schedule as part of the consent agenda.",
+     "evidence": {
+      "quote": "RES 06-2026 Updated Fee Schedule",
+      "page": 1,
+      "verified": true
+     },
+     "muni_short": "MANALAPAN",
+     "muni_full": "Town of Manalapan",
+     "body": "Town Commission Meeting",
+     "date": "2026-07-14",
+     "link": "https://manalapan.org/wp-content/uploads/2026/07/2026_0714-Agenda.pdf"
+    },
+    {
+     "headline": "Town discusses septic to sewer project connection options and financing",
+     "kind": "contract_vendor",
+     "address": "",
+     "case_no": "",
+     "entities": [
+      {
+       "name": "Mock Roos",
+       "role": "engineer"
+      }
+     ],
+     "amount": null,
+     "action": "discuss",
+     "consent": false,
+     "summary": "Mock Roos provides a septic to sewer project update for resident connection options and financing.",
+     "evidence": {
+      "quote": "Septic to Sewer project update from Mock Roos and discussion about resident connection options and financing.",
+      "page": 1,
+      "verified": true
+     },
+     "muni_short": "MANALAPAN",
+     "muni_full": "Town of Manalapan",
+     "body": "Town Commission Meeting",
+     "date": "2026-07-14",
+     "link": "https://manalapan.org/wp-content/uploads/2026/07/2026_0714-Agenda.pdf"
+    },
+    {
+     "headline": "Special exception requested for a new beach house on Ocean Boulevard",
+     "kind": "other",
+     "address": "1800 S. Ocean Blvd.",
+     "case_no": "SE-26-02",
+     "entities": [
+      {
+       "name": "Loki2 Land Trust",
+       "role": "owner"
+      },
+      {
+       "name": "Loki2 LLC",
+       "role": "applicant"
+      },
+      {
+       "name": "Robert Wexler",
+       "role": "applicant"
+      }
+     ],
+     "amount": null,
+     "action": "Quasi-Judicial Hearing",
+     "consent": false,
+     "summary": "The applicant requests a special exception to allow a beach house on the east side of A-1-A.",
+     "evidence": {
+      "quote": "* Special Exception-SE-26-02 - 1800 S. Ocean Blvd., Loki2 Land Trust, by and through its authorized agent Loki2 LLC, Robert Wexler, Manager, is requesting a Special Exception to allow a beach house on the East side of A-1-A",
+      "page": 1,
+      "verified": true
+     },
+     "muni_short": "MANALAPAN",
+     "muni_full": "Town of Manalapan",
+     "body": "Town Commission Meeting",
+     "date": "2026-07-14",
+     "link": "https://manalapan.org/wp-content/uploads/2026/07/2026_0714-Agenda.pdf"
+    },
+    {
+     "headline": "Architectural alterations requested for storefronts at Manalapan Plaza Del Mar",
+     "kind": "design_review",
+     "address": "214 S. Ocean Blvd.",
+     "case_no": "TARC-26-01",
+     "entities": [
+      {
+       "name": "Manalapan Plaza Del Mar LLC",
+       "role": "applicant"
+      }
+     ],
+     "amount": null,
+     "action": "Quasi-Judicial Hearing",
+     "consent": false,
+     "summary": "The applicant seeks approval for architectural alterations including glass storefront installations at Suite 210 and Suite 214.",
+     "evidence": {
+      "quote": "* Architectural Review-TARC-26-01 - 214 S. Ocean Blvd., Manalapan Plaza Del Mar LLC seeks the Town Commission\u2019s approval for architectural alterations to storefronts at Suite 210 and Suite 214.",
+      "page": 1,
+      "verified": true
+     },
+     "muni_short": "MANALAPAN",
+     "muni_full": "Town of Manalapan",
+     "body": "Town Commission Meeting",
+     "date": "2026-07-14",
+     "link": "https://manalapan.org/wp-content/uploads/2026/07/2026_0714-Agenda.pdf"
+    },
+    {
+     "headline": "Variances requested for lot expansion, fourth pedestrian tunnel, and engineering building setbacks",
+     "kind": "variance",
+     "address": "2000 S. Ocean Blvd.",
+     "case_no": "VAR-26-04",
+     "entities": [
+      {
+       "name": "Florida Realty LLC",
+       "role": "applicant"
+      }
+     ],
+     "amount": null,
+     "action": "Quasi-Judicial Hearing",
+     "consent": false,
+     "summary": "The applicant seeks variances to expand a non-conforming lot, add a fourth pedestrian tunnel under A-1-A, construct a pedestrian access ramp, and reduce side setbacks for a proposed engineering building.",
+     "evidence": {
+      "quote": "* Variance-VAR-26-04 \u2013 2000 S. Ocean Blvd., Florida Realty LLC seeks the Town Commission\u2019s approval for several variances.",
+      "page": 1,
+      "verified": true
+     },
+     "muni_short": "MANALAPAN",
+     "muni_full": "Town of Manalapan",
+     "body": "Town Commission Meeting",
+     "date": "2026-07-14",
+     "link": "https://manalapan.org/wp-content/uploads/2026/07/2026_0714-Agenda.pdf"
+    },
+    {
+     "headline": "Variances requested for existing docks and boatlifts following lot unification",
+     "kind": "variance",
+     "address": "1940 S. Ocean Blvd.",
+     "case_no": "VAR-26-05",
+     "entities": [
+      {
+       "name": "David F. MacNeil Trust",
+       "role": "owner"
+      },
+      {
+       "name": "David F. MacNeil",
+       "role": "owner"
+      },
+      {
+       "name": "Affinity Architects",
+       "role": "architect"
+      }
+     ],
+     "amount": null,
+     "action": "Quasi-Judicial Hearing",
+     "consent": false,
+     "summary": "The applicant seeks several variances following a lot purchase and unification regarding dock configurations, dock widths, number of docks, centerline distances, and side setbacks.",
+     "evidence": {
+      "quote": "* Variance-VAR-26-05 \u2013 1940 S. Ocean Blvd., David F. MacNeil Trust, David F. MacNeil Trustee, by and through its authorized agent Affinity Architects, seeks the Town Commission\u2019s approval for several variances",
+      "page": 2,
+      "verified": true
+     },
+     "muni_short": "MANALAPAN",
+     "muni_full": "Town of Manalapan",
+     "body": "Town Commission Meeting",
+     "date": "2026-07-14",
+     "link": "https://manalapan.org/wp-content/uploads/2026/07/2026_0714-Agenda.pdf"
+    },
+    {
+     "headline": "Town considers proposed ad valorem millage rate of 3.0000 for Fiscal Year 2026-27",
+     "kind": "other",
+     "address": "",
+     "case_no": "",
+     "entities": [],
+     "amount": null,
+     "action": "approve",
+     "consent": false,
+     "summary": "The Town Commission reviews the preliminary budget and sets the proposed ad valorem millage rate alongside public hearing dates.",
+     "evidence": {
+      "quote": "Preliminary Budget Review. Set the Proposed Ad Valorem Millage Rate for the Town of Manalapan, Florida for Fiscal Year 2026-27 at a rate of 3.0000 per $1,000 of Assessed Value",
+      "page": 2,
+      "verified": true
+     },
+     "muni_short": "MANALAPAN",
+     "muni_full": "Town of Manalapan",
+     "body": "Town Commission Meeting",
+     "date": "2026-07-14",
+     "link": "https://manalapan.org/wp-content/uploads/2026/07/2026_0714-Agenda.pdf"
+    },
+    {
+     "headline": "Second reading of ordinance amending zoning map to combine districts into R1-D",
+     "kind": "rezoning",
+     "address": "",
+     "case_no": "Ordinance #401",
+     "entities": [],
+     "amount": null,
+     "action": "second reading",
+     "consent": false,
+     "summary": "An ordinance amending the zoning map to combine zoning district R1-F and portions of R3-A into R1-D while eliminating metes and bounds descriptions from the code.",
+     "evidence": {
+      "quote": "PH 1 - Ordinance #401 \u2013 AN ORDINANCE OF THE TOWN COMMISSION OF THE TOWN OF MANALAPAN, FLORIDA, AMENDING THE MANALAPAN CODE OF ORDINANCES AT CHAPTER 151. ZONING.",
+      "page": 2,
+      "verified": true
+     },
+     "muni_short": "MANALAPAN",
+     "muni_full": "Town of Manalapan",
+     "body": "Town Commission Meeting",
+     "date": "2026-07-14",
+     "link": "https://manalapan.org/wp-content/uploads/2026/07/2026_0714-Agenda.pdf"
+    },
+    {
+     "headline": "Second reading of ordinance creating a consolidated division for boats, docks, and bulkheads",
+     "kind": "other",
+     "address": "",
+     "case_no": "Ordinance #402",
+     "entities": [],
+     "amount": null,
+     "action": "second reading",
+     "consent": false,
+     "summary": "An ordinance creating a new division for boats, boathouses, docks, and bulkheads and dividing the town into 16 waterway zones.",
+     "evidence": {
+      "quote": "PH 2 \u2013 Ordinance #402 - AN ORDINANCE OF THE TOWN COMMISSION OF THE TOWN OF MANALAPAN, FLORIDA, AMENDING THE MANALAPAN CODE OF ORDINANCES AT CHAPTER 151. ZONING. CREATING AN ENTIRELY NEW DIVISION",
+      "page": 2,
+      "verified": true
+     },
+     "muni_short": "MANALAPAN",
+     "muni_full": "Town of Manalapan",
+     "body": "Town Commission Meeting",
+     "date": "2026-07-14",
+     "link": "https://manalapan.org/wp-content/uploads/2026/07/2026_0714-Agenda.pdf"
+    },
+    {
+     "headline": "Second reading of ordinance adopting revised official zoning map and waterway zones map",
+     "kind": "rezoning",
+     "address": "",
+     "case_no": "Ordinance #403",
+     "entities": [],
+     "amount": null,
+     "action": "second reading",
+     "consent": false,
+     "summary": "An ordinance adopting a revised official zoning map re-zoning R1-F and R3-A properties west of Lands End Road into R1-D, and establishing a new waterway zones map.",
+     "evidence": {
+      "quote": "PH 3 \u2013 Ordinance #403 - AN ORDINANCE OF THE TOWN COMMISSION OF THE TOWN OF MANALAPAN, FLORIDA, ADOPTING A NEWLY REVISED AND AMENDED OFFICIAL ZONING MAP FOR THE TOWN OF MANALAPAN, FLORIDA",
+      "page": 3,
+      "verified": true
+     },
+     "muni_short": "MANALAPAN",
+     "muni_full": "Town of Manalapan",
+     "body": "Town Commission Meeting",
+     "date": "2026-07-14",
+     "link": "https://manalapan.org/wp-content/uploads/2026/07/2026_0714-Agenda.pdf"
+    }
+   ]
+  },
+  "MANALAPAN|2026-08-11|town commission meeting": {
+   "doc_hash": "685b32bc38378eff",
+   "analyzed_at": "2026-12-12",
+   "items": [
+    {
+     "headline": "Town considers amendment to the By-Laws of the La Coquille Club",
+     "kind": "other",
+     "address": "",
+     "case_no": "",
+     "entities": [
+      {
+       "name": "La Coquille Club",
+       "role": "applicant"
+      }
+     ],
+     "amount": null,
+     "action": "discuss",
+     "consent": false,
+     "summary": "The Town Commission will discuss a proposed amendment to the by-laws of the La Coquille Club during new business.",
+     "evidence": {
+      "quote": "Amendment to the By-Laws of the La Coquille Club",
+      "page": 1,
+      "verified": true
+     },
+     "muni_short": "MANALAPAN",
+     "muni_full": "Town of Manalapan",
+     "body": "Town Commission Meeting",
+     "date": "2026-08-11",
+     "link": "https://manalapan.org/wp-content/uploads/2026/08/2026_0811-Agenda.pdf"
+    },
+    {
+     "headline": "Town discusses authorization of construction bid for a new guardhouse",
+     "kind": "contract_vendor",
+     "address": "",
+     "case_no": "",
+     "entities": [],
+     "amount": null,
+     "action": "discuss",
+     "consent": false,
+     "summary": "The Town Commission is holding a discussion regarding the authorization of a construction bid for a new guardhouse.",
+     "evidence": {
+      "quote": "New Guardhouse construction bid authorization discussion",
+      "page": 1,
+      "verified": true
+     },
+     "muni_short": "MANALAPAN",
+     "muni_full": "Town of Manalapan",
+     "body": "Town Commission Meeting",
+     "date": "2026-08-11",
+     "link": "https://manalapan.org/wp-content/uploads/2026/08/2026_0811-Agenda.pdf"
+    },
+    {
+     "headline": "Mock Roos discussion surrounding potential water utility partners for the town",
+     "kind": "contract_vendor",
+     "address": "",
+     "case_no": "",
+     "entities": [
+      {
+       "name": "Mock Roos",
+       "role": "vendor"
+      }
+     ],
+     "amount": null,
+     "action": "discuss",
+     "consent": false,
+     "summary": "A discussion led by Mock Roos regarding potential water utility partners will take place at the meeting.",
+     "evidence": {
+      "quote": "Mock Roos discussion surrounding potential water utility partners",
+      "page": 1,
+      "verified": true
+     },
+     "muni_short": "MANALAPAN",
+     "muni_full": "Town of Manalapan",
+     "body": "Town Commission Meeting",
+     "date": "2026-08-11",
+     "link": "https://manalapan.org/wp-content/uploads/2026/08/2026_0811-Agenda.pdf"
+    }
+   ]
+  },
+  "MANALAPAN|2026-09-08|town commission meeting \u2013 5:01 pm": {
+   "doc_hash": "08b9453c07e4e050",
+   "analyzed_at": "2026-12-12",
+   "items": [
+    {
+     "headline": "Site plan modification review to replace balcony railings and add wood cladding",
+     "kind": "site_plan",
+     "address": "100 S. Ocean Blvd.",
+     "case_no": "SPR-26-02",
+     "entities": [
+      {
+       "name": "Timothy Nardi",
+       "role": "applicant"
+      },
+      {
+       "name": "MPB Property, LLC",
+       "role": "owner"
+      }
+     ],
+     "amount": null,
+     "action": "Quasi-Judicial Hearing",
+     "consent": false,
+     "summary": "Timothy Nardi, as agent for MPB Property, LLC, seeks site plan modification approval to replace existing guestroom balcony railings with black aluminum railings and add teak-colored vertical wood cladding.",
+     "evidence": {
+      "quote": "Site Plan Modification Review-SPR-26-02 \u2013 100 S. Ocean Blvd., Timothy Nardi, agent for MPB Property, LLC seeks to modify the existing approved site plan by replacing existing guestroom balcony railings with new black aluminum railings and to add vertical wood cladding to the balcony areas in a teak ",
+      "page": 1,
+      "verified": true
+     },
+     "muni_short": "MANALAPAN",
+     "muni_full": "Town of Manalapan",
+     "body": "Town Commission Meeting \u2013 5:01 PM",
+     "date": "2026-09-08",
+     "link": "https://manalapan.org/wp-content/uploads/2026/09/2026_0908-Agenda.pdf"
+    },
+    {
+     "headline": "Architectural review for chain link fence and rolling gate installation",
+     "kind": "design_review",
+     "address": "131 S. Ocean Blvd.",
+     "case_no": "TARC-26-02",
+     "entities": [],
+     "amount": null,
+     "action": "Quasi-Judicial Hearing",
+     "consent": false,
+     "summary": "The Town of Manalapan seeks architectural review approval for alterations on the western portion of 131 S. Ocean Blvd., including an eight-foot chain link fence for storage and a rolling chain link gate.",
+     "evidence": {
+      "quote": "Architectural Review-TARC-26-02 - 131 S. Ocean Blvd., The Town of Manalapan seeks the Town Commission\u2019s approval for architectural alterations to the western portion of the lot at 131 S. Ocean Blvd.",
+      "page": 1,
+      "verified": true
+     },
+     "muni_short": "MANALAPAN",
+     "muni_full": "Town of Manalapan",
+     "body": "Town Commission Meeting \u2013 5:01 PM",
+     "date": "2026-09-08",
+     "link": "https://manalapan.org/wp-content/uploads/2026/09/2026_0908-Agenda.pdf"
+    },
+    {
+     "headline": "Lease agreement between the town and MPB Property LLC",
+     "kind": "land_transaction",
+     "address": "131 S. Ocean Blvd.",
+     "case_no": "",
+     "entities": [
+      {
+       "name": "MPB Property LLC",
+       "role": "developer"
+      }
+     ],
+     "amount": null,
+     "action": "Quasi-Judicial Hearing",
+     "consent": false,
+     "summary": "Consideration of a lease agreement involving MPB Property LLC for property located at 131 S. Ocean Blvd.",
+     "evidence": {
+      "quote": "131 S. Ocean Blvd. Lease Agreement with MPB Property LLC",
+      "page": 1,
+      "verified": true
+     },
+     "muni_short": "MANALAPAN",
+     "muni_full": "Town of Manalapan",
+     "body": "Town Commission Meeting \u2013 5:01 PM",
+     "date": "2026-09-08",
+     "link": "https://manalapan.org/wp-content/uploads/2026/09/2026_0908-Agenda.pdf"
+    },
+    {
+     "headline": "Special exception request to allow a beach house with modified hardscape and landscape",
+     "kind": "variance",
+     "address": "1860 S. Ocean Blvd.",
+     "case_no": "SE-26-03",
+     "entities": [
+      {
+       "name": "1860 South Ocean Boulevard Trust",
+       "role": "applicant"
+      }
+     ],
+     "amount": null,
+     "action": "Quasi-Judicial Hearing",
+     "consent": false,
+     "summary": "The 1860 South Ocean Boulevard Trust requests approval for a special exception to allow a beach house on the east side of A-1-A, proposing modifications to hardscape and landscape design.",
+     "evidence": {
+      "quote": "Special Exception-SE-26-03 - 1860 S. Ocean Blvd., 1860 South Ocean Boulevard Trust, requests the Town Commission\u2019s approval for a Special Exception to allow a beach house on the East side of A-1-A",
+      "page": 1,
+      "verified": true
+     },
+     "muni_short": "MANALAPAN",
+     "muni_full": "Town of Manalapan",
+     "body": "Town Commission Meeting \u2013 5:01 PM",
+     "date": "2026-09-08",
+     "link": "https://manalapan.org/wp-content/uploads/2026/09/2026_0908-Agenda.pdf"
+    },
+    {
+     "headline": "Exemption request from town code for pedestrian passageway construction timing",
+     "kind": "variance",
+     "address": "1860 S. Ocean Blvd.",
+     "case_no": "",
+     "entities": [
+      {
+       "name": "1860 S. Ocean Blvd.",
+       "role": "applicant"
+      }
+     ],
+     "amount": null,
+     "action": "Quasi-Judicial Hearing",
+     "consent": false,
+     "summary": "Property at 1860 S. Ocean Blvd. requests an exemption from Section 94.22(C) of the Town Code concerning pedestrian passageway construction during certain months.",
+     "evidence": {
+      "quote": "Request from 1860 S. Ocean Blvd. for exemption from Sec. 94.22(C) of the Town code for Pedestrian Passageway construction during certain months of the year",
+      "page": 1,
+      "verified": true
+     },
+     "muni_short": "MANALAPAN",
+     "muni_full": "Town of Manalapan",
+     "body": "Town Commission Meeting \u2013 5:01 PM",
+     "date": "2026-09-08",
+     "link": "https://manalapan.org/wp-content/uploads/2026/09/2026_0908-Agenda.pdf"
+    }
+   ]
+  },
+  "MANALAPAN|2026-09-28|town commission meeting \u2013 4:30 pm": {
+   "doc_hash": "6f892a2e73223bf4",
+   "analyzed_at": "2026-12-12",
+   "items": [
+    {
+     "headline": "Adoption of updated ten year water supply facilities work plan comprehensive plan amendment",
+     "kind": "comp_plan_amendment",
+     "address": "",
+     "case_no": "Ordinance #408",
+     "entities": [],
+     "amount": null,
+     "action": "consideration",
+     "consent": false,
+     "summary": "Consideration of Ordinance #408 amending the Comprehensive Development Plan to adopt an updated ten year water supply facilities work plan.",
+     "evidence": {
+      "quote": "Consideration of Ordinance #408 - AN ORDINANCE OF THE TOWN COMMISSION OF THE TOWN OF MANALAPAN, FLORIDA, AMENDING ITS COMPREHENSIVE DEVELOPMENT PLAN TO ADOPT AN UPDATED TEN YEAR WATER SUPPLY FACILITIES WORK PLAN",
+      "page": 1,
+      "verified": true
+     },
+     "muni_short": "MANALAPAN",
+     "muni_full": "Town of Manalapan",
+     "body": "Town Commission Meeting \u2013 4:30 PM",
+     "date": "2026-09-28",
+     "link": "https://manalapan.org/wp-content/uploads/2026/09/2026_0928-Agenda.pdf"
+    },
+    {
+     "headline": "Variance request for side setbacks resulting from lot unification at South Ocean Boulevard",
+     "kind": "variance",
+     "address": "1940 S. Ocean Blvd.",
+     "case_no": "VAR-26-06",
+     "entities": [
+      {
+       "name": "David F. MacNeil Trust",
+       "role": "owner"
+      },
+      {
+       "name": "David F. MacNeil",
+       "role": "owner"
+      },
+      {
+       "name": "Affinity Architects",
+       "role": "architect"
+      }
+     ],
+     "amount": null,
+     "action": "approve",
+     "consent": false,
+     "summary": "The applicant seeks approval for a variance regarding side yard setbacks after unifying an adjacent portion of a lot onto 1940 South Ocean Boulevard.",
+     "evidence": {
+      "quote": "Variance-VAR-26-06 \u2013 1940 S. Ocean Blvd., David F. MacNeil Trust, David F. MacNeil Trustee, by and through its authorized agent Affinity Architects, seeks the Town Commission\u2019s approval for a variance",
+      "page": 1,
+      "verified": true
+     },
+     "muni_short": "MANALAPAN",
+     "muni_full": "Town of Manalapan",
+     "body": "Town Commission Meeting \u2013 4:30 PM",
+     "date": "2026-09-28",
+     "link": "https://manalapan.org/wp-content/uploads/2026/09/2026_0928-Agenda.pdf"
+    },
+    {
+     "headline": "Presentation regarding architectural plans for a new Town Hall facility",
+     "kind": "contract_vendor",
+     "address": "",
+     "case_no": "",
+     "entities": [
+      {
+       "name": "Currie Sowards Aguila Architects",
+       "role": "architect"
+      }
+     ],
+     "amount": null,
+     "action": "presentation",
+     "consent": false,
+     "summary": "Currie Sowards Aguila Architects gives a presentation regarding the new Town Hall.",
+     "evidence": {
+      "quote": "Currie Sowards Aguila Architects presentation regarding new Town Hall",
+      "page": 2,
+      "verified": true
+     },
+     "muni_short": "MANALAPAN",
+     "muni_full": "Town of Manalapan",
+     "body": "Town Commission Meeting \u2013 4:30 PM",
+     "date": "2026-09-28",
+     "link": "https://manalapan.org/wp-content/uploads/2026/09/2026_0928-Agenda.pdf"
+    },
+    {
+     "headline": "First reading for comprehensive plan amendment adopting updated water supply work plan",
+     "kind": "comp_plan_amendment",
+     "address": "",
+     "case_no": "Ordinance #408",
+     "entities": [],
+     "amount": null,
+     "action": "first reading",
+     "consent": false,
+     "summary": "A public hearing for the first reading of Ordinance #408 to amend the Comprehensive Development Plan with an updated ten year water supply facilities work plan.",
+     "evidence": {
+      "quote": "PH 1 \u2013 Ordinance #408 - AN ORDINANCE OF THE TOWN COMMISSION OF THE TOWN OF MANALAPAN, FLORIDA, AMENDING ITS COMPREHENSIVE DEVELOPMENT PLAN TO ADOPT AN UPDATED TEN YEAR WATER SUPPLY FACILITIES WORK PLAN",
+      "page": 2,
+      "verified": true
+     },
+     "muni_short": "MANALAPAN",
+     "muni_full": "Town of Manalapan",
+     "body": "Town Commission Meeting \u2013 4:30 PM",
+     "date": "2026-09-28",
+     "link": "https://manalapan.org/wp-content/uploads/2026/09/2026_0928-Agenda.pdf"
+    }
+   ]
+  },
+  "MANALAPAN|2026-10-27|town commission meeting \u2013 2 pm at the library": {
+   "doc_hash": "901894fe0ffecd7d",
+   "analyzed_at": "2026-12-12",
+   "items": [
+    {
+     "headline": "Town considers paver agreement for property located at 30 Curlew Road",
+     "kind": "easement",
+     "address": "30 Curlew Road",
+     "case_no": "",
+     "entities": [],
+     "amount": null,
+     "action": "approve",
+     "consent": true,
+     "summary": "The town commission will consider a paver agreement for 30 Curlew Road as part of the consent agenda.",
+     "evidence": {
+      "quote": "Paver Agreement \u2013 30 Curlew Road",
+      "page": 1,
+      "verified": true
+     },
+     "muni_short": "MANALAPAN",
+     "muni_full": "Town of Manalapan",
+     "body": "Town Commission Meeting \u2013 2 PM at the Library",
+     "date": "2026-10-27",
+     "link": "https://manalapan.org/wp-content/uploads/2026/07/2026_1027-Agenda_REV.pdf"
+    },
+    {
+     "headline": "Town discusses appraisal for property located at 600 S. Ocean Blvd.",
+     "kind": "land_transaction",
+     "address": "600 S. Ocean Blvd.",
+     "case_no": "",
+     "entities": [],
+     "amount": null,
+     "action": "discuss",
+     "consent": false,
+     "summary": "The town commission is scheduled to discuss an appraisal regarding the property at 600 S. Ocean Blvd. under new business.",
+     "evidence": {
+      "quote": "Discussion regarding appraisal of 600 S. Ocean Blvd.",
+      "page": 1,
+      "verified": true
+     },
+     "muni_short": "MANALAPAN",
+     "muni_full": "Town of Manalapan",
+     "body": "Town Commission Meeting \u2013 2 PM at the Library",
+     "date": "2026-10-27",
+     "link": "https://manalapan.org/wp-content/uploads/2026/07/2026_1027-Agenda_REV.pdf"
+    },
+    {
+     "headline": "Discussion regarding Florida Public Utilities gas line installation project",
+     "kind": "contract_vendor",
+     "address": "",
+     "case_no": "",
+     "entities": [
+      {
+       "name": "Florida Public Utilities",
+       "role": "vendor"
+      }
+     ],
+     "amount": null,
+     "action": "discuss",
+     "consent": false,
+     "summary": "The town commission will hold a discussion regarding the installation of gas lines by Florida Public Utilities.",
+     "evidence": {
+      "quote": "Discussion regarding Florida Public Utilities (FPU) gas line installation",
+      "page": 1,
+      "verified": true
+     },
+     "muni_short": "MANALAPAN",
+     "muni_full": "Town of Manalapan",
+     "body": "Town Commission Meeting \u2013 2 PM at the Library",
+     "date": "2026-10-27",
+     "link": "https://manalapan.org/wp-content/uploads/2026/07/2026_1027-Agenda_REV.pdf"
+    }
+   ]
+  },
+  "MANALAPAN|2026-12-01|special town commission meeting": {
+   "doc_hash": "0fed3c1951b063cc",
+   "analyzed_at": "2026-12-12",
+   "items": [
+    {
+     "headline": "Town Commission considers resolution regarding referendum ballot language for local matters",
+     "kind": "other",
+     "address": "",
+     "case_no": "RES 10-2026",
+     "entities": [],
+     "amount": null,
+     "action": "consider",
+     "consent": false,
+     "summary": "The Town Commission is reviewing Resolution 10-2026 concerning referendum ballot language under old business.",
+     "evidence": {
+      "quote": "RES 10-2026 - Referendum Ballot Language",
+      "page": 1,
+      "verified": true
+     },
+     "muni_short": "MANALAPAN",
+     "muni_full": "Town of Manalapan",
+     "body": "Special Town Commission Meeting",
+     "date": "2026-12-01",
+     "link": "https://manalapan.org/wp-content/uploads/2026/11/2026_1201-Agenda.pdf"
+    }
+   ]
+  },
+  "MANALAPAN|2026-12-08|town commission executive session": {
+   "doc_hash": "158045b9bcf50f56",
+   "analyzed_at": "2026-12-12",
+   "items": [
+    {
+     "headline": "Town of Manalapan holds executive session regarding ongoing administrative litigation against county and state",
+     "kind": "other",
+     "address": "",
+     "case_no": "Case No. 26-0062",
+     "entities": [],
+     "amount": null,
+     "action": "discuss settlement negotiations and strategy",
+     "consent": false,
+     "summary": "The Town Commission is holding a closed attorney-client executive session to discuss settlement negotiations and litigation expenditures for an active case in the State of Florida Division of Administrative Hearings.",
+     "evidence": {
+      "quote": "Town of Manalapan \u2013 Petitioner, v. Palm Beach County, and Department of Environmental Protection \u2013 Respondents, and Town of Ocean Ridge \u2013 Intervenor; Case No. 26-0062",
+      "page": 1,
+      "verified": true
+     },
+     "muni_short": "MANALAPAN",
+     "muni_full": "Town of Manalapan",
+     "body": "Town Commission Executive Session",
+     "date": "2026-12-08",
+     "link": "https://manalapan.org/wp-content/uploads/2026/12/TOWN-COMMISSION-EXECUTIVE-SESSION-12082026-DOAH-Hearing.pdf"
+    }
+   ]
+  },
+  "DELRAY|2026-12-14|city commission": {
+   "doc_hash": "1b28f637f81da978",
+   "analyzed_at": "2026-12-12",
+   "items": [
+    {
+     "headline": "Litigation involving Juli Casale versus the City of Delray Beach",
+     "kind": "other",
+     "address": "",
+     "case_no": "50-2026-CA-013527",
+     "entities": [
+      {
+       "name": "Juli Casale",
+       "role": "applicant"
+      }
+     ],
+     "amount": null,
+     "action": "Request",
+     "consent": false,
+     "summary": "A legal case involving Juli Casale and the City of Delray Beach appears on the special meeting agenda.",
+     "evidence": {
+      "quote": "26-1628 1 SP.2. Request JULI CASALE V. THE CITY OF DELRAY BEACH, ET AL., CASE NO. 50-2026-CA-013527",
+      "page": null,
+      "verified": true
+     },
+     "muni_short": "DELRAY",
+     "muni_full": "City of Delray Beach",
+     "body": "City Commission",
+     "date": "2026-12-14",
+     "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4790&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
+    }
+   ]
+  },
+  "WESTLAKE|2026-12-15|city council workshop": {
+   "doc_hash": "1cee2afddb40d776",
+   "analyzed_at": "2026-12-12",
+   "items": [
+    {
+     "headline": "City council discusses the draft contract for Inframark services",
+     "kind": "contract_vendor",
+     "address": "",
+     "case_no": "",
+     "entities": [
+      {
+       "name": "Inframark",
+       "role": "vendor"
+      }
+     ],
+     "amount": null,
+     "action": "approve",
+     "consent": false,
+     "summary": "The city council is holding a workshop to discuss the draft contract regarding Inframark.",
+     "evidence": {
+      "quote": "A. Discussion of Draft Inframark Contract",
+      "page": 2,
+      "verified": true
+     },
+     "muni_short": "WESTLAKE",
+     "muni_full": "City of Westlake",
+     "body": "City Council Workshop",
+     "date": "2026-12-15",
+     "link": "https://mccmeetings.blob.core.usgovcloudapi.net/westlakefl-pubu/MEET-Agenda-d4445d770b0841b1b4e5bd5ed875e0a6.pdf"
+    }
+   ]
+  },
+  "JUIC|2026-12-17|town commission meeting": {
+   "doc_hash": "2c3693eb0ceaac9f",
+   "analyzed_at": "2026-12-12",
+   "items": [
+    {
+     "headline": "Design review for a 682-square-foot addition at 181 Beacon Lane",
+     "kind": "design_review",
+     "address": "181 Beacon Lane",
+     "case_no": "",
+     "entities": [
+      {
+       "name": "John Dennis McDonald",
+       "role": "applicant"
+      },
+      {
+       "name": "John McDonald Company",
+       "role": "developer"
+      },
+      {
+       "name": "Sugg Design Studio",
+       "role": "architect"
+      }
+     ],
+     "amount": null,
+     "action": "public hearing",
+     "consent": false,
+     "summary": "The Building and Zoning Committee is reviewing a design application for a 682-square-foot addition to an existing one-story residence, bringing the under-air living area to 2,414 square feet.",
+     "evidence": {
+      "quote": "Design Review for a proposed 682-square-foot addition to an existing one-story residence, resulting in a total of 2,414 square feet of under-air living area.",
+      "page": 1,
+      "verified": true
+     },
+     "muni_short": "JUIC",
+     "muni_full": "Town of Jupiter Inlet Colony",
+     "body": "Town Commission Meeting",
+     "date": "2026-12-17",
+     "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_12172026-77"
+    },
+    {
+     "headline": "Design review and site improvements for a two-story residence at 234 Shelter Lane",
+     "kind": "design_review",
+     "address": "234 Shelter Lane",
+     "case_no": "",
+     "entities": [],
+     "amount": null,
+     "action": "approve",
+     "consent": false,
+     "summary": "The committee considered and unanimously approved the second viewing of a design review for a 4,098-square-foot two-story residence with an outdoor pool, landscape, hardscape, and drainage plan.",
+     "evidence": {
+      "quote": "Design Review for a proposed 4,098 square foot two-story residence with an outdoor pool.",
+      "page": 2,
+      "verified": true
+     },
+     "muni_short": "JUIC",
+     "muni_full": "Town of Jupiter Inlet Colony",
+     "body": "Town Commission Meeting",
+     "date": "2026-12-17",
+     "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_12172026-77"
+    },
+    {
+     "headline": "Town Hall renovation plans scheduled for presentation to Commission and Committee",
+     "kind": "design_review",
+     "address": "50 Colony Road",
+     "case_no": "",
+     "entities": [],
+     "amount": null,
+     "action": "present",
+     "consent": false,
+     "summary": "Town Hall renovations are slated for a courtesy review presentation at upcoming Town Commission and Building & Zoning Committee meetings.",
+     "evidence": {
+      "quote": "Courtesy Review: Town Hall Renovations",
+      "page": 1,
+      "verified": true
+     },
+     "muni_short": "JUIC",
+     "muni_full": "Town of Jupiter Inlet Colony",
+     "body": "Town Commission Meeting",
+     "date": "2026-12-17",
+     "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_12172026-77"
+    }
+   ]
   }
  },
  "nodoc": {
-  "BOCA|2026-10-01|planning & zoning board": "2026-12-05",
-  "BOCA|2026-10-13|community redevelopment agency/city council workshop/city council regular meeting": "2026-12-05",
-  "BOCA|2026-10-14|mayor's town hall": "2026-12-05",
-  "BOCA|2026-10-15|planning & zoning board": "2026-12-05",
-  "BOCA|2026-10-21|boca raton airport authority": "2026-12-05",
-  "BOCA|2026-10-26|community redevelopment agency/city council workshop": "2026-12-05",
-  "BOCA|2026-10-27|city council regular meeting": "2026-12-05",
-  "BOCA|2026-09-03|planning & zoning board": "2026-12-05",
-  "BOCA|2026-09-08|community redevelopment agency/city council workshop/city council regular meeting": "2026-12-05",
-  "BOCA|2026-09-22|community redevelopment agency/city council workshop/city council regular meeting": "2026-12-05",
-  "BOCA|2026-09-23|boca raton airport authority": "2026-12-05",
-  "BOCA|2026-09-29|boca raton housing authority workshop": "2026-12-05",
-  "BOCA|2026-09-30|boca raton housing authority": "2026-12-05",
-  "BOCA|2026-08-04|boca raton airport authority - special meeting": "2026-12-05",
-  "BOCA|2026-08-19|boca raton airport authority": "2026-12-05",
-  "BOCA|2026-08-24|community redevelopment agency/city council workshop": "2026-12-05",
-  "BOCA|2026-08-25|boca raton housing authority workshop": "2026-12-05",
-  "BOCA|2026-08-25|city council regular meeting": "2026-12-05",
-  "BOCA|2026-08-26|boca raton housing authority": "2026-12-05",
-  "BOCA|2026-07-16|planning & zoning board": "2026-12-05",
-  "BOCA|2026-07-22|boca raton housing authority - special board meeting": "2026-12-05",
-  "BOCA|2026-07-27|community redevelopment agency/city council workshop": "2026-12-05",
-  "BOCA|2026-07-28|city council regular meeting": "2026-12-05",
-  "BOCA|2026-06-09|cra regular meeting/city council workshop/city council regular meeting": "2026-12-05",
-  "BOCA|2026-06-17|boca raton airport authority": "2026-12-05",
-  "BOCA|2026-06-18|special city council meeting: budget workshop": "2026-12-05",
-  "BOYNTON|2026-10-06|city commission meeting": "2026-12-05",
-  "BOYNTON|2026-10-08|city commission agenda review workshop": "2026-12-05",
-  "BOYNTON|2026-10-13|boynton beach community redevelopment agency (bbcra) board monthly meeting": "2026-12-05",
-  "BOYNTON|2026-10-20|city commission meeting": "2026-12-05",
-  "BOYNTON|2026-10-21|cra advisory board meeting": "2026-12-05",
-  "BOYNTON|2026-10-29|city commission agenda review workshop": "2026-12-05",
-  "BOYNTON|2026-09-08|boynton beach community redevelopment agency (bbcra) board monthly meeting": "2026-12-05",
-  "BOYNTON|2026-09-10|city commission agenda review workshop": "2026-12-05",
-  "BOYNTON|2026-09-16|city commission meeting": "2026-12-05",
-  "BOYNTON|2026-09-16|cra advisory board meeting": "2026-12-05",
-  "BOYNTON|2026-09-24|city commission agenda review workshop": "2026-12-05",
-  "BOYNTON|2026-08-11|boynton beach community redevelopment agency (bbcra) board monthly meeting": "2026-12-05",
-  "BOYNTON|2026-08-19|cra advisory board meeting": "2026-12-05",
-  "BOYNTON|2026-08-20|city commission agenda review workshop": "2026-12-05",
-  "BOYNTON|2026-08-25|city commission meeting": "2026-12-05",
-  "BOYNTON|2026-08-11|special city commission meeting": "2026-12-05",
-  "BOYNTON|2026-07-02|city commission agenda review workshop": "2026-12-05",
-  "BOYNTON|2026-07-07|city commission meeting": "2026-12-05",
-  "BOYNTON|2026-07-14|boynton beach community redevelopment agency (bbcra) board monthly meeting": "2026-12-05",
-  "BOYNTON|2026-07-15|cra advisory board meeting": "2026-12-05",
-  "BOYNTON|2026-07-16|city commission agenda review workshop": "2026-12-05",
-  "BOYNTON|2026-06-02|city commission meeting": "2026-12-05",
-  "BOYNTON|2026-06-09|boynton beach community redevelopment agency (bbcra) board monthly meeting": "2026-12-05",
-  "BOYNTON|2026-06-11|city commission agenda review workshop": "2026-12-05",
-  "BOYNTON|2026-06-16|city commission meeting": "2026-12-05",
-  "BOYNTON|2026-06-17|cra advisory board meeting": "2026-12-05",
-  "PBG|2026-10-01|city council meeting": "2026-12-05",
-  "PBG|2026-09-10|city council meeting": "2026-12-05",
-  "PBG|2026-09-24|city council meeting": "2026-12-05",
-  "PBG|2026-08-06|city council meeting": "2026-12-05",
-  "PBG|2026-08-27|city council workshop": "2026-12-05",
-  "PBG|2026-07-09|city council meeting": "2026-12-05",
-  "PBG|2026-06-04|city council meeting": "2026-12-05",
-  "WPB|2026-10-08|plans & plats review committee": "2026-12-05",
-  "PBC|2026-11-04|bcc comp plan public hearing": "2026-12-05",
-  "PBC|2026-11-05|zoning commission": "2026-12-05",
-  "PBC|2026-07-02|zoning commission": "2026-12-05",
-  "PBC|2026-07-10|planning commission public hearing": "2026-12-05",
-  "PBC|2026-07-14|bcc zoning hearing - regular agenda": "2026-12-05",
-  "PBC|2026-07-15|bcc zoning hearing - project tango": "2026-12-05",
-  "PBC|2026-08-06|zoning commission": "2026-12-05",
-  "PBC|2026-08-14|planning commission public hearing": "2026-12-05",
-  "PBC|2026-08-26|bcc comp plan public hearing": "2026-12-05",
-  "PBC|2026-08-27|bcc zoning hearing": "2026-12-05",
-  "PBC|2026-09-03|zoning commission": "2026-12-05",
-  "PBC|2026-09-11|planning commission public hearing": "2026-12-05",
-  "PBC|2026-09-24|bcc zoning hearing": "2026-12-05",
-  "PBC|2026-10-01|zoning commission": "2026-12-05",
-  "PBC|2026-10-09|planning commission public hearing": "2026-12-05",
-  "PBC|2026-10-22|bcc zoning hearing": "2026-12-05",
-  "DDA-WPB|2026-09-15|downtown development authority (dda) board meeting": "2026-12-05",
-  "DDA-WPB|2026-07-21|downtown development authority (dda) board meeting": "2026-12-05",
-  "PALMBEACH|2026-06-02|planning and zoning commission meeting": "2026-12-05",
-  "PALMBEACH|2026-06-09|town council regular meeting": "2026-12-05",
-  "PALMBEACH|2026-06-10|local planning agency (lpa)": "2026-12-05",
-  "PALMBEACH|2026-06-10|town council development review meeting": "2026-12-05",
-  "JUNOBEACH|2026-11-18|town council regular meeting": "2026-12-05",
-  "JUNOBEACH|2026-11-16|planning and zoning board": "2026-12-05",
-  "JUNOBEACH|2026-10-28|town council special meeting": "2026-12-05",
-  "JUNOBEACH|2026-10-21|town council regular meeting": "2026-12-05",
-  "JUNOBEACH|2026-10-19|planning and zoning board": "2026-12-05",
-  "JUNOBEACH|2026-09-30|town council workshop - strategic plan": "2026-12-05",
-  "JUIC|2026-06-03|town commission meeting": "2026-12-05",
+  "BOCA|2026-10-01|planning & zoning board": "2026-12-12",
+  "BOCA|2026-10-13|community redevelopment agency/city council workshop/city council regular meeting": "2026-12-12",
+  "BOCA|2026-10-14|mayor's town hall": "2026-12-12",
+  "BOCA|2026-10-15|planning & zoning board": "2026-12-12",
+  "BOCA|2026-10-21|boca raton airport authority": "2026-12-12",
+  "BOCA|2026-10-26|community redevelopment agency/city council workshop": "2026-12-12",
+  "BOCA|2026-10-27|city council regular meeting": "2026-12-12",
+  "BOCA|2026-09-03|planning & zoning board": "2026-12-12",
+  "BOCA|2026-09-08|community redevelopment agency/city council workshop/city council regular meeting": "2026-12-12",
+  "BOCA|2026-09-22|community redevelopment agency/city council workshop/city council regular meeting": "2026-12-12",
+  "BOCA|2026-09-23|boca raton airport authority": "2026-12-12",
+  "BOCA|2026-09-29|boca raton housing authority workshop": "2026-12-12",
+  "BOCA|2026-09-30|boca raton housing authority": "2026-12-12",
+  "BOCA|2026-08-04|boca raton airport authority - special meeting": "2026-12-12",
+  "BOCA|2026-08-19|boca raton airport authority": "2026-12-12",
+  "BOCA|2026-08-24|community redevelopment agency/city council workshop": "2026-12-12",
+  "BOCA|2026-08-25|boca raton housing authority workshop": "2026-12-12",
+  "BOCA|2026-08-25|city council regular meeting": "2026-12-12",
+  "BOCA|2026-08-26|boca raton housing authority": "2026-12-12",
+  "BOCA|2026-07-16|planning & zoning board": "2026-12-12",
+  "BOCA|2026-07-22|boca raton housing authority - special board meeting": "2026-12-12",
+  "BOCA|2026-07-27|community redevelopment agency/city council workshop": "2026-12-12",
+  "BOCA|2026-07-28|city council regular meeting": "2026-12-12",
+  "BOCA|2026-06-09|cra regular meeting/city council workshop/city council regular meeting": "2026-12-12",
+  "BOCA|2026-06-17|boca raton airport authority": "2026-12-12",
+  "BOCA|2026-06-18|special city council meeting: budget workshop": "2026-12-12",
+  "BOYNTON|2026-10-06|city commission meeting": "2026-12-12",
+  "BOYNTON|2026-10-08|city commission agenda review workshop": "2026-12-12",
+  "BOYNTON|2026-10-13|boynton beach community redevelopment agency (bbcra) board monthly meeting": "2026-12-12",
+  "BOYNTON|2026-10-20|city commission meeting": "2026-12-12",
+  "BOYNTON|2026-10-21|cra advisory board meeting": "2026-12-12",
+  "BOYNTON|2026-10-29|city commission agenda review workshop": "2026-12-12",
+  "BOYNTON|2026-09-08|boynton beach community redevelopment agency (bbcra) board monthly meeting": "2026-12-12",
+  "BOYNTON|2026-09-10|city commission agenda review workshop": "2026-12-12",
+  "BOYNTON|2026-09-16|city commission meeting": "2026-12-12",
+  "BOYNTON|2026-09-16|cra advisory board meeting": "2026-12-12",
+  "BOYNTON|2026-09-24|city commission agenda review workshop": "2026-12-12",
+  "BOYNTON|2026-08-11|boynton beach community redevelopment agency (bbcra) board monthly meeting": "2026-12-12",
+  "BOYNTON|2026-08-19|cra advisory board meeting": "2026-12-12",
+  "BOYNTON|2026-08-20|city commission agenda review workshop": "2026-12-12",
+  "BOYNTON|2026-08-25|city commission meeting": "2026-12-12",
+  "BOYNTON|2026-08-11|special city commission meeting": "2026-12-12",
+  "BOYNTON|2026-07-02|city commission agenda review workshop": "2026-12-12",
+  "BOYNTON|2026-07-07|city commission meeting": "2026-12-12",
+  "BOYNTON|2026-07-14|boynton beach community redevelopment agency (bbcra) board monthly meeting": "2026-12-12",
+  "BOYNTON|2026-07-15|cra advisory board meeting": "2026-12-12",
+  "BOYNTON|2026-07-16|city commission agenda review workshop": "2026-12-12",
+  "BOYNTON|2026-06-02|city commission meeting": "2026-12-12",
+  "BOYNTON|2026-06-09|boynton beach community redevelopment agency (bbcra) board monthly meeting": "2026-12-12",
+  "BOYNTON|2026-06-11|city commission agenda review workshop": "2026-12-12",
+  "BOYNTON|2026-06-16|city commission meeting": "2026-12-12",
+  "BOYNTON|2026-06-17|cra advisory board meeting": "2026-12-12",
+  "PBG|2026-10-01|city council meeting": "2026-12-12",
+  "PBG|2026-09-10|city council meeting": "2026-12-12",
+  "PBG|2026-09-24|city council meeting": "2026-12-12",
+  "PBG|2026-08-06|city council meeting": "2026-12-12",
+  "PBG|2026-08-27|city council workshop": "2026-12-12",
+  "PBG|2026-07-09|city council meeting": "2026-12-12",
+  "PBG|2026-06-04|city council meeting": "2026-12-12",
+  "WPB|2026-10-08|plans & plats review committee": "2026-12-12",
+  "PBC|2026-11-04|bcc comp plan public hearing": "2026-12-12",
+  "PBC|2026-11-05|zoning commission": "2026-12-12",
+  "PBC|2026-07-02|zoning commission": "2026-12-12",
+  "PBC|2026-07-10|planning commission public hearing": "2026-12-12",
+  "PBC|2026-07-14|bcc zoning hearing - regular agenda": "2026-12-12",
+  "PBC|2026-07-15|bcc zoning hearing - project tango": "2026-12-12",
+  "PBC|2026-08-06|zoning commission": "2026-12-12",
+  "PBC|2026-08-14|planning commission public hearing": "2026-12-12",
+  "PBC|2026-08-26|bcc comp plan public hearing": "2026-12-12",
+  "PBC|2026-08-27|bcc zoning hearing": "2026-12-12",
+  "PBC|2026-09-03|zoning commission": "2026-12-12",
+  "PBC|2026-09-11|planning commission public hearing": "2026-12-12",
+  "PBC|2026-09-24|bcc zoning hearing": "2026-12-12",
+  "PBC|2026-10-01|zoning commission": "2026-12-12",
+  "PBC|2026-10-09|planning commission public hearing": "2026-12-12",
+  "PBC|2026-10-22|bcc zoning hearing": "2026-12-12",
+  "DDA-WPB|2026-09-15|downtown development authority (dda) board meeting": "2026-12-12",
+  "DDA-WPB|2026-07-21|downtown development authority (dda) board meeting": "2026-12-12",
+  "PALMBEACH|2026-06-02|planning and zoning commission meeting": "2026-12-12",
+  "PALMBEACH|2026-06-09|town council regular meeting": "2026-12-12",
+  "PALMBEACH|2026-06-10|local planning agency (lpa)": "2026-12-12",
+  "PALMBEACH|2026-06-10|town council development review meeting": "2026-12-12",
+  "JUNOBEACH|2026-11-18|town council regular meeting": "2026-12-12",
+  "JUNOBEACH|2026-11-16|planning and zoning board": "2026-12-12",
+  "JUNOBEACH|2026-10-28|town council special meeting": "2026-12-12",
+  "JUNOBEACH|2026-10-21|town council regular meeting": "2026-12-12",
+  "JUNOBEACH|2026-10-19|planning and zoning board": "2026-12-12",
+  "JUNOBEACH|2026-09-30|town council workshop - strategic plan": "2026-12-12",
+  "JUIC|2026-06-03|town commission meeting": "2026-12-12",
   "PBC|2026-11-16|bcc zoning hearing": "2026-12-10",
   "BOCA|2026-11-09|community redevelopment agency/city council workshop": "2026-12-08",
   "BOCA|2026-11-10|city council regular meeting": "2026-12-08",
@@ -13251,7 +14229,6 @@
   "PALMBEACH|2026-07-16|special town council meeting - budget": "2026-12-08",
   "PBC|2026-12-03|zoning commission": "2026-12-10",
   "JUNOBEACH|2026-12-07|planning and zoning board": "2026-12-07",
-  "JUNOBEACH|2026-12-09|town council regular meeting": "2026-12-09",
-  "GULFSTREAM|2026-12-11|regular town commission meeting": "2026-12-11"
+  "JUNOBEACH|2026-12-09|town council regular meeting": "2026-12-09"
  }
 }

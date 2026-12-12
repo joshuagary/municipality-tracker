@@ -1,6 +1,6 @@
 [
   {
-    "id": "wpb-2026-12-21-3110389544621012358",
+    "id": "wpb-2026-12-21--3991582328826630239",
     "muni_short": "WPB",
     "muni_full": "City of West Palm Beach",
     "title": "City Commission Meeting",
@@ -10,7 +10,7 @@
     "summary": "Official City Commission Meeting meeting."
   },
   {
-    "id": "wpb-2026-12-07-3110389544621012358",
+    "id": "wpb-2026-12-07--3991582328826630239",
     "muni_short": "WPB",
     "muni_full": "City of West Palm Beach",
     "title": "City Commission Meeting",
@@ -20,7 +20,7 @@
     "summary": "Official City Commission Meeting meeting."
   },
   {
-    "id": "wpb-pb-2026-12-15--4740019339493240311",
+    "id": "wpb-pb-2026-12-15-4254445022955553216",
     "muni_short": "WPB",
     "muni_full": "City of West Palm Beach",
     "title": "Planning Board",
@@ -31,7 +31,7 @@
     "summary": "Official Planning Board meeting."
   },
   {
-    "id": "wpb-pb-2027-01-19-9167983034494050075",
+    "id": "wpb-pb-2027-01-19-8404958896231082990",
     "muni_short": "WPB",
     "muni_full": "City of West Palm Beach",
     "title": "Planning Board",
@@ -42,7 +42,7 @@
     "summary": "Official Planning Board meeting. No agenda posted yet."
   },
   {
-    "id": "wpb-pprc-2026-12-10-55047932404438172",
+    "id": "wpb-pprc-2026-12-10-8688609830892613216",
     "muni_short": "WPB",
     "muni_full": "City of West Palm Beach",
     "title": "Plans & Plats Review Committee",
@@ -53,7 +53,7 @@
     "summary": "Official Plans & Plats Review Committee meeting."
   },
   {
-    "id": "pbc-2026-12-08-6906255227330061929",
+    "id": "pbc-2026-12-08--7832119340784792888",
     "muni_short": "PBC",
     "muni_full": "Palm Beach County",
     "title": "Board of County Commissioners Meeting",
@@ -63,7 +63,7 @@
     "summary": "Official Board of County Commissioners Meeting meeting."
   },
   {
-    "id": "pbc-2026-12-01--576755457604555009",
+    "id": "pbc-2026-12-01-2333564627494560373",
     "muni_short": "PBC",
     "muni_full": "Palm Beach County",
     "title": "Board of County Commissioners Meeting",
@@ -139,227 +139,237 @@
     "summary": "Official BCC Zoning Hearing meeting. Location: 301 N Olive Avenue, West Palm Beach, FL 33401 6th Floor. No agenda posted on the calendar."
   },
   {
-    "id": "boca-2026-12-03--7373973913058457459",
+    "id": "boca-2026-12-03-2173000938923521632",
     "muni_short": "BOCA",
     "muni_full": "City of Boca Raton",
     "title": "Planning & Zoning Board",
     "date": "2026-12-03",
     "time": "6:00 PM",
-    "link": "https://www.myboca.us/Calendar.aspx?EID=13980&month=12&year=2026&day=11&calType=0",
+    "link": "https://www.myboca.us/Calendar.aspx?EID=13980&month=12&year=2026&day=12&calType=0",
     "summary": "Official Planning & Zoning Board meeting."
   },
   {
-    "id": "boca-2026-12-07-6494951206831463926",
+    "id": "boca-2026-12-07--6931463786202824322",
     "muni_short": "BOCA",
     "muni_full": "City of Boca Raton",
     "title": "Community Redevelopment Agency/City Council Workshop",
     "date": "2026-12-07",
     "time": "1:30 PM",
-    "link": "https://www.myboca.us/Calendar.aspx?EID=12849&month=12&year=2026&day=11&calType=0",
+    "link": "https://www.myboca.us/Calendar.aspx?EID=12849&month=12&year=2026&day=12&calType=0",
     "summary": "Official Community Redevelopment Agency/City Council Workshop meeting."
   },
   {
-    "id": "boca-2026-12-08-5985937443378863878",
+    "id": "boca-2026-12-08--3020875343021469039",
     "muni_short": "BOCA",
     "muni_full": "City of Boca Raton",
     "title": "Boca Raton Housing Authority Workshop",
     "date": "2026-12-08",
     "time": "5:30 PM",
-    "link": "https://www.myboca.us/Calendar.aspx?EID=15011&month=12&year=2026&day=11&calType=0",
+    "link": "https://www.myboca.us/Calendar.aspx?EID=15011&month=12&year=2026&day=12&calType=0",
     "summary": "Official Boca Raton Housing Authority Workshop meeting."
   },
   {
-    "id": "boca-2026-12-08--8111531259387649751",
+    "id": "boca-2026-12-08--3634539840086459741",
     "muni_short": "BOCA",
     "muni_full": "City of Boca Raton",
     "title": "City Council Regular Meeting",
     "date": "2026-12-08",
     "time": "6:00 PM",
-    "link": "https://www.myboca.us/Calendar.aspx?EID=12893&month=12&year=2026&day=11&calType=0",
+    "link": "https://www.myboca.us/Calendar.aspx?EID=12893&month=12&year=2026&day=12&calType=0",
     "summary": "Official City Council Regular Meeting meeting."
   },
   {
-    "id": "boca-2026-12-09--8165423936049019448",
+    "id": "boca-2026-12-09--500117025742797987",
     "muni_short": "BOCA",
     "muni_full": "City of Boca Raton",
     "title": "Boca Raton Housing Authority",
     "date": "2026-12-09",
     "time": "5:30 PM",
-    "link": "https://www.myboca.us/Calendar.aspx?EID=15012&month=12&year=2026&day=11&calType=0",
+    "link": "https://www.myboca.us/Calendar.aspx?EID=15012&month=12&year=2026&day=12&calType=0",
     "summary": "Official Boca Raton Housing Authority meeting."
   },
   {
-    "id": "boca-2026-12-11--1009087173987448321",
+    "id": "boca-2026-12-11-2144254910489129353",
     "muni_short": "BOCA",
     "muni_full": "City of Boca Raton",
     "title": "Boca Raton Airport Authority",
     "date": "2026-12-11",
     "time": "3:00 PM",
-    "link": "https://www.myboca.us/Calendar.aspx?EID=13071&month=12&year=2026&day=11&calType=0",
+    "link": "https://www.myboca.us/Calendar.aspx?EID=13071&month=12&year=2026&day=12&calType=0",
     "summary": "Official Boca Raton Airport Authority meeting."
   },
   {
-    "id": "boca-2026-12-17--2953877153782072078",
+    "id": "boca-2026-12-17-5533046986905967205",
     "muni_short": "BOCA",
     "muni_full": "City of Boca Raton",
     "title": "CANCELED-Planning & Zoning Board",
     "date": "2026-12-17",
     "time": "6:00 PM",
-    "link": "https://www.myboca.us/Calendar.aspx?EID=13967&month=12&year=2026&day=11&calType=0",
+    "link": "https://www.myboca.us/Calendar.aspx?EID=13967&month=12&year=2026&day=12&calType=0",
     "summary": "Official CANCELED-Planning & Zoning Board meeting."
   },
   {
-    "id": "boca-2027-01-07-465961295999958457",
+    "id": "boca-2027-01-07--2888635154802880640",
     "muni_short": "BOCA",
     "muni_full": "City of Boca Raton",
     "title": "Planning and Zoning Board",
     "date": "2027-01-07",
     "time": "6:00 PM",
-    "link": "https://www.myboca.us/Calendar.aspx?EID=16358&month=1&year=2027&day=11&calType=0",
+    "link": "https://www.myboca.us/Calendar.aspx?EID=16358&month=1&year=2027&day=12&calType=0",
     "summary": "Official Planning and Zoning Board meeting."
   },
   {
-    "id": "boca-2027-01-20-1887225041426565828",
+    "id": "boca-2027-01-20-3166742434704674319",
     "muni_short": "BOCA",
     "muni_full": "City of Boca Raton",
     "title": "Boca Raton Airport Authority",
     "date": "2027-01-20",
     "time": "5:00 PM",
-    "link": "https://www.myboca.us/Calendar.aspx?EID=16249&month=1&year=2027&day=11&calType=0",
+    "link": "https://www.myboca.us/Calendar.aspx?EID=16249&month=1&year=2027&day=12&calType=0",
     "summary": "Official Boca Raton Airport Authority meeting."
   },
   {
-    "id": "boca-2027-01-21--4649006198525976614",
+    "id": "boca-2027-01-21--5136450417773344577",
     "muni_short": "BOCA",
     "muni_full": "City of Boca Raton",
     "title": "Planning and Zoning Board",
     "date": "2027-01-21",
     "time": "6:00 PM",
-    "link": "https://www.myboca.us/Calendar.aspx?EID=16370&month=1&year=2027&day=11&calType=0",
+    "link": "https://www.myboca.us/Calendar.aspx?EID=16370&month=1&year=2027&day=12&calType=0",
     "summary": "Official Planning and Zoning Board meeting."
   },
   {
-    "id": "boca-2027-01-26--6031937094592759091",
+    "id": "boca-2027-01-26--9070006933055519048",
     "muni_short": "BOCA",
     "muni_full": "City of Boca Raton",
     "title": "Boca Raton Housing Authority - Pre-Workshop Meeting",
     "date": "2027-01-26",
     "time": "5:30 PM",
-    "link": "https://www.myboca.us/Calendar.aspx?EID=16386&month=1&year=2027&day=11&calType=0",
+    "link": "https://www.myboca.us/Calendar.aspx?EID=16386&month=1&year=2027&day=12&calType=0",
     "summary": "Official Boca Raton Housing Authority - Pre-Workshop Meeting meeting."
   },
   {
-    "id": "boca-2027-01-27--2790738942683981648",
+    "id": "boca-2027-01-27--8855836723840313552",
     "muni_short": "BOCA",
     "muni_full": "City of Boca Raton",
     "title": "Boca Raton Housing Authority",
     "date": "2027-01-27",
     "time": "5:30 PM",
-    "link": "https://www.myboca.us/Calendar.aspx?EID=16387&month=1&year=2027&day=11&calType=0",
+    "link": "https://www.myboca.us/Calendar.aspx?EID=16387&month=1&year=2027&day=12&calType=0",
     "summary": "Official Boca Raton Housing Authority meeting."
   },
   {
-    "id": "boynton-2026-12-01-6589857376061868820",
+    "id": "boynton-2026-12-15-8663564968957539138",
+    "muni_short": "BOYNTON",
+    "muni_full": "City of Boynton Beach",
+    "title": "City Commission Meeting December 15, 2026 100 E. Ocean Avenue Event Details",
+    "date": "2026-12-15",
+    "time": "6:00 PM",
+    "link": "https://www.boynton-beach.org/Calendar.aspx?EID=731&month=12&year=2026&day=12&calType=0",
+    "summary": "Official City Commission Meeting December 15, 2026 100 E. Ocean Avenue Event Details meeting."
+  },
+  {
+    "id": "boynton-2026-12-01--1067155048921144733",
     "muni_short": "BOYNTON",
     "muni_full": "City of Boynton Beach",
     "title": "City Commission Meeting",
     "date": "2026-12-01",
     "time": "6:00 PM",
-    "link": "https://www.boynton-beach.org/Calendar.aspx?EID=2865&month=12&year=2026&day=11&calType=0",
+    "link": "https://www.boynton-beach.org/Calendar.aspx?EID=2865&month=12&year=2026&day=12&calType=0",
     "summary": "Official City Commission Meeting meeting."
   },
   {
-    "id": "boynton-2026-12-10-8966711219189693058",
+    "id": "boynton-2026-12-10--3468954669300039085",
     "muni_short": "BOYNTON",
     "muni_full": "City of Boynton Beach",
     "title": "City Commission Agenda Review Workshop",
     "date": "2026-12-10",
     "time": "6:00 PM",
-    "link": "https://www.boynton-beach.org/Calendar.aspx?EID=2129&month=12&year=2026&day=11&calType=0",
+    "link": "https://www.boynton-beach.org/Calendar.aspx?EID=2129&month=12&year=2026&day=12&calType=0",
     "summary": "Official City Commission Agenda Review Workshop meeting."
   },
   {
-    "id": "boynton-2026-12-15-3407270064052266629",
+    "id": "boynton-2026-12-15--1249691135004723993",
     "muni_short": "BOYNTON",
     "muni_full": "City of Boynton Beach",
     "title": "Boynton Beach Community Redevelopment Agency Board Meeting",
     "date": "2026-12-15",
     "time": "6:00 PM",
-    "link": "https://www.boynton-beach.org/Calendar.aspx?EID=2889&month=12&year=2026&day=11&calType=0",
+    "link": "https://www.boynton-beach.org/Calendar.aspx?EID=2889&month=12&year=2026&day=12&calType=0",
     "summary": "Official Boynton Beach Community Redevelopment Agency Board Meeting meeting."
   },
   {
-    "id": "boynton-2026-12-15-6033934125149991942",
+    "id": "boynton-2026-12-15-8663564968957539138",
     "muni_short": "BOYNTON",
     "muni_full": "City of Boynton Beach",
     "title": "City Commission Meeting",
     "date": "2026-12-15",
     "time": "6:00 PM",
-    "link": "https://www.boynton-beach.org/Calendar.aspx?EID=731&month=12&year=2026&day=11&calType=0",
+    "link": "https://www.boynton-beach.org/Calendar.aspx?EID=731&month=12&year=2026&day=12&calType=0",
     "summary": "Official City Commission Meeting meeting."
   },
   {
-    "id": "boynton-2026-12-16-8295899726872944999",
+    "id": "boynton-2026-12-16-1320963348181466838",
     "muni_short": "BOYNTON",
     "muni_full": "City of Boynton Beach",
     "title": "CRA Advisory Board Meeting",
     "date": "2026-12-16",
     "time": "6:00 PM",
-    "link": "https://www.boynton-beach.org/Calendar.aspx?EID=2234&month=12&year=2026&day=11&calType=0",
+    "link": "https://www.boynton-beach.org/Calendar.aspx?EID=2234&month=12&year=2026&day=12&calType=0",
     "summary": "Official CRA Advisory Board Meeting meeting."
   },
   {
-    "id": "boynton-2027-01-23--720367813158557367",
+    "id": "boynton-2027-01-23-4938126947476223444",
     "muni_short": "BOYNTON",
     "muni_full": "City of Boynton Beach",
     "title": "Joint City Commission and Community Redevelopment Agency Budget Workshop",
     "date": "2027-01-23",
     "time": "9:00 AM",
-    "link": "https://www.boynton-beach.org/Calendar.aspx?EID=2886&month=1&year=2027&day=11&calType=0",
+    "link": "https://www.boynton-beach.org/Calendar.aspx?EID=2886&month=1&year=2027&day=12&calType=0",
     "summary": "Official Joint City Commission and Community Redevelopment Agency Budget Workshop meeting."
   },
   {
-    "id": "boynton-2027-01-14-7648270881576113389",
+    "id": "boynton-2027-01-14--1016786726151919621",
     "muni_short": "BOYNTON",
     "muni_full": "City of Boynton Beach",
     "title": "City Commission Agenda Review Workshop",
     "date": "2027-01-14",
     "time": "6:00 PM",
-    "link": "https://www.boynton-beach.org/Calendar.aspx?EID=2967&month=1&year=2027&day=11&calType=0",
+    "link": "https://www.boynton-beach.org/Calendar.aspx?EID=2967&month=1&year=2027&day=12&calType=0",
     "summary": "Official City Commission Agenda Review Workshop meeting."
   },
   {
-    "id": "boynton-2027-01-19--1415185120745887471",
+    "id": "boynton-2027-01-19--900217386268969031",
     "muni_short": "BOYNTON",
     "muni_full": "City of Boynton Beach",
     "title": "Boynton Beach Community Redevelopment Agency Board Meeting",
     "date": "2027-01-19",
     "time": "6:00 PM",
-    "link": "https://www.boynton-beach.org/Calendar.aspx?EID=2890&month=1&year=2027&day=11&calType=0",
+    "link": "https://www.boynton-beach.org/Calendar.aspx?EID=2890&month=1&year=2027&day=12&calType=0",
     "summary": "Official Boynton Beach Community Redevelopment Agency Board Meeting meeting."
   },
   {
-    "id": "boynton-2027-01-19--4026374259032615188",
+    "id": "boynton-2027-01-19--8271693199282886697",
     "muni_short": "BOYNTON",
     "muni_full": "City of Boynton Beach",
     "title": "City Commission Meeting",
     "date": "2027-01-19",
     "time": "6:00 PM",
-    "link": "https://www.boynton-beach.org/Calendar.aspx?EID=2853&month=1&year=2027&day=11&calType=0",
+    "link": "https://www.boynton-beach.org/Calendar.aspx?EID=2853&month=1&year=2027&day=12&calType=0",
     "summary": "Official City Commission Meeting meeting."
   },
   {
-    "id": "boynton-2027-01-28--277202075783378544",
+    "id": "boynton-2027-01-28-2437804862898774258",
     "muni_short": "BOYNTON",
     "muni_full": "City of Boynton Beach",
     "title": "City Commission Agenda Review Workshop",
     "date": "2027-01-28",
     "time": "6:00 PM",
-    "link": "https://www.boynton-beach.org/Calendar.aspx?EID=2968&month=1&year=2027&day=11&calType=0",
+    "link": "https://www.boynton-beach.org/Calendar.aspx?EID=2968&month=1&year=2027&day=12&calType=0",
     "summary": "Official City Commission Agenda Review Workshop meeting."
   },
   {
-    "id": "delray-2026-12-14-7723437104132649237",
+    "id": "delray-2026-12-14--6375743140633010605",
     "muni_short": "DELRAY",
     "muni_full": "City of Delray Beach",
     "title": "Planning and Zoning Board",
@@ -369,7 +379,7 @@
     "summary": "Official Planning and Zoning Board meeting."
   },
   {
-    "id": "delray-2026-12-03-6804118020174148417",
+    "id": "delray-2026-12-03-7888460407025466657",
     "muni_short": "DELRAY",
     "muni_full": "City of Delray Beach",
     "title": "Board of Adjustment",
@@ -379,7 +389,7 @@
     "summary": "Official Board of Adjustment meeting."
   },
   {
-    "id": "delray-2026-12-08--3622466981258777107",
+    "id": "delray-2026-12-08--5301060161109232618",
     "muni_short": "DELRAY",
     "muni_full": "City of Delray Beach",
     "title": "City Commission",
@@ -389,17 +399,17 @@
     "summary": "Official City Commission meeting."
   },
   {
-    "id": "delray-2026-12-15-5554070665609439533",
+    "id": "delray-2026-12-15-3497471731384604374",
     "muni_short": "DELRAY",
     "muni_full": "City of Delray Beach",
     "title": "City Commission",
     "date": "2026-12-15",
-    "time": "5:00 PM",
+    "time": "5:01 PM",
     "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4634&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314",
     "summary": "Official City Commission meeting."
   },
   {
-    "id": "delray-2026-12-08-3744818893069824202",
+    "id": "delray-2026-12-08-2557657126409954508",
     "muni_short": "DELRAY",
     "muni_full": "City of Delray Beach",
     "title": "City Commission",
@@ -409,7 +419,7 @@
     "summary": "Official City Commission meeting."
   },
   {
-    "id": "delray-2026-12-15--4847439486520947383",
+    "id": "delray-2026-12-15-1782864745632821020",
     "muni_short": "DELRAY",
     "muni_full": "City of Delray Beach",
     "title": "City Commission",
@@ -419,37 +429,47 @@
     "summary": "Official City Commission meeting."
   },
   {
-    "id": "pbg-2026-12-03--4562346757320936497",
+    "id": "delray-2026-12-14--7541945565573752677",
+    "muni_short": "DELRAY",
+    "muni_full": "City of Delray Beach",
+    "title": "City Commission",
+    "date": "2026-12-14",
+    "time": "11:30 AM",
+    "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4790&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314",
+    "summary": "Official City Commission meeting."
+  },
+  {
+    "id": "pbg-2026-12-03--5883257258223378957",
     "muni_short": "PBG",
     "muni_full": "City of Palm Beach Gardens",
     "title": "City Council Meeting",
     "date": "2026-12-03",
     "time": "6:00 PM",
-    "link": "https://www.pbgfl.gov/Calendar.aspx?EID=3842&month=12&year=2026&day=11&calType=0",
+    "link": "https://www.pbgfl.gov/Calendar.aspx?EID=3842&month=12&year=2026&day=12&calType=0",
     "summary": "Official City Council Meeting meeting."
   },
   {
-    "id": "pbg-2026-12-18--3158537489292117668",
+    "id": "pbg-2026-12-18--7580649656205085651",
     "muni_short": "PBG",
     "muni_full": "City of Palm Beach Gardens",
     "title": "Community Development Block Grant Program Year 2025 Consolidated Annual Performance and Evaluation Report (CAPER) Public Hearing",
     "date": "2026-12-18",
     "time": "10:00 AM",
-    "link": "https://www.pbgfl.gov/Calendar.aspx?EID=4824&month=12&year=2026&day=11&calType=0",
+    "link": "https://www.pbgfl.gov/Calendar.aspx?EID=4824&month=12&year=2026&day=12&calType=0",
     "summary": "Official Community Development Block Grant Program Year 2025 Consolidated Annual Performance and Evaluation Report (CAPER) Public Hearing meeting."
   },
   {
-    "id": "pbg-2027-01-14--6989327513502035072",
+    "id": "pbg-2027-01-14-8664592540632249731",
     "muni_short": "PBG",
     "muni_full": "City of Palm Beach Gardens",
     "title": "City Council Meeting",
     "date": "2027-01-14",
     "time": "6:00 PM",
-    "link": "https://www.pbgfl.gov/Calendar.aspx?EID=4348&month=1&year=2027&day=11&calType=0",
+    "link": "https://www.pbgfl.gov/Calendar.aspx?EID=4348&month=1&year=2027&day=12&calType=0",
     "summary": "Official City Council Meeting meeting."
   },
   {
-    "id": "wellington-2026-12-07-2877262116822630802",
+    "id": "wellington-2026-12-07-3342004689592272141",
     "muni_short": "WELL",
     "muni_full": "Village of Wellington",
     "title": "Wellington Council Agenda Review Meeting",
@@ -459,7 +479,7 @@
     "summary": "Official Wellington Council Agenda Review Meeting meeting."
   },
   {
-    "id": "wellington-2026-12-08-1739926135299562109",
+    "id": "wellington-2026-12-08--7478898340358980980",
     "muni_short": "WELL",
     "muni_full": "Village of Wellington",
     "title": "Wellington Village Council Meeting",
@@ -469,7 +489,7 @@
     "summary": "Official Wellington Village Council Meeting meeting."
   },
   {
-    "id": "westlake-2027-01-05--1697887837051379789",
+    "id": "westlake-2027-01-05--5775236084578246465",
     "muni_short": "WESTLAKE",
     "muni_full": "City of Westlake",
     "title": "City Council Regular Meeting",
@@ -480,18 +500,18 @@
     "summary": "Official City Council Regular Meeting meeting. No agenda posted yet."
   },
   {
-    "id": "westlake-2026-12-15--3563143574713750210",
+    "id": "westlake-2026-12-15--4051985275076733402",
     "muni_short": "WESTLAKE",
     "muni_full": "City of Westlake",
     "title": "City Council Workshop",
     "date": "2026-12-15",
     "time": "4:00 PM",
-    "link": "https://www.westlakegov.com/meetings",
-    "has_agenda": false,
-    "summary": "Official City Council Workshop meeting. No agenda posted yet."
+    "link": "https://mccmeetings.blob.core.usgovcloudapi.net/westlakefl-pubu/MEET-Agenda-d4445d770b0841b1b4e5bd5ed875e0a6.pdf",
+    "has_agenda": true,
+    "summary": "Official City Council Workshop meeting."
   },
   {
-    "id": "westlake-2026-12-01--1697887837051379789",
+    "id": "westlake-2026-12-01--5775236084578246465",
     "muni_short": "WESTLAKE",
     "muni_full": "City of Westlake",
     "title": "City Council Regular Meeting",
@@ -585,12 +605,12 @@
     "title": "Town Council Development Review Meeting",
     "date": "2027-01-13",
     "time": "9:30 AM",
-    "link": "https://palmbeachfl.portal.civicclerk.com/event/11606",
+    "link": "https://palmbeachfl.portal.civicclerk.com/event/11606/files/agenda/17614",
     "has_agenda": true,
     "summary": "Official Town Council Development Review Meeting meeting."
   },
   {
-    "id": "jup-2026-12-01-4935178348274852006",
+    "id": "jup-2026-12-01-429732384667324954",
     "muni_short": "JUP",
     "muni_full": "Town of Jupiter",
     "title": "Town Council Regular Meeting",
@@ -600,7 +620,7 @@
     "summary": "Official Town Council Regular Meeting meeting."
   },
   {
-    "id": "jup-2026-12-15-3132548101809594989",
+    "id": "jup-2026-12-15--2282436342995248980",
     "muni_short": "JUP",
     "muni_full": "Town of Jupiter",
     "title": "Town Council Regular Meeting",
@@ -610,27 +630,27 @@
     "summary": "Official Town Council Regular Meeting meeting."
   },
   {
-    "id": "jup-2027-01-05-5020261181011110423",
+    "id": "jup-2027-01-05-4376351659794276109",
     "muni_short": "JUP",
     "muni_full": "Town of Jupiter",
     "title": "Town Council Regular Meeting",
     "date": "2027-01-05",
     "time": "7:00 PM",
-    "link": "https://www.jupiter.fl.us/Calendar.aspx?EID=25216&month=1&year=2027&day=11&calType=0",
+    "link": "https://www.jupiter.fl.us/Calendar.aspx?EID=25216&month=1&year=2027&day=12&calType=0",
     "summary": "Official Town Council Regular Meeting meeting."
   },
   {
-    "id": "jup-2027-01-19-8207336872252268623",
+    "id": "jup-2027-01-19--7112231404729194803",
     "muni_short": "JUP",
     "muni_full": "Town of Jupiter",
     "title": "Town Council Regular Meeting",
     "date": "2027-01-19",
     "time": "7:00 PM",
-    "link": "https://www.jupiter.fl.us/Calendar.aspx?EID=25204&month=1&year=2027&day=11&calType=0",
+    "link": "https://www.jupiter.fl.us/Calendar.aspx?EID=25204&month=1&year=2027&day=12&calType=0",
     "summary": "Official Town Council Regular Meeting meeting."
   },
   {
-    "id": "riv-2026-12-15-4678411208848100721",
+    "id": "riv-2026-12-15--8213626007414856611",
     "muni_short": "RIVBEACH",
     "muni_full": "City of Riviera Beach",
     "title": "Event,Community Redevelopment Agency",
@@ -641,7 +661,7 @@
     "summary": "Official Event,Community Redevelopment Agency meeting."
   },
   {
-    "id": "riv-2026-12-10--4751929050330593420",
+    "id": "riv-2026-12-10-3114103733426888335",
     "muni_short": "RIVBEACH",
     "muni_full": "City of Riviera Beach",
     "title": "Event,Planning and Zoning Board Meeting",
@@ -652,7 +672,7 @@
     "summary": "Official Event,Planning and Zoning Board Meeting meeting."
   },
   {
-    "id": "riv-2026-12-09--6296066539511670286",
+    "id": "riv-2026-12-09--2563232553079665702",
     "muni_short": "RIVBEACH",
     "muni_full": "City of Riviera Beach",
     "title": "Event,Special City Council Meeting",
@@ -663,7 +683,7 @@
     "summary": "Official Event,Special City Council Meeting meeting."
   },
   {
-    "id": "riv-2026-12-02--2200696867697264120",
+    "id": "riv-2026-12-02--58825745385101455",
     "muni_short": "RIVBEACH",
     "muni_full": "City of Riviera Beach",
     "title": "Event,City Council",
@@ -674,7 +694,7 @@
     "summary": "Official Event,City Council meeting."
   },
   {
-    "id": "junobeach-2027-01-04--5055157623593817329",
+    "id": "junobeach-2027-01-04--1797713466650831581",
     "muni_short": "JUNOBEACH",
     "muni_full": "Town of Juno Beach",
     "title": "Planning and Zoning Board",
@@ -685,7 +705,7 @@
     "summary": "Official Planning and Zoning Board meeting. No agenda posted yet."
   },
   {
-    "id": "junobeach-2026-12-21-4873575280909092024",
+    "id": "junobeach-2026-12-21-4784898306582566992",
     "muni_short": "JUNOBEACH",
     "muni_full": "Town of Juno Beach",
     "title": "Special Town Council Meeting",
@@ -696,7 +716,7 @@
     "summary": "Official Special Town Council Meeting meeting. No agenda posted yet."
   },
   {
-    "id": "junobeach-2026-12-09-6374636404697752012",
+    "id": "junobeach-2026-12-09--3856534836660108743",
     "muni_short": "JUNOBEACH",
     "muni_full": "Town of Juno Beach",
     "title": "Town Council Regular Meeting",
@@ -707,7 +727,7 @@
     "summary": "Official Town Council Regular Meeting meeting. No agenda posted yet."
   },
   {
-    "id": "junobeach-2026-12-07--5055157623593817329",
+    "id": "junobeach-2026-12-07--1797713466650831581",
     "muni_short": "JUNOBEACH",
     "muni_full": "Town of Juno Beach",
     "title": "Planning and Zoning Board",
@@ -718,7 +738,7 @@
     "summary": "Official Planning and Zoning Board meeting. No agenda posted yet."
   },
   {
-    "id": "juic-2026-12-14--4131686432626460571",
+    "id": "juic-2026-12-14-4483214663773629117",
     "muni_short": "JUIC",
     "muni_full": "Town of Jupiter Inlet Colony",
     "title": "Regular Town Commission Meeting",
@@ -729,29 +749,51 @@
     "summary": "Official Regular Town Commission Meeting meeting."
   },
   {
-    "id": "juic-2026-12-14-8596144553726853067",
+    "id": "juic-2026-12-17--3787645426589857861",
     "muni_short": "JUIC",
     "muni_full": "Town of Jupiter Inlet Colony",
     "title": "Town Commission Meeting",
-    "date": "2026-12-14",
+    "date": "2026-12-17",
     "time": "6:00 PM",
-    "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_12142026-76?html=true",
+    "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_12172026-77",
     "has_agenda": true,
     "summary": "Official Town Commission Meeting meeting."
   },
   {
-    "id": "gulfstream-2026-12-11-9027698732388834506",
-    "muni_short": "GULFSTREAM",
-    "muni_full": "Town of Gulf Stream",
-    "title": "Regular Town Commission Meeting",
-    "date": "2026-12-11",
-    "time": "9:00 AM",
-    "link": "https://www.gulf-stream.org/events/",
-    "has_agenda": false,
-    "summary": "Official Regular Town Commission Meeting meeting. Agendas and minutes are posted to the Town's Laserfiche records portal rather than linked per-event on the Town website."
+    "id": "manalapan-2026-12-01-4031033814908360748",
+    "muni_short": "MANALAPAN",
+    "muni_full": "Town of Manalapan",
+    "title": "Special Town Commission Meeting",
+    "date": "2026-12-01",
+    "time": "6:00 PM",
+    "link": "https://manalapan.org/wp-content/uploads/2026/11/2026_1201-Agenda.pdf",
+    "has_agenda": true,
+    "summary": "Official Special Town Commission Meeting meeting."
   },
   {
-    "id": "npb-2026-12-10--6426068330947044192",
+    "id": "manalapan-2026-12-08--3787645426589857861",
+    "muni_short": "MANALAPAN",
+    "muni_full": "Town of Manalapan",
+    "title": "Town Commission Meeting",
+    "date": "2026-12-08",
+    "time": "6:00 PM",
+    "link": "https://manalapan.org/wp-content/uploads/2026/07/2026_1208-Agenda.pdf",
+    "has_agenda": true,
+    "summary": "Official Town Commission Meeting meeting."
+  },
+  {
+    "id": "manalapan-2026-12-08--8513786592805900880",
+    "muni_short": "MANALAPAN",
+    "muni_full": "Town of Manalapan",
+    "title": "Town Commission Executive Session",
+    "date": "2026-12-08",
+    "time": "6:00 PM",
+    "link": "https://manalapan.org/wp-content/uploads/2026/12/TOWN-COMMISSION-EXECUTIVE-SESSION-12082026-DOAH-Hearing.pdf",
+    "has_agenda": true,
+    "summary": "Official Town Commission Executive Session meeting."
+  },
+  {
+    "id": "npb-2026-12-10--6468880582783652247",
     "muni_short": "NPB",
     "muni_full": "Village of North Palm Beach",
     "title": "Village Council Regular Session",
@@ -762,7 +804,7 @@
     "summary": "Official Village Council Regular Session meeting."
   },
   {
-    "id": "npb-2026-12-01--4764875884041025593",
+    "id": "npb-2026-12-01-1129216382857755157",
     "muni_short": "NPB",
     "muni_full": "Village of North Palm Beach",
     "title": "Planning, Zoning & Adjustment Board",

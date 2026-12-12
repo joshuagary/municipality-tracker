@@ -1,21 +1,21 @@
 {
   "schema": 2,
-  "generated_at": "2026-12-11T14:03:27.382605+00:00",
-  "today": "2026-12-11",
+  "generated_at": "2026-12-12T14:08:59.651410+00:00",
+  "today": "2026-12-12",
   "lookback_months": 6,
-  "meetings_scanned": 347,
-  "meetings_pending_analysis": 0,
+  "meetings_scanned": 355,
+  "meetings_pending_analysis": 2,
   "llm_available": true,
   "coverage_by_municipality": {
     "BOCA": {
-      "meetings": 39,
+      "meetings": 38,
       "with_document": 1,
       "with_items": 0,
       "items": 0,
       "pending": 0
     },
     "BOYNTON": {
-      "meetings": 39,
+      "meetings": 40,
       "with_document": 0,
       "with_items": 0,
       "items": 0,
@@ -29,24 +29,17 @@
       "pending": 0
     },
     "DELRAY": {
-      "meetings": 34,
-      "with_document": 34,
-      "with_items": 28,
-      "items": 169,
-      "pending": 0
-    },
-    "GULFSTREAM": {
-      "meetings": 2,
-      "with_document": 0,
-      "with_items": 0,
-      "items": 0,
-      "pending": 0
+      "meetings": 35,
+      "with_document": 35,
+      "with_items": 29,
+      "items": 170,
+      "pending": 1
     },
     "JUIC": {
       "meetings": 22,
-      "with_document": 20,
-      "with_items": 20,
-      "items": 68,
+      "with_document": 21,
+      "with_items": 21,
+      "items": 71,
       "pending": 0
     },
     "JUNOBEACH": {
@@ -62,6 +55,13 @@
       "with_items": 0,
       "items": 0,
       "pending": 0
+    },
+    "MANALAPAN": {
+      "meetings": 9,
+      "with_document": 9,
+      "with_items": 8,
+      "items": 32,
+      "pending": 1
     },
     "NPB": {
       "meetings": 18,
@@ -100,9 +100,9 @@
     },
     "WESTLAKE": {
       "meetings": 19,
-      "with_document": 17,
-      "with_items": 13,
-      "items": 42,
+      "with_document": 18,
+      "with_items": 14,
+      "items": 43,
       "pending": 0
     },
     "WPB": {
@@ -254,7 +254,7 @@
       ],
       "hypothesis": false,
       "hypothesis_text": null,
-      "hook": "Oct 14 (RIVBEACH): Approve the award of RFP No. 26-014 for CRA website redesign and development services to CivicPlus, LLC for an amount not to exceed $165,344.28. Dec 14 (JUIC): The Town Commission is scheduled to vote on approving an agreement with CivicPlus to utilize the Palm Beach County website for legal advertisements.",
+      "hook": "Oct 14 (RIVBEACH): Approve the award of RFP No. 26-014 for CRA website redesign and development services to CivicPlus, LLC for an amount not to exceed $165,344.28. Dec 14 (JUIC): The Town Commission will vote on approving an agreement with CivicPlus to utilize the Palm Beach County website for legal advertisements.",
       "evidence": {
         "quote": "Approving an Agreement with CivicPlus to Utilize the Palm Beach County Website for Legal Advertisements.",
         "page": 2,
@@ -276,7 +276,7 @@
           "date": "2026-12-14",
           "body": "Regular Town Commission Meeting",
           "action": "vote",
-          "summary": "The Town Commission is scheduled to vote on approving an agreement with CivicPlus to utilize the Palm Beach County website for legal advertisements.",
+          "summary": "The Town Commission will vote on approving an agreement with CivicPlus to utilize the Palm Beach County website for legal advertisements.",
           "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_12142026-75",
           "addresses": [],
           "muni": "JUIC"
@@ -396,9 +396,9 @@
       "latest_date": "2026-12-15",
       "next_date": "2026-12-14",
       "next_body_meeting": {
-        "date": "2026-12-15",
+        "date": "2026-12-14",
         "title": "City Commission",
-        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4634&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
+        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4790&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
       },
       "entities": [
         {
@@ -719,6 +719,79 @@
       "is_new": false
     },
     {
+      "key": "DELRAY|case|502026CA013527",
+      "type": "address",
+      "title": "Litigation involving Juli Casale versus the City of Delray Beach",
+      "address": "50-2026-CA-013527",
+      "munis": [
+        "DELRAY"
+      ],
+      "muni_names": "City of Delray Beach",
+      "body": "City Commission",
+      "kind": "other",
+      "kind_label": "Property item",
+      "group": "development",
+      "signals": [
+        {
+          "id": "kind",
+          "label": "Property item",
+          "tone": "info"
+        },
+        {
+          "id": "upcoming",
+          "label": "On Dec 14 agenda",
+          "tone": "success"
+        }
+      ],
+      "hypothesis": false,
+      "hypothesis_text": null,
+      "hook": "A legal case involving Juli Casale and the City of Delray Beach appears on the special meeting agenda.",
+      "evidence": {
+        "quote": "26-1628 1 SP.2. Request JULI CASALE V. THE CITY OF DELRAY BEACH, ET AL., CASE NO. 50-2026-CA-013527",
+        "page": null,
+        "verified": true,
+        "date": "2026-12-14",
+        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4790&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
+      },
+      "timeline": [
+        {
+          "date": "2026-12-14",
+          "body": "City Commission",
+          "action": "Request",
+          "summary": "A legal case involving Juli Casale and the City of Delray Beach appears on the special meeting agenda.",
+          "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4790&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314",
+          "addresses": []
+        }
+      ],
+      "appearance_count": 1,
+      "first_date": "2026-12-14",
+      "latest_date": "2026-12-14",
+      "next_date": "2026-12-14",
+      "next_body_meeting": {
+        "date": "2026-12-14",
+        "title": "City Commission",
+        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4790&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
+      },
+      "entities": [
+        {
+          "name": "Juli Casale",
+          "role": "applicant"
+        }
+      ],
+      "amount": null,
+      "questions": [
+        "Who owns the property and who is the applicant?",
+        "What is the next decision and when?"
+      ],
+      "score": 19,
+      "web": {
+        "checked": false,
+        "mentions": []
+      },
+      "first_seen": "2026-12-12",
+      "is_new": true
+    },
+    {
       "key": "RIVBEACH|addr|190 e 13th st",
       "type": "address",
       "title": "Approval of Rafiki Tiki Restaurant build-out payment applications and improvement allowance",
@@ -965,9 +1038,9 @@
       "latest_date": "2026-12-15",
       "next_date": "2026-12-15",
       "next_body_meeting": {
-        "date": "2026-12-15",
+        "date": "2026-12-14",
         "title": "City Commission",
-        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4634&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
+        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4790&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
       },
       "entities": [
         {
@@ -1220,9 +1293,9 @@
       "latest_date": "2026-12-15",
       "next_date": "2026-12-15",
       "next_body_meeting": {
-        "date": "2026-12-15",
+        "date": "2026-12-14",
         "title": "City Commission",
-        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4634&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
+        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4790&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
       },
       "entities": [],
       "amount": null,
@@ -1289,9 +1362,9 @@
       "latest_date": "2026-12-15",
       "next_date": "2026-12-15",
       "next_body_meeting": {
-        "date": "2026-12-15",
+        "date": "2026-12-14",
         "title": "City Commission",
-        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4634&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
+        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4790&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
       },
       "entities": [],
       "amount": null,
@@ -1374,9 +1447,9 @@
       "latest_date": "2026-12-15",
       "next_date": "2026-12-15",
       "next_body_meeting": {
-        "date": "2026-12-15",
+        "date": "2026-12-14",
         "title": "City Commission",
-        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4634&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
+        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4790&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
       },
       "entities": [],
       "amount": null,
@@ -1464,9 +1537,9 @@
       "latest_date": "2026-12-15",
       "next_date": "2026-12-15",
       "next_body_meeting": {
-        "date": "2026-12-15",
+        "date": "2026-12-14",
         "title": "City Commission",
-        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4634&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
+        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4790&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
       },
       "entities": [],
       "amount": null,
@@ -1538,9 +1611,9 @@
       "latest_date": "2026-12-15",
       "next_date": "2026-12-15",
       "next_body_meeting": {
-        "date": "2026-12-15",
+        "date": "2026-12-14",
         "title": "City Commission",
-        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4634&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
+        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4790&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
       },
       "entities": [],
       "amount": null,
@@ -1556,6 +1629,340 @@
       },
       "first_seen": "2026-12-09",
       "is_new": false
+    },
+    {
+      "key": "JUIC|addr|234 shelter ln",
+      "type": "address",
+      "title": "Design review and site improvements for a two-story residence at 234 Shelter Lane",
+      "address": "234 Shelter Lane",
+      "munis": [
+        "JUIC"
+      ],
+      "muni_names": "Town of Jupiter Inlet Colony",
+      "body": "Town Commission Meeting",
+      "kind": "design_review",
+      "kind_label": "Design review",
+      "group": "development",
+      "signals": [
+        {
+          "id": "kind",
+          "label": "Design review",
+          "tone": "info"
+        },
+        {
+          "id": "repeat",
+          "label": "On 5 agendas",
+          "tone": "warn"
+        },
+        {
+          "id": "upcoming",
+          "label": "On Dec 17 agenda",
+          "tone": "success"
+        }
+      ],
+      "hypothesis": false,
+      "hypothesis_text": null,
+      "hook": "The committee considered and unanimously approved the second viewing of a design review for a 4,098-square-foot two-story residence with an outdoor pool, landscape, hardscape, and drainage plan. On agendas 5 times since Sep 14.",
+      "evidence": {
+        "quote": "Design Review for a proposed 4,098 square foot two-story residence with an outdoor pool.",
+        "page": 2,
+        "verified": true,
+        "date": "2026-12-17",
+        "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_12172026-77"
+      },
+      "timeline": [
+        {
+          "date": "2026-09-14",
+          "body": "Regular Town Commission Meeting",
+          "action": "approve",
+          "summary": "New single-family residence construction scheduled for review by the Building & Zoning Committee.",
+          "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_09142026-69",
+          "addresses": [
+            "234 Shelter Lane"
+          ]
+        },
+        {
+          "date": "2026-09-17",
+          "body": "Town Commission Meeting",
+          "action": "approve",
+          "summary": "The Building and Zoning Committee reviewed an impact review application for a proposed 4,098-square-foot two-story residence with an outdoor pool, landscaping, hardscape, and drainage plan.",
+          "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_09172026-70",
+          "addresses": [
+            "234 Shelter Lane"
+          ]
+        },
+        {
+          "date": "2026-10-15",
+          "body": "Town Commission Meeting",
+          "action": "approve",
+          "summary": "The Building and Zoning Committee is reviewing an impact and design review application for a proposed 4,098 square foot two-story residence with an outdoor pool, landscape, hardscape, and drainage plan at 234 Shelter Lane.",
+          "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_10152026-71",
+          "addresses": [
+            "234 Shelter Lane"
+          ]
+        },
+        {
+          "date": "2026-11-09",
+          "body": "Regular Town Commission Meeting",
+          "action": "approve",
+          "summary": "The Building and Zoning Committee approved a new single-family residence and noted that demolition is complete.",
+          "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_11092026-74",
+          "addresses": [
+            "234 Shelter Lane"
+          ]
+        },
+        {
+          "date": "2026-12-17",
+          "body": "Town Commission Meeting",
+          "action": "approve",
+          "summary": "The committee considered and unanimously approved the second viewing of a design review for a 4,098-square-foot two-story residence with an outdoor pool, landscape, hardscape, and drainage plan.",
+          "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_12172026-77",
+          "addresses": [
+            "234 Shelter Lane"
+          ]
+        }
+      ],
+      "appearance_count": 5,
+      "first_date": "2026-09-14",
+      "latest_date": "2026-12-17",
+      "next_date": "2026-12-17",
+      "next_body_meeting": {
+        "date": "2026-12-17",
+        "title": "Town Commission Meeting",
+        "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_12172026-77"
+      },
+      "entities": [
+        {
+          "name": "Studio Green",
+          "role": "architect"
+        },
+        {
+          "name": "Parker & Yanette",
+          "role": "architect"
+        },
+        {
+          "name": "Art of Engineering",
+          "role": "engineer"
+        }
+      ],
+      "amount": null,
+      "questions": [
+        "Who is the owner or applicant?",
+        "Is an existing structure being replaced?",
+        "Why has this needed more than one review?"
+      ],
+      "score": 55,
+      "web": {
+        "checked": false,
+        "mentions": []
+      },
+      "first_seen": "2026-11-21",
+      "is_new": false
+    },
+    {
+      "key": "JUIC|addr|50 colony rd",
+      "type": "address",
+      "title": "Town Hall renovation plans scheduled for presentation to Commission and Committee",
+      "address": "50 Colony Road",
+      "munis": [
+        "JUIC"
+      ],
+      "muni_names": "Town of Jupiter Inlet Colony",
+      "body": "Town Commission Meeting",
+      "kind": "design_review",
+      "kind_label": "Design review",
+      "group": "development",
+      "signals": [
+        {
+          "id": "kind",
+          "label": "Design review",
+          "tone": "info"
+        },
+        {
+          "id": "repeat",
+          "label": "On 5 agendas",
+          "tone": "warn"
+        },
+        {
+          "id": "upcoming",
+          "label": "On Dec 17 agenda",
+          "tone": "success"
+        }
+      ],
+      "hypothesis": false,
+      "hypothesis_text": null,
+      "hook": "Town Hall renovations are slated for a courtesy review presentation at upcoming Town Commission and Building & Zoning Committee meetings. On agendas 5 times since Jul 21.",
+      "evidence": {
+        "quote": "Courtesy Review: Town Hall Renovations",
+        "page": 1,
+        "verified": true,
+        "date": "2026-12-17",
+        "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_12172026-77"
+      },
+      "timeline": [
+        {
+          "date": "2026-07-21",
+          "body": "Special Town Commission Meeting",
+          "action": "approve",
+          "summary": "The Town Commission is considering Resolution 2026-09a to establish the proposed maximum millage rate of 5.560 mills for FY 2026-2027 and set the schedule for two budget public hearings.",
+          "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_07212026-55",
+          "addresses": [
+            "50 Colony Road, Jupiter Inlet Colony, Florida 33469"
+          ]
+        },
+        {
+          "date": "2026-08-19",
+          "body": "Town Commission Budget Workshop",
+          "action": "public hearing",
+          "summary": "The town is proposing a non-ad valorem assessment and impact fee study as part of its fiscal and operational responsibility initiatives in the FY 2027 budget.",
+          "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_08192026-65",
+          "addresses": [
+            "50 Colony Road, Jupiter Inlet Colony, FL 33469"
+          ]
+        },
+        {
+          "date": "2026-09-08",
+          "body": "Special Town Commission Meeting",
+          "action": "approve",
+          "summary": "The Town Commission recesses into a closed attorney-client session to discuss pending litigation involving Marie Rosner versus the Town of Jupiter Inlet Colony.",
+          "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_09082026-67",
+          "addresses": [
+            "50 Colony Road"
+          ]
+        },
+        {
+          "date": "2026-09-14",
+          "body": "Regular Town Commission Meeting",
+          "action": "approve",
+          "summary": "Town manager met with the Design/Build team for the renovation of Town Hall to review the scope of work.",
+          "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_09142026-69",
+          "addresses": [
+            "50 Colony Road"
+          ]
+        },
+        {
+          "date": "2026-12-17",
+          "body": "Town Commission Meeting",
+          "action": "present",
+          "summary": "Town Hall renovations are slated for a courtesy review presentation at upcoming Town Commission and Building & Zoning Committee meetings.",
+          "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_12172026-77",
+          "addresses": [
+            "50 Colony Road"
+          ]
+        }
+      ],
+      "appearance_count": 5,
+      "first_date": "2026-07-21",
+      "latest_date": "2026-12-17",
+      "next_date": "2026-12-17",
+      "next_body_meeting": {
+        "date": "2026-12-17",
+        "title": "Town Commission Meeting",
+        "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_12172026-77"
+      },
+      "entities": [
+        {
+          "name": "Marie Rosner",
+          "role": "applicant"
+        }
+      ],
+      "amount": null,
+      "questions": [
+        "Who is the owner or applicant?",
+        "Is an existing structure being replaced?",
+        "Why has this needed more than one review?"
+      ],
+      "score": 55,
+      "web": {
+        "checked": false,
+        "mentions": []
+      },
+      "first_seen": "2026-11-29",
+      "is_new": false
+    },
+    {
+      "key": "JUIC|addr|181 beacon ln",
+      "type": "address",
+      "title": "Design review for a 682-square-foot addition at 181 Beacon Lane",
+      "address": "181 Beacon Lane",
+      "munis": [
+        "JUIC"
+      ],
+      "muni_names": "Town of Jupiter Inlet Colony",
+      "body": "Town Commission Meeting",
+      "kind": "design_review",
+      "kind_label": "Design review",
+      "group": "development",
+      "signals": [
+        {
+          "id": "kind",
+          "label": "Design review",
+          "tone": "info"
+        },
+        {
+          "id": "upcoming",
+          "label": "On Dec 17 agenda",
+          "tone": "success"
+        }
+      ],
+      "hypothesis": false,
+      "hypothesis_text": null,
+      "hook": "The Building and Zoning Committee is reviewing a design application for a 682-square-foot addition to an existing one-story residence, bringing the under-air living area to 2,414 square feet.",
+      "evidence": {
+        "quote": "Design Review for a proposed 682-square-foot addition to an existing one-story residence, resulting in a total of 2,414 square feet of under-air living area.",
+        "page": 1,
+        "verified": true,
+        "date": "2026-12-17",
+        "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_12172026-77"
+      },
+      "timeline": [
+        {
+          "date": "2026-12-17",
+          "body": "Town Commission Meeting",
+          "action": "public hearing",
+          "summary": "The Building and Zoning Committee is reviewing a design application for a 682-square-foot addition to an existing one-story residence, bringing the under-air living area to 2,414 square feet.",
+          "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_12172026-77",
+          "addresses": [
+            "181 Beacon Lane"
+          ]
+        }
+      ],
+      "appearance_count": 1,
+      "first_date": "2026-12-17",
+      "latest_date": "2026-12-17",
+      "next_date": "2026-12-17",
+      "next_body_meeting": {
+        "date": "2026-12-17",
+        "title": "Town Commission Meeting",
+        "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_12172026-77"
+      },
+      "entities": [
+        {
+          "name": "John Dennis McDonald",
+          "role": "applicant"
+        },
+        {
+          "name": "John McDonald Company",
+          "role": "developer"
+        },
+        {
+          "name": "Sugg Design Studio",
+          "role": "architect"
+        }
+      ],
+      "amount": null,
+      "questions": [
+        "Who is the owner or applicant?",
+        "Is an existing structure being replaced?",
+        "Why has this needed more than one review?"
+      ],
+      "score": 25,
+      "web": {
+        "checked": false,
+        "mentions": []
+      },
+      "first_seen": "2026-12-12",
+      "is_new": true
     },
     {
       "key": "ENTITY|chen moore and associates",
@@ -1824,9 +2231,9 @@
       "latest_date": "2026-11-09",
       "next_date": null,
       "next_body_meeting": {
-        "date": "2026-12-14",
+        "date": "2026-12-17",
         "title": "Town Commission Meeting",
-        "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_12142026-76?html=true"
+        "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_12172026-77"
       },
       "entities": [
         {
@@ -2059,9 +2466,9 @@
       "latest_date": "2026-11-17",
       "next_date": null,
       "next_body_meeting": {
-        "date": "2026-12-15",
+        "date": "2026-12-14",
         "title": "City Commission",
-        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4634&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
+        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4790&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
       },
       "entities": [
         {
@@ -2605,9 +3012,9 @@
       "latest_date": "2026-11-02",
       "next_date": null,
       "next_body_meeting": {
-        "date": "2026-12-15",
+        "date": "2026-12-14",
         "title": "City Commission",
-        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4634&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
+        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4790&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
       },
       "entities": [],
       "amount": null,
@@ -2815,9 +3222,9 @@
       "latest_date": "2026-11-17",
       "next_date": null,
       "next_body_meeting": {
-        "date": "2026-12-15",
+        "date": "2026-12-14",
         "title": "City Commission",
-        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4634&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
+        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4790&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
       },
       "entities": [
         {
@@ -3444,120 +3851,6 @@
       "is_new": false
     },
     {
-      "key": "JUIC|addr|234 shelter ln",
-      "type": "address",
-      "title": "New single-family residence approval at 234 Shelter Lane",
-      "address": "234 Shelter Lane",
-      "munis": [
-        "JUIC"
-      ],
-      "muni_names": "Town of Jupiter Inlet Colony",
-      "body": "Regular Town Commission Meeting",
-      "kind": "site_plan",
-      "kind_label": "Site plan",
-      "group": "development",
-      "signals": [
-        {
-          "id": "kind",
-          "label": "Site plan",
-          "tone": "info"
-        },
-        {
-          "id": "repeat",
-          "label": "On 4 agendas",
-          "tone": "warn"
-        }
-      ],
-      "hypothesis": false,
-      "hypothesis_text": null,
-      "hook": "The Building and Zoning Committee approved a new single-family residence and noted that demolition is complete. On agendas 4 times since Sep 14.",
-      "evidence": {
-        "quote": "234 Shelter Lane \u2013 New single-family residence approved.",
-        "page": 8,
-        "verified": true,
-        "date": "2026-11-09",
-        "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_11092026-74"
-      },
-      "timeline": [
-        {
-          "date": "2026-09-14",
-          "body": "Regular Town Commission Meeting",
-          "action": "approve",
-          "summary": "New single-family residence construction scheduled for review by the Building & Zoning Committee.",
-          "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_09142026-69",
-          "addresses": [
-            "234 Shelter Lane"
-          ]
-        },
-        {
-          "date": "2026-09-17",
-          "body": "Town Commission Meeting",
-          "action": "approve",
-          "summary": "The Building and Zoning Committee reviewed an impact review application for a proposed 4,098-square-foot two-story residence with an outdoor pool, landscaping, hardscape, and drainage plan.",
-          "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_09172026-70",
-          "addresses": [
-            "234 Shelter Lane"
-          ]
-        },
-        {
-          "date": "2026-10-15",
-          "body": "Town Commission Meeting",
-          "action": "approve",
-          "summary": "The Building and Zoning Committee is reviewing an impact and design review application for a proposed 4,098 square foot two-story residence with an outdoor pool, landscape, hardscape, and drainage plan at 234 Shelter Lane.",
-          "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_10152026-71",
-          "addresses": [
-            "234 Shelter Lane"
-          ]
-        },
-        {
-          "date": "2026-11-09",
-          "body": "Regular Town Commission Meeting",
-          "action": "approve",
-          "summary": "The Building and Zoning Committee approved a new single-family residence and noted that demolition is complete.",
-          "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_11092026-74",
-          "addresses": [
-            "234 Shelter Lane"
-          ]
-        }
-      ],
-      "appearance_count": 4,
-      "first_date": "2026-09-14",
-      "latest_date": "2026-11-09",
-      "next_date": null,
-      "next_body_meeting": {
-        "date": "2026-12-14",
-        "title": "Regular Town Commission Meeting",
-        "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_12142026-75"
-      },
-      "entities": [
-        {
-          "name": "Studio Green",
-          "role": "architect"
-        },
-        {
-          "name": "Parker & Yanette",
-          "role": "architect"
-        },
-        {
-          "name": "Art of Engineering",
-          "role": "engineer"
-        }
-      ],
-      "amount": null,
-      "questions": [
-        "Who is the developer, and what is the unit count or square footage?",
-        "What conditions were attached to the approval?",
-        "What do the traffic and drainage reviews say?"
-      ],
-      "score": 48,
-      "web": {
-        "checked": false,
-        "mentions": []
-      },
-      "first_seen": "2026-11-21",
-      "is_new": false
-    },
-    {
       "key": "RIVBEACH|addr|3501 broadway",
       "type": "address",
       "title": "Resolution No. 2026-23 Approving Commercial Sublease Agreement with Funky Cafe for 3501 Broadway, Suite B",
@@ -3864,9 +4157,9 @@
       "latest_date": "2026-12-08",
       "next_date": null,
       "next_body_meeting": {
-        "date": "2026-12-15",
+        "date": "2026-12-14",
         "title": "City Commission",
-        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4634&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
+        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4790&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
       },
       "entities": [],
       "amount": 100000000,
@@ -3989,6 +4282,317 @@
       },
       "first_seen": "2026-11-22",
       "is_new": false
+    },
+    {
+      "key": "MANALAPAN|addr|2000 s ocean blvd",
+      "type": "address",
+      "title": "Variances requested for lot expansion, fourth pedestrian tunnel, and engineering building setbacks",
+      "address": "2000 S. Ocean Blvd.",
+      "munis": [
+        "MANALAPAN"
+      ],
+      "muni_names": "Town of Manalapan",
+      "body": "Town Commission Meeting",
+      "kind": "variance",
+      "kind_label": "Variance",
+      "group": "zoning",
+      "signals": [
+        {
+          "id": "kind",
+          "label": "Variance",
+          "tone": "info"
+        },
+        {
+          "id": "repeat",
+          "label": "On 2 agendas",
+          "tone": "info"
+        },
+        {
+          "id": "wording_changed",
+          "label": "Agenda wording changed",
+          "tone": "warn"
+        }
+      ],
+      "hypothesis": false,
+      "hypothesis_text": null,
+      "hook": "The applicant seeks variances to expand a non-conforming lot, add a fourth pedestrian tunnel under A-1-A, construct a pedestrian access ramp, and reduce side setbacks for a proposed engineering building. On agendas 2 times since Jun 23. The agenda wording differs between Jun 23 and Jul 14. Compare the two entries.",
+      "evidence": {
+        "quote": "* Variance-VAR-26-04 \u2013 2000 S. Ocean Blvd., Florida Realty LLC seeks the Town Commission\u2019s approval for several variances.",
+        "page": 1,
+        "verified": true,
+        "date": "2026-07-14",
+        "link": "https://manalapan.org/wp-content/uploads/2026/07/2026_0714-Agenda.pdf"
+      },
+      "timeline": [
+        {
+          "date": "2026-06-23",
+          "body": "Town Commission Meeting",
+          "action": "Quasi-Judicial Hearing",
+          "summary": "Florida Realty, LLC is requesting variance approval to expand and improve the Tennis Building with the addition of a second story at 2000 South Ocean Boulevard.",
+          "link": "https://manalapan.org/wp-content/uploads/2026/05/2026_0623-Agenda.pdf",
+          "addresses": [
+            "2000 South Ocean Boulevard"
+          ]
+        },
+        {
+          "date": "2026-07-14",
+          "body": "Town Commission Meeting",
+          "action": "Quasi-Judicial Hearing",
+          "summary": "The applicant seeks variances to expand a non-conforming lot, add a fourth pedestrian tunnel under A-1-A, construct a pedestrian access ramp, and reduce side setbacks for a proposed engineering building.",
+          "link": "https://manalapan.org/wp-content/uploads/2026/07/2026_0714-Agenda.pdf",
+          "addresses": [
+            "2000 S. Ocean Blvd."
+          ]
+        }
+      ],
+      "appearance_count": 2,
+      "first_date": "2026-06-23",
+      "latest_date": "2026-07-14",
+      "next_date": null,
+      "next_body_meeting": null,
+      "entities": [
+        {
+          "name": "Florida Realty, LLC",
+          "role": "applicant"
+        },
+        {
+          "name": "Florida Realty LLC",
+          "role": "applicant"
+        }
+      ],
+      "amount": null,
+      "questions": [
+        "What changed between the Jun 23 and Jul 14 versions of this item?",
+        "What exactly is being waived, and what did staff recommend?",
+        "Who is the applicant and what do they plan to build or change?",
+        "Have there been code or permit issues at this address?"
+      ],
+      "score": 40,
+      "web": {
+        "checked": false,
+        "mentions": []
+      },
+      "first_seen": "2026-12-12",
+      "is_new": true
+    },
+    {
+      "key": "MANALAPAN|case|ORDINANCE401",
+      "type": "address",
+      "title": "Second reading of ordinance amending zoning map to combine districts into R1-D",
+      "address": "Ordinance #401",
+      "munis": [
+        "MANALAPAN"
+      ],
+      "muni_names": "Town of Manalapan",
+      "body": "Town Commission Meeting",
+      "kind": "rezoning",
+      "kind_label": "Rezoning",
+      "group": "zoning",
+      "signals": [
+        {
+          "id": "kind",
+          "label": "Rezoning",
+          "tone": "warn"
+        },
+        {
+          "id": "repeat",
+          "label": "On 2 agendas",
+          "tone": "info"
+        }
+      ],
+      "hypothesis": false,
+      "hypothesis_text": null,
+      "hook": "An ordinance amending the zoning map to combine zoning district R1-F and portions of R3-A into R1-D while eliminating metes and bounds descriptions from the code. On agendas 2 times since Jun 23.",
+      "evidence": {
+        "quote": "PH 1 - Ordinance #401 \u2013 AN ORDINANCE OF THE TOWN COMMISSION OF THE TOWN OF MANALAPAN, FLORIDA, AMENDING THE MANALAPAN CODE OF ORDINANCES AT CHAPTER 151. ZONING.",
+        "page": 2,
+        "verified": true,
+        "date": "2026-07-14",
+        "link": "https://manalapan.org/wp-content/uploads/2026/07/2026_0714-Agenda.pdf"
+      },
+      "timeline": [
+        {
+          "date": "2026-06-23",
+          "body": "Town Commission Meeting",
+          "action": "First Reading",
+          "summary": "An ordinance amending the zoning code to provide for a revised official zoning map that combines zoning district R1-F and portions of R3-A into zoning district R1-D.",
+          "link": "https://manalapan.org/wp-content/uploads/2026/05/2026_0623-Agenda.pdf",
+          "addresses": []
+        },
+        {
+          "date": "2026-07-14",
+          "body": "Town Commission Meeting",
+          "action": "second reading",
+          "summary": "An ordinance amending the zoning map to combine zoning district R1-F and portions of R3-A into R1-D while eliminating metes and bounds descriptions from the code.",
+          "link": "https://manalapan.org/wp-content/uploads/2026/07/2026_0714-Agenda.pdf",
+          "addresses": []
+        }
+      ],
+      "appearance_count": 2,
+      "first_date": "2026-06-23",
+      "latest_date": "2026-07-14",
+      "next_date": null,
+      "next_body_meeting": null,
+      "entities": [],
+      "amount": null,
+      "questions": [
+        "What can be built under the new zoning that cannot be built now?",
+        "Who owns the land and who is the applicant?",
+        "What did staff and neighbors say?"
+      ],
+      "score": 40,
+      "web": {
+        "checked": false,
+        "mentions": []
+      },
+      "first_seen": "2026-12-12",
+      "is_new": true
+    },
+    {
+      "key": "MANALAPAN|case|ORDINANCE402",
+      "type": "address",
+      "title": "Second reading of ordinance creating a consolidated division for boats, docks, and bulkheads",
+      "address": "Ordinance #402",
+      "munis": [
+        "MANALAPAN"
+      ],
+      "muni_names": "Town of Manalapan",
+      "body": "Town Commission Meeting",
+      "kind": "rezoning",
+      "kind_label": "Rezoning",
+      "group": "zoning",
+      "signals": [
+        {
+          "id": "kind",
+          "label": "Rezoning",
+          "tone": "warn"
+        },
+        {
+          "id": "repeat",
+          "label": "On 2 agendas",
+          "tone": "info"
+        }
+      ],
+      "hypothesis": false,
+      "hypothesis_text": null,
+      "hook": "An ordinance creating a new division for boats, boathouses, docks, and bulkheads and dividing the town into 16 waterway zones. On agendas 2 times since Jun 23.",
+      "evidence": {
+        "quote": "PH 2 \u2013 Ordinance #402 - AN ORDINANCE OF THE TOWN COMMISSION OF THE TOWN OF MANALAPAN, FLORIDA, AMENDING THE MANALAPAN CODE OF ORDINANCES AT CHAPTER 151. ZONING. CREATING AN ENTIRELY NEW DIVISION",
+        "page": 2,
+        "verified": true,
+        "date": "2026-07-14",
+        "link": "https://manalapan.org/wp-content/uploads/2026/07/2026_0714-Agenda.pdf"
+      },
+      "timeline": [
+        {
+          "date": "2026-06-23",
+          "body": "Town Commission Meeting",
+          "action": "First Reading",
+          "summary": "An ordinance creating a new division for boats, boathouses, docks, and bulkheads, dividing the town into 16 waterway zones and relocating existing regulations.",
+          "link": "https://manalapan.org/wp-content/uploads/2026/05/2026_0623-Agenda.pdf",
+          "addresses": []
+        },
+        {
+          "date": "2026-07-14",
+          "body": "Town Commission Meeting",
+          "action": "second reading",
+          "summary": "An ordinance creating a new division for boats, boathouses, docks, and bulkheads and dividing the town into 16 waterway zones.",
+          "link": "https://manalapan.org/wp-content/uploads/2026/07/2026_0714-Agenda.pdf",
+          "addresses": []
+        }
+      ],
+      "appearance_count": 2,
+      "first_date": "2026-06-23",
+      "latest_date": "2026-07-14",
+      "next_date": null,
+      "next_body_meeting": null,
+      "entities": [],
+      "amount": null,
+      "questions": [
+        "What can be built under the new zoning that cannot be built now?",
+        "Who owns the land and who is the applicant?",
+        "What did staff and neighbors say?"
+      ],
+      "score": 40,
+      "web": {
+        "checked": false,
+        "mentions": []
+      },
+      "first_seen": "2026-12-12",
+      "is_new": true
+    },
+    {
+      "key": "MANALAPAN|case|ORDINANCE403",
+      "type": "address",
+      "title": "Second reading of ordinance adopting revised official zoning map and waterway zones map",
+      "address": "Ordinance #403",
+      "munis": [
+        "MANALAPAN"
+      ],
+      "muni_names": "Town of Manalapan",
+      "body": "Town Commission Meeting",
+      "kind": "rezoning",
+      "kind_label": "Rezoning",
+      "group": "zoning",
+      "signals": [
+        {
+          "id": "kind",
+          "label": "Rezoning",
+          "tone": "warn"
+        },
+        {
+          "id": "repeat",
+          "label": "On 2 agendas",
+          "tone": "info"
+        }
+      ],
+      "hypothesis": false,
+      "hypothesis_text": null,
+      "hook": "An ordinance adopting a revised official zoning map re-zoning R1-F and R3-A properties west of Lands End Road into R1-D, and establishing a new waterway zones map. On agendas 2 times since Jun 23.",
+      "evidence": {
+        "quote": "PH 3 \u2013 Ordinance #403 - AN ORDINANCE OF THE TOWN COMMISSION OF THE TOWN OF MANALAPAN, FLORIDA, ADOPTING A NEWLY REVISED AND AMENDED OFFICIAL ZONING MAP FOR THE TOWN OF MANALAPAN, FLORIDA",
+        "page": 3,
+        "verified": true,
+        "date": "2026-07-14",
+        "link": "https://manalapan.org/wp-content/uploads/2026/07/2026_0714-Agenda.pdf"
+      },
+      "timeline": [
+        {
+          "date": "2026-06-23",
+          "body": "Town Commission Meeting",
+          "action": "First Reading",
+          "summary": "An ordinance adopting a newly revised and amended official zoning map re-zoning R1-F and certain R3-A properties into R1-D, and adopting a new map for waterway zones.",
+          "link": "https://manalapan.org/wp-content/uploads/2026/05/2026_0623-Agenda.pdf",
+          "addresses": []
+        },
+        {
+          "date": "2026-07-14",
+          "body": "Town Commission Meeting",
+          "action": "second reading",
+          "summary": "An ordinance adopting a revised official zoning map re-zoning R1-F and R3-A properties west of Lands End Road into R1-D, and establishing a new waterway zones map.",
+          "link": "https://manalapan.org/wp-content/uploads/2026/07/2026_0714-Agenda.pdf",
+          "addresses": []
+        }
+      ],
+      "appearance_count": 2,
+      "first_date": "2026-06-23",
+      "latest_date": "2026-07-14",
+      "next_date": null,
+      "next_body_meeting": null,
+      "entities": [],
+      "amount": null,
+      "questions": [
+        "What can be built under the new zoning that cannot be built now?",
+        "Who owns the land and who is the applicant?",
+        "What did staff and neighbors say?"
+      ],
+      "score": 40,
+      "web": {
+        "checked": false,
+        "mentions": []
+      },
+      "first_seen": "2026-12-12",
+      "is_new": true
     },
     {
       "key": "NPB|addr|2585 conroy dr",
@@ -4682,111 +5286,6 @@
       "is_new": false
     },
     {
-      "key": "JUIC|addr|50 colony rd",
-      "type": "address",
-      "title": "Review Renovation Scope of Work with Town Hall Design/Build Team",
-      "address": "50 Colony Road",
-      "munis": [
-        "JUIC"
-      ],
-      "muni_names": "Town of Jupiter Inlet Colony",
-      "body": "Regular Town Commission Meeting",
-      "kind": "contract_vendor",
-      "kind_label": "Vendor contract",
-      "group": "development",
-      "signals": [
-        {
-          "id": "kind",
-          "label": "Vendor contract",
-          "tone": "info"
-        },
-        {
-          "id": "repeat",
-          "label": "On 4 agendas",
-          "tone": "warn"
-        }
-      ],
-      "hypothesis": false,
-      "hypothesis_text": null,
-      "hook": "Town manager met with the Design/Build team for the renovation of Town Hall to review the scope of work. On agendas 4 times since Jul 21.",
-      "evidence": {
-        "quote": "Met with Design/Build team for the renovation of Town Hall to review scope of work.",
-        "page": 3,
-        "verified": true,
-        "date": "2026-09-14",
-        "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_09142026-69"
-      },
-      "timeline": [
-        {
-          "date": "2026-07-21",
-          "body": "Special Town Commission Meeting",
-          "action": "approve",
-          "summary": "The Town Commission is considering Resolution 2026-09a to establish the proposed maximum millage rate of 5.560 mills for FY 2026-2027 and set the schedule for two budget public hearings.",
-          "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_07212026-55",
-          "addresses": [
-            "50 Colony Road, Jupiter Inlet Colony, Florida 33469"
-          ]
-        },
-        {
-          "date": "2026-08-19",
-          "body": "Town Commission Budget Workshop",
-          "action": "public hearing",
-          "summary": "The town is proposing a non-ad valorem assessment and impact fee study as part of its fiscal and operational responsibility initiatives in the FY 2027 budget.",
-          "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_08192026-65",
-          "addresses": [
-            "50 Colony Road, Jupiter Inlet Colony, FL 33469"
-          ]
-        },
-        {
-          "date": "2026-09-08",
-          "body": "Special Town Commission Meeting",
-          "action": "approve",
-          "summary": "The Town Commission recesses into a closed attorney-client session to discuss pending litigation involving Marie Rosner versus the Town of Jupiter Inlet Colony.",
-          "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_09082026-67",
-          "addresses": [
-            "50 Colony Road"
-          ]
-        },
-        {
-          "date": "2026-09-14",
-          "body": "Regular Town Commission Meeting",
-          "action": "approve",
-          "summary": "Town manager met with the Design/Build team for the renovation of Town Hall to review the scope of work.",
-          "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_09142026-69",
-          "addresses": [
-            "50 Colony Road"
-          ]
-        }
-      ],
-      "appearance_count": 4,
-      "first_date": "2026-07-21",
-      "latest_date": "2026-09-14",
-      "next_date": null,
-      "next_body_meeting": {
-        "date": "2026-12-14",
-        "title": "Regular Town Commission Meeting",
-        "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_12142026-75"
-      },
-      "entities": [
-        {
-          "name": "Marie Rosner",
-          "role": "applicant"
-        }
-      ],
-      "amount": null,
-      "questions": [
-        "What is the contract amount and term?",
-        "Was it competitively procured?"
-      ],
-      "score": 38,
-      "web": {
-        "checked": false,
-        "mentions": []
-      },
-      "first_seen": "2026-11-29",
-      "is_new": false
-    },
-    {
       "key": "RIVBEACH|case|RESOLUTIONNO202617",
       "type": "address",
       "title": "Restructure Fiscal Year 2027 Business Assistance Grant Programs and funding tiers",
@@ -5025,9 +5524,9 @@
       "latest_date": "2026-11-17",
       "next_date": null,
       "next_body_meeting": {
-        "date": "2026-12-15",
+        "date": "2026-12-14",
         "title": "City Commission",
-        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4634&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
+        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4790&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
       },
       "entities": [],
       "amount": null,
@@ -5201,489 +5700,7 @@
         "mentions": []
       },
       "first_seen": "2026-12-11",
-      "is_new": true
-    },
-    {
-      "key": "DELRAY|addr|216 nw 8th ave",
-      "type": "address",
-      "title": "Request to issue an RFP for affordable housing on a CRA-owned lot",
-      "address": "216 NW 8th Avenue",
-      "munis": [
-        "DELRAY"
-      ],
-      "muni_names": "City of Delray Beach",
-      "body": "Community Redevelopment Agency",
-      "kind": "cra_property",
-      "kind_label": "CRA property",
-      "group": "land",
-      "signals": [
-        {
-          "id": "kind",
-          "label": "CRA property",
-          "tone": "info"
-        },
-        {
-          "id": "repeat",
-          "label": "On 2 agendas",
-          "tone": "info"
-        }
-      ],
-      "hypothesis": false,
-      "hypothesis_text": null,
-      "hook": "The CRA board will consider issuing an RFP for the disposition and development of affordable or workforce housing on a vacant CRA-owned lot. On agendas 2 times since Jul 23.",
-      "evidence": {
-        "quote": "REQUEST TO ISSUE REQUEST FOR PROPOSALS CRA NO. 2026-08 FOR THE DISPOSITION OF ONE CRA-OWNED VACANT LOT LOCATED AT 216 NW 8th AVENUE FOR THE DEVELOPMENT OF AFFORDABLE/WORKFORCE HOUSING",
-        "page": null,
-        "verified": true,
-        "date": "2026-11-18",
-        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4646&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
-      },
-      "timeline": [
-        {
-          "date": "2026-07-23",
-          "body": "Community Redevelopment Agency",
-          "action": "discuss",
-          "summary": "Discussion and direction regarding the Request for Proposals for the disposition of a CRA-owned vacant lot for the development of affordable/workforce housing.",
-          "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4643&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314",
-          "addresses": [
-            "216 NW 8th Avenue"
-          ]
-        },
-        {
-          "date": "2026-11-18",
-          "body": "Community Redevelopment Agency",
-          "action": "REQUEST TO ISSUE REQUEST FOR PROPOSALS",
-          "summary": "The CRA board will consider issuing an RFP for the disposition and development of affordable or workforce housing on a vacant CRA-owned lot.",
-          "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4646&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314",
-          "addresses": [
-            "216 NW 8th Avenue"
-          ]
-        }
-      ],
-      "appearance_count": 2,
-      "first_date": "2026-07-23",
-      "latest_date": "2026-11-18",
-      "next_date": null,
-      "next_body_meeting": null,
-      "entities": [],
-      "amount": null,
-      "questions": [
-        "Who is getting CRA property or money, and on what terms?",
-        "Was it competitively bid or offered?"
-      ],
-      "score": 34,
-      "web": {
-        "checked": false,
-        "mentions": []
-      },
-      "first_seen": "2026-12-11",
-      "is_new": true
-    },
-    {
-      "key": "JUIC|addr|74 lighthouse dr",
-      "type": "address",
-      "title": "Design review for a proposed two-story residence with an outdoor pool at 74 Lighthouse Drive",
-      "address": "74 Lighthouse Drive",
-      "munis": [
-        "JUIC"
-      ],
-      "muni_names": "Town of Jupiter Inlet Colony",
-      "body": "Town Commission Meeting",
-      "kind": "design_review",
-      "kind_label": "Design review",
-      "group": "development",
-      "signals": [
-        {
-          "id": "kind",
-          "label": "Design review",
-          "tone": "info"
-        },
-        {
-          "id": "repeat",
-          "label": "On 3 agendas",
-          "tone": "warn"
-        }
-      ],
-      "hypothesis": false,
-      "hypothesis_text": null,
-      "hook": "The Building and Zoning Committee reviewed a design review application for a proposed 4,851 square foot two-story residence with an outdoor pool, landscaping, hardscaping, and drainage plan at 74 Lighthouse Drive. On agendas 3 times since Jun 16.",
-      "evidence": {
-        "quote": "74 Lighthouse Drive: Design Review for a proposed 4,851 square footage two-story residence with an outdoor pool.",
-        "page": 1,
-        "verified": true,
-        "date": "2026-07-21",
-        "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_07212026-54"
-      },
-      "timeline": [
-        {
-          "date": "2026-06-16",
-          "body": "Regular Town Commission Meeting",
-          "action": "review",
-          "summary": "The Building & Zoning Committee is scheduled to review a new single-family residence proposed at 74 Lighthouse Drive.",
-          "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_06162026-50",
-          "addresses": [
-            "74 Lighthouse Drive"
-          ]
-        },
-        {
-          "date": "2026-06-18",
-          "body": "Town Commission Meeting",
-          "action": "approve",
-          "summary": "An impact review was submitted for a proposed 4,851 square foot two-story single-family residence featuring an outdoor swimming pool, landscaping, hardscaping, and a drainage plan.",
-          "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_06182026-52",
-          "addresses": [
-            "74 Lighthouse Drive"
-          ]
-        },
-        {
-          "date": "2026-07-21",
-          "body": "Town Commission Meeting",
-          "action": "approve",
-          "summary": "The Building and Zoning Committee reviewed a design review application for a proposed 4,851 square foot two-story residence with an outdoor pool, landscaping, hardscaping, and drainage plan at 74 Lighthouse Drive.",
-          "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_07212026-54",
-          "addresses": [
-            "74 Lighthouse Drive"
-          ]
-        }
-      ],
-      "appearance_count": 3,
-      "first_date": "2026-06-16",
-      "latest_date": "2026-07-21",
-      "next_date": null,
-      "next_body_meeting": {
-        "date": "2026-12-14",
-        "title": "Town Commission Meeting",
-        "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_12142026-76?html=true"
-      },
-      "entities": [
-        {
-          "name": "Andre M. Webster",
-          "role": "engineer"
-        },
-        {
-          "name": "Bert King",
-          "role": "engineer"
-        },
-        {
-          "name": "Lauren Freeman",
-          "role": "architect"
-        },
-        {
-          "name": "Dustin",
-          "role": "architect"
-        },
-        {
-          "name": "Melhorn Construction",
-          "role": "contractor"
-        },
-        {
-          "name": "Nelo Freijomel",
-          "role": "contractor"
-        },
-        {
-          "name": "Bert",
-          "role": "engineer"
-        },
-        {
-          "name": "Kimley Horn",
-          "role": "engineer"
-        },
-        {
-          "name": "Matt Tollision",
-          "role": "architect"
-        },
-        {
-          "name": "Melhorn Architecture, LLC",
-          "role": "architect"
-        },
-        {
-          "name": "Environment Design Group",
-          "role": "architect"
-        },
-        {
-          "name": "Civil Engineering Consulting, Inc.",
-          "role": "engineer"
-        },
-        {
-          "name": "Wallace Land Surveying, LLC",
-          "role": "contractor"
-        }
-      ],
-      "amount": null,
-      "questions": [
-        "Who is the owner or applicant?",
-        "Is an existing structure being replaced?",
-        "Why has this needed more than one review?"
-      ],
-      "score": 30,
-      "web": {
-        "checked": false,
-        "mentions": []
-      },
-      "first_seen": "2026-12-11",
-      "is_new": true
-    },
-    {
-      "key": "RIVBEACH|case|ORDINANCE4320",
-      "type": "address",
-      "title": "Ordinance Amending Municipal Employment and Affordable Housing Opportunity Plan Requirements",
-      "address": "Ordinance 4320",
-      "munis": [
-        "RIVBEACH"
-      ],
-      "muni_names": "City of Riviera Beach",
-      "body": "Event,Planning and Zoning Board Meeting",
-      "kind": "development_agreement",
-      "kind_label": "Development agreement",
-      "group": "development",
-      "signals": [
-        {
-          "id": "kind",
-          "label": "Development agreement",
-          "tone": "warn"
-        }
-      ],
-      "hypothesis": false,
-      "hypothesis_text": null,
-      "hook": "An ordinance amending Chapter 26 to revise local hiring, definitions, and first-source hiring requirements for projects receiving zoning bonuses.",
-      "evidence": {
-        "quote": "repealing and replacing Section 26-6 with \u201cFirst Source Hiring\u201d establishing City-resident hiring, outreach, reporting, and compliance requirements for projects receiving zoning bonuses",
-        "page": 4,
-        "verified": true,
-        "date": "2026-08-13",
-        "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=670"
-      },
-      "timeline": [
-        {
-          "date": "2026-08-13",
-          "body": "Event,Planning and Zoning Board Meeting",
-          "action": "recommend approval",
-          "summary": "An ordinance amending Chapter 26 to revise local hiring, definitions, and first-source hiring requirements for projects receiving zoning bonuses.",
-          "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=670",
-          "addresses": []
-        }
-      ],
-      "appearance_count": 1,
-      "first_date": "2026-08-13",
-      "latest_date": "2026-08-13",
-      "next_date": null,
-      "next_body_meeting": null,
-      "entities": [],
-      "amount": null,
-      "questions": [
-        "What does the municipality give up and get in the agreement?",
-        "Who signs for the developer, and who owns the land?",
-        "What are the deadlines and penalties?"
-      ],
-      "score": 30,
-      "web": {
-        "checked": false,
-        "mentions": []
-      },
-      "first_seen": "2026-12-11",
-      "is_new": true
-    },
-    {
-      "key": "DELRAY|case|260930",
-      "type": "address",
-      "title": "Approve multi-family housing conditional use and multiple development waivers",
-      "address": "26-0930",
-      "munis": [
-        "DELRAY"
-      ],
-      "muni_names": "City of Delray Beach",
-      "body": "City Commission",
-      "kind": "rezoning",
-      "kind_label": "Rezoning",
-      "group": "zoning",
-      "signals": [
-        {
-          "id": "kind",
-          "label": "Rezoning",
-          "tone": "warn"
-        }
-      ],
-      "hypothesis": false,
-      "hypothesis_text": null,
-      "hook": "Approval of a conditional use to allow free-standing multiple-family housing in the General Commercial zoning district along with multiple setback, drive aisle, buffer, and separation waivers.",
-      "evidence": {
-        "quote": "RESOLUTION NO. 96-26: A RESOLUTION OF THE CITY COMMISSION OF THE CITY OF DELRAY BEACH, FLORIDA, APPROVING A CONDITIONAL USE TO ALLOW FREE-STANDING MULTIPLE-FAMILY HOUSING IN THE GENERAL COMMERCIAL ZONING DISTRICT",
-        "page": null,
-        "verified": true,
-        "date": "2026-08-18",
-        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4624&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
-      },
-      "timeline": [
-        {
-          "date": "2026-08-18",
-          "body": "City Commission",
-          "action": "approve",
-          "summary": "Approval of a conditional use to allow free-standing multiple-family housing in the General Commercial zoning district along with multiple setback, drive aisle, buffer, and separation waivers.",
-          "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4624&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314",
-          "addresses": []
-        }
-      ],
-      "appearance_count": 1,
-      "first_date": "2026-08-18",
-      "latest_date": "2026-08-18",
-      "next_date": null,
-      "next_body_meeting": {
-        "date": "2026-12-15",
-        "title": "City Commission",
-        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4634&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
-      },
-      "entities": [],
-      "amount": null,
-      "questions": [
-        "What can be built under the new zoning that cannot be built now?",
-        "Who owns the land and who is the applicant?",
-        "What did staff and neighbors say?"
-      ],
-      "score": 30,
-      "web": {
-        "checked": false,
-        "mentions": []
-      },
-      "first_seen": "2026-12-11",
-      "is_new": true
-    },
-    {
-      "key": "DELRAY|case|261200",
-      "type": "address",
-      "title": "Approve a workforce housing covenant with Delray Apartments Venture, LLC",
-      "address": "26-1200",
-      "munis": [
-        "DELRAY"
-      ],
-      "muni_names": "City of Delray Beach",
-      "body": "City Commission",
-      "kind": "development_agreement",
-      "kind_label": "Development agreement",
-      "group": "development",
-      "signals": [
-        {
-          "id": "kind",
-          "label": "Development agreement",
-          "tone": "warn"
-        }
-      ],
-      "hypothesis": false,
-      "hypothesis_text": null,
-      "hook": "Approval of a workforce housing covenant between the City of Delray Beach and Delray Apartments Venture, LLC pursuant to the land development regulations.",
-      "evidence": {
-        "quote": "APPROVE A WORKFORCE HOUSING COVENANT BETWEEN THE CITY OF DELRAY BEACH AND DELRAY APARTMENTS VENTURE, LLC, PURSUANT TO THE REQUIREMENTS UNDER SECTION 4.7 OF THE LAND DEVELOPMENT REGULATIONS",
-        "page": null,
-        "verified": true,
-        "date": "2026-09-22",
-        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4628&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
-      },
-      "timeline": [
-        {
-          "date": "2026-09-22",
-          "body": "City Commission",
-          "action": "approve",
-          "summary": "Approval of a workforce housing covenant between the City of Delray Beach and Delray Apartments Venture, LLC pursuant to the land development regulations.",
-          "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4628&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314",
-          "addresses": []
-        }
-      ],
-      "appearance_count": 1,
-      "first_date": "2026-09-22",
-      "latest_date": "2026-09-22",
-      "next_date": null,
-      "next_body_meeting": {
-        "date": "2026-12-15",
-        "title": "City Commission",
-        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4634&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
-      },
-      "entities": [
-        {
-          "name": "Delray Apartments Venture, LLC",
-          "role": "applicant"
-        }
-      ],
-      "amount": null,
-      "questions": [
-        "What does the municipality give up and get in the agreement?",
-        "Who signs for the developer, and who owns the land?",
-        "What are the deadlines and penalties?"
-      ],
-      "score": 30,
-      "web": {
-        "checked": false,
-        "mentions": []
-      },
-      "first_seen": "2026-12-11",
-      "is_new": true
-    },
-    {
-      "key": "DELRAY|case|PZ0007412026",
-      "type": "address",
-      "title": "Rezoning 5.11-acre parcel on North Congress Avenue from PCC to MIC",
-      "address": "PZ-000741-2026",
-      "munis": [
-        "DELRAY"
-      ],
-      "muni_names": "City of Delray Beach",
-      "body": "Planning and Zoning Board",
-      "kind": "rezoning",
-      "kind_label": "Rezoning",
-      "group": "zoning",
-      "signals": [
-        {
-          "id": "kind",
-          "label": "Rezoning",
-          "tone": "warn"
-        }
-      ],
-      "hypothesis": false,
-      "hypothesis_text": null,
-      "hook": "A privately-initiated rezoning from Planned Commerce Center to Mixed Industrial and Commercial for a 5.11-acre parcel.",
-      "evidence": {
-        "quote": "Provide a recommendation to the City Commission on a privately-initiated rezoning from Planned Commerce Center (PCC) to Mixed Industrial and Commercial (MIC)",
-        "page": null,
-        "verified": true,
-        "date": "2026-09-28",
-        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4452&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
-      },
-      "timeline": [
-        {
-          "date": "2026-09-28",
-          "body": "Planning and Zoning Board",
-          "action": "Provide a recommendation to the City Commission",
-          "summary": "A privately-initiated rezoning from Planned Commerce Center to Mixed Industrial and Commercial for a 5.11-acre parcel.",
-          "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4452&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314",
-          "addresses": []
-        }
-      ],
-      "appearance_count": 1,
-      "first_date": "2026-09-28",
-      "latest_date": "2026-09-28",
-      "next_date": null,
-      "next_body_meeting": {
-        "date": "2026-12-14",
-        "title": "Planning and Zoning Board",
-        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4455&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
-      },
-      "entities": [
-        {
-          "name": "Kevin Lorne",
-          "role": "applicant"
-        }
-      ],
-      "amount": null,
-      "questions": [
-        "What can be built under the new zoning that cannot be built now?",
-        "Who owns the land and who is the applicant?",
-        "What did staff and neighbors say?"
-      ],
-      "score": 30,
-      "web": {
-        "checked": false,
-        "mentions": []
-      },
-      "first_seen": "2026-12-11",
-      "is_new": true
+      "is_new": false
     }
   ]
 }
