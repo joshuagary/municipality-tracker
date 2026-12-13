@@ -7792,8 +7792,8 @@
    "items": []
   },
   "WPB|2026-12-21|city commission meeting": {
-   "doc_hash": "ee3ba4936710aacf",
-   "analyzed_at": "2026-12-11",
+   "doc_hash": "903210182a13a2db",
+   "analyzed_at": "2026-12-13",
    "items": []
   },
   "RIVBEACH|2026-11-23|event,community redevelopment agency": {
@@ -7944,9 +7944,31 @@
    ]
   },
   "WPB|2026-12-15|planning board": {
-   "doc_hash": "e14ce3946b0602db",
-   "analyzed_at": "2026-12-12",
-   "items": []
+   "doc_hash": "21b31e8557037a7e",
+   "analyzed_at": "2026-12-13",
+   "items": [
+    {
+     "headline": "Upcoming West Palm Beach Planning Board meeting addressing land use and development",
+     "kind": "other",
+     "address": "401 Clematis St, West Palm Beach, FL 33401",
+     "case_no": "pb-agenda-2026.12.15.pdf",
+     "entities": [],
+     "amount": null,
+     "action": "public hearing",
+     "consent": false,
+     "summary": "The City of West Palm Beach Planning Board is scheduled to hold a meeting on December 15, 2026, to review land use and development items.",
+     "evidence": {
+      "quote": "Planning Board Next date: Tuesday, December 15, 2026 | 06:00 PM",
+      "page": null,
+      "verified": true
+     },
+     "muni_short": "WPB",
+     "muni_full": "City of West Palm Beach",
+     "body": "Planning Board",
+     "date": "2026-12-15",
+     "link": "https://www.wpb.org/Events-Folder/2026/121526-PB"
+    }
+   ]
   },
   "WESTLAKE|2026-12-01|city council regular meeting": {
    "doc_hash": "31488c18ce678de7",
@@ -12181,24 +12203,24 @@
    "items": []
   },
   "DELRAY|2026-12-15|city commission": {
-   "doc_hash": "ded6252670c23e02",
-   "analyzed_at": "2026-12-10",
+   "doc_hash": "095e93b0013b5a85",
+   "analyzed_at": "2026-12-13",
    "items": [
     {
-     "headline": "Approve lease amendment with Verizon Wireless for antenna and ground space",
-     "kind": "land_transaction",
+     "headline": "Approval of Fifth Amendment to Lease Agreement with Verizon Wireless for Antenna and Ground Space",
+     "kind": "other",
      "address": "300 W. Atlantic Avenue",
      "case_no": "26-1607",
      "entities": [
       {
        "name": "Cellco Partnership d/b/a Verizon Wireless",
-       "role": "applicant"
+       "role": "vendor"
       }
      ],
      "amount": null,
      "action": "approve",
      "consent": false,
-     "summary": "The city commission is considering a fifth amendment to the lease agreement with Verizon Wireless for antenna and ground space.",
+     "summary": "The City Commission is asked to approve a fifth amendment to the lease agreement with Verizon Wireless for antenna and ground space at 300 W. Atlantic Avenue.",
      "evidence": {
       "quote": "MOTION TO APPROVE THE FIFTH AMENDMENT TO LEASE AGREEMENT WITH CELLCO PARTNERSHIP D/B/A VERIZON WIRELESS FOR ANTENNA AND GROUND SPACE AT 300 W. ATLANTIC AVENUE",
       "page": null,
@@ -12211,15 +12233,15 @@
      "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4634&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
     },
     {
-     "headline": "Accept landscape maintenance agreements and pedestrian easement for City Center Delray",
-     "kind": "easement",
+     "headline": "Acceptance of Landscape Maintenance and Easement Agreements for City Center Delray",
+     "kind": "other",
      "address": "37 West Atlantic Avenue",
      "case_no": "26-1283",
      "entities": [],
      "amount": null,
-     "action": "accept",
+     "action": "approve",
      "consent": false,
-     "summary": "Acceptance of landscape maintenance agreements and a pedestrian clear zone easement for the property known as City Center Delray.",
+     "summary": "Acceptance of landscape maintenance agreements and a pedestrian clear zone easement agreement for the property known as City Center Delray.",
      "evidence": {
       "quote": "ITEM 1 - ACCEPTANCE OF A LANDSCAPE MAINTENANCE AGREEMENT (LMA) ALONG WEST ATLANTIC AVENUE AND NORTH SWINTON AVENUE FOR THE PROPERTY KNOWN AS CITY CENTER DELRAY LOCATED AT 37 WEST ATLANTIC AVENUE.",
       "page": null,
@@ -12232,15 +12254,15 @@
      "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4634&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
     },
     {
-     "headline": "Accept right-of-way dedication for property located at 334 Palm Trail",
-     "kind": "land_transaction",
+     "headline": "Acceptance of a Right-of-Way Dedication for Palm Trail",
+     "kind": "other",
      "address": "334 Palm Trail",
      "case_no": "26-1526",
      "entities": [],
      "amount": null,
-     "action": "accept",
+     "action": "approve",
      "consent": false,
-     "summary": "Acceptance of a right-of-way dedication for Palm Trail.",
+     "summary": "Acceptance of a right-of-way dedication for Palm Trail located at the property addressed as 334 Palm Trail.",
      "evidence": {
       "quote": "ACCEPTANCE OF A RIGHT-OF-WAY DEDICATION FOR PALM TRAIL LOCATED AT THE PROPERTY ADDRESSED AS 334 PALM TRAIL.",
       "page": null,
@@ -12253,17 +12275,17 @@
      "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4634&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
     },
     {
-     "headline": "Accept general utility easement agreement for parcel at East Atlantic Avenue and Salina Avenue",
-     "kind": "easement",
+     "headline": "Acceptance of a General Utility Easement Agreement at E Atlantic Avenue and Salina Avenue",
+     "kind": "other",
      "address": "",
      "case_no": "26-1515",
      "entities": [],
      "amount": null,
-     "action": "accept",
+     "action": "approve",
      "consent": false,
-     "summary": "Acceptance of a general utility easement agreement for an unaddressed parcel.",
+     "summary": "Acceptance of a general utility easement agreement for an unaddressed parcel located at E Atlantic Avenue and Salina Avenue.",
      "evidence": {
-      "quote": "ACCEPTANCE OF A GENERAL UTILITY EASEMENT AGREEMENT FOR AN UNADDRESSED PARCEL LOCATED AT E ATLANTIC AVENUE AND SALINA AVENUE",
+      "quote": "ACCEPTANCE OF A GENERAL UTILITY EASEMENT AGREEMENT FOR AN UNADDRESSED PARCEL LOCATED AT E ATLANTIC AVENUE AND SALINA AVENUE (PROPERTY CONTROL NUMBER 12-43-46-16-28-001-0191)",
       "page": null,
       "verified": true
      },
@@ -12274,24 +12296,24 @@
      "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4634&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
     },
     {
-     "headline": "Approve additional construction engineering and inspection spending for Thomas Street stormwater pump station",
-     "kind": "contract_vendor",
+     "headline": "Approval of Additional Spending for Construction Engineering Services for Thomas Street Stormwater Pump Station",
+     "kind": "other",
      "address": "",
      "case_no": "26-1534",
      "entities": [
       {
        "name": "Mock, Roos & Associates, Inc.",
-       "role": "contractor"
+       "role": "engineer"
       }
      ],
      "amount": 560000,
      "action": "approve",
      "consent": false,
-     "summary": "Approval of additional spending for construction engineering and inspection services for the Thomas Street Stormwater Pump Station Replacement Project.",
+     "summary": "Approval of additional spending for construction engineering and inspection services for the Thomas Street Stormwater Pump Station replacement project.",
      "evidence": {
-      "quote": "APPROVAL OF ADDITIONAL SPENDING FOR AGREEMENT RFQ NO. 2023-048 WITH MOCK, ROOS & ASSOCIATES, INC. FOR CONSTRUCTION ENGINEERING, AND INSPECTION (CEI) SERVICES",
+      "quote": "APPROVAL OF ADDITIONAL SPENDING FOR AGREEMENT RFQ NO. 2023-048 WITH MOCK, ROOS & ASSOCIATES, INC. FOR CONSTRUCTION ENGINEERING, AND INSPECTION (CEI) SERVICES IN THE AMOUNT OF $560,000",
       "page": null,
-      "verified": true
+      "verified": false
      },
      "muni_short": "DELRAY",
      "muni_full": "City of Delray Beach",
@@ -12300,8 +12322,8 @@
      "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4634&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
     },
     {
-     "headline": "Approve additional design services spending for Pompey Park Community Center and Campus Improvements",
-     "kind": "contract_vendor",
+     "headline": "Approval of Additional Design Services Spending for Pompey Park Community Center Project",
+     "kind": "other",
      "address": "",
      "case_no": "26-1550",
      "entities": [
@@ -12313,11 +12335,11 @@
      "amount": null,
      "action": "approve",
      "consent": false,
-     "summary": "Approval of additional spending for design services for the Pompey Park Community Center and Campus Improvements Project.",
+     "summary": "Approval of additional spending for design services for the Pompey Park Community Center & Campus Improvements Project.",
      "evidence": {
-      "quote": "APPROVAL OF ADDITIONAL SPENDING FOR AGREEMENT RFQ NO. 2019-050 WITH JUSTIN ARCHITECTS, P.A. FOR DESIGN SERVICES FOR THE POMPEY PARK COMMUNITY CENTER & CAMPUS IMPROVEMENTS PROJECT",
+      "quote": "APPROVAL OF ADDITIONAL SPENDING FOR AGREEMENT RFQ NO. 2019-050 WITH JUSTIN ARCHITECTS, P.A. FOR DESIGN SERVICES FOR THE POMPEY PARK COMMUNITY CENTER & CAMPUS IMPROVEMENTS PROJECT IN THE AMOUNT OF $349,836.65",
       "page": null,
-      "verified": true
+      "verified": false
      },
      "muni_short": "DELRAY",
      "muni_full": "City of Delray Beach",
@@ -12326,8 +12348,8 @@
      "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4634&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
     },
     {
-     "headline": "Approve construction services amendment for Thomas Street stormwater pump station replacement project",
-     "kind": "contract_vendor",
+     "headline": "Approval of Construction Services Amendment for Thomas Street Stormwater Pump Station Project",
+     "kind": "other",
      "address": "",
      "case_no": "26-1552",
      "entities": [
@@ -12339,9 +12361,9 @@
      "amount": null,
      "action": "approve",
      "consent": false,
-     "summary": "Approval of amendment for construction services for the Thomas Street Stormwater Pump Station Replacement Project.",
+     "summary": "Approval of Amendment No. 1 for construction services for the Thomas Street Stormwater Pump Station Replacement Project, bringing the revised total to $16,921,552.57.",
      "evidence": {
-      "quote": "APPROVAL OF AMENDMENT NO. 1 TO AGREEMENT ITBC NO. 2024-040 WITH MAN-CON, INC. FOR CONSTRUCTION SERVICES FOR THE THOMAS STREET STORMWATER PUMP STATION REPLACEMENT PROJECT",
+      "quote": "APPROVAL OF AMENDMENT NO. 1 TO AGREEMENT ITBC NO. 2024-040 WITH MAN-CON, INC. FOR CONSTRUCTION SERVICES FOR THE THOMAS STREET STORMWATER PUMP STATION REPLACEMENT PROJECT IN THE AMOUNT OF $857,178.57",
       "page": null,
       "verified": true
      },
@@ -12352,17 +12374,38 @@
      "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4634&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
     },
     {
-     "headline": "Consider amendments to land development regulations regarding workforce housing in-lieu payments",
-     "kind": "incentive_abatement",
+     "headline": "Report of Appealable Development Application Actions",
+     "kind": "other",
+     "address": "",
+     "case_no": "26-1457",
+     "entities": [],
+     "amount": null,
+     "action": "report",
+     "consent": false,
+     "summary": "A report covering appealable development application actions taken between December 1, 2026, and December 8, 2026.",
+     "evidence": {
+      "quote": "REPORT OF APPEALABLE DEVELOPMENT APPLICATION ACTIONS DECEMBER 1, 2026, THROUGH DECEMBER 8, 2026.",
+      "page": null,
+      "verified": true
+     },
+     "muni_short": "DELRAY",
+     "muni_full": "City of Delray Beach",
+     "body": "City Commission",
+     "date": "2026-12-15",
+     "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4634&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
+    },
+    {
+     "headline": "Resolution Regarding Workforce Housing In-Lieu Fee Amendments and Pending Ordinance Doctrine Extension",
+     "kind": "other",
      "address": "",
      "case_no": "26-1592",
      "entities": [],
      "amount": null,
      "action": "approve",
      "consent": false,
-     "summary": "A resolution considering amendments to land development regulations regarding payments to the Housing Trust Fund in lieu of workforce housing and extending the pending ordinance doctrine.",
+     "summary": "A resolution considering amendments to Land Development Regulations regarding payments to the Housing Trust Fund in lieu of workforce housing, extending the pending ordinance doctrine, and deferring workforce housing in-lieu requests.",
      "evidence": {
-      "quote": "RESOLUTION NO. 195-26: A RESOLUTION OF THE CITY COMMISSION OF THE CITY OF DELRAY BEACH, FLORIDA, RECOGNIZING THAT THE CITY OF DELRAY BEACH IS CONSIDERING AMENDMENTS TO THE CITY\u2019S LAND DEVELOPMENT REGULATIONS",
+      "quote": "RESOLUTION NO. 195-26: A RESOLUTION OF THE CITY COMMISSION OF THE CITY OF DELRAY BEACH, FLORIDA, RECOGNIZING THAT THE CITY OF DELRAY BEACH IS CONSIDERING AMENDMENTS TO THE CITY\u2019S LAND DEVELOPMENT REGULATIONS REGARDING PAYMENTS TO THE CITY OF DELRAY BEACH HOUSING TRUST FUND",
       "page": null,
       "verified": true
      },
@@ -12373,17 +12416,17 @@
      "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4634&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
     },
     {
-     "headline": "Approve site plan and conditional use for commercial use extension at 34 NW 6th Avenue",
-     "kind": "site_plan",
+     "headline": "Approval of Level 4 Site Plan and Conditional Use for Commercial Extension at 34 NW 6th Avenue",
+     "kind": "other",
      "address": "34 NW 6th Avenue",
      "case_no": "26-1549",
      "entities": [],
      "amount": null,
      "action": "approve",
      "consent": false,
-     "summary": "Approval of a Level 4 site plan, landscape plan, architectural elevations, and conditional use to extend a commercial use in excess of 150 feet from West Atlantic Avenue.",
+     "summary": "Quasi-judicial approval of a Level 4 site plan, landscape plan, architectural elevations, and a conditional use to extend a commercial use in excess of 150 feet from West Atlantic Avenue.",
      "evidence": {
-      "quote": "RESOLUTION NO. 174-26: A RESOLUTION OF THE CITY COMMISSION OF THE CITY OF DELRAY BEACH, FLORIDA, APPROVING A LEVEL 4 SITE PLAN, LANDSCAPE PLAN, ARCHITECTURAL ELEVATIONS, AND A CONDITIONAL USE",
+      "quote": "RESOLUTION NO. 174-26: A RESOLUTION OF THE CITY COMMISSION OF THE CITY OF DELRAY BEACH, FLORIDA, APPROVING A LEVEL 4 SITE PLAN, LANDSCAPE PLAN, ARCHITECTURAL ELEVATIONS, AND A CONDITIONAL USE TO ALLOW THE EXTENSION OF A COMMERCIAL USE IN EXCESS OF 150 FEET FROM WEST ATLANTIC AVENUE FOR THE PROPERTY ",
       "page": null,
       "verified": true
      },
@@ -12394,17 +12437,17 @@
      "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4634&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
     },
     {
-     "headline": "Approve site plan and conditional use for commercial use extension at 32 NW 6th Avenue",
-     "kind": "site_plan",
+     "headline": "Approval of Level 4 Site Plan and Conditional Use for Commercial Extension at 32 NW 6th Avenue",
+     "kind": "other",
      "address": "32 NW 6th Avenue",
      "case_no": "26-1525",
      "entities": [],
      "amount": null,
      "action": "approve",
      "consent": false,
-     "summary": "Approval of a Level 4 site plan, landscape plan, architectural elevations, and conditional use to extend a commercial use in excess of 150 feet from West Atlantic Avenue.",
+     "summary": "Quasi-judicial approval of a Level 4 site plan, landscape plan, architectural elevations, and a conditional use to extend a commercial use in excess of 150 feet from West Atlantic Avenue.",
      "evidence": {
-      "quote": "RESOLUTION NO. 179-26: A RESOLUTION OF THE CITY COMMISSION OF THE CITY OF DELRAY BEACH, FLORIDA, APPROVING A LEVEL 4 SITE PLAN, LANDSCAPE PLAN, ARCHITECTURAL ELEVATIONS, AND A CONDITIONAL USE",
+      "quote": "RESOLUTION NO. 179-26: A RESOLUTION OF THE CITY COMMISSION OF THE CITY OF DELRAY BEACH, FLORIDA, APPROVING A LEVEL 4 SITE PLAN, LANDSCAPE PLAN, ARCHITECTURAL ELEVATIONS, AND A CONDITIONAL USE TO ALLOW THE EXTENSION OF A COMMERCIAL USE IN EXCESS OF 150 FEET FROM WEST ATLANTIC AVENUE FOR THE PROPERTY ",
       "page": null,
       "verified": true
      },
@@ -12415,17 +12458,17 @@
      "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4634&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
     },
     {
-     "headline": "Add Delray Beach Memorial Gardens Municipal Cemetery to local register of historic places",
-     "kind": "historic",
+     "headline": "Ordinance to Add Delray Beach Memorial Gardens Municipal Cemetery to Local Register of Historic Places",
+     "kind": "other",
      "address": "800 SW 8th Avenue",
      "case_no": "26-1548",
      "entities": [],
      "amount": null,
      "action": "first reading",
      "consent": false,
-     "summary": "An ordinance amending the land development regulations to add the Delray Beach Memorial Gardens Municipal Cemetery to the Local Register of Historic Places.",
+     "summary": "An ordinance amending land development regulations to add the Delray Beach Memorial Gardens Municipal Cemetery to the Local Register of Historic Places.",
      "evidence": {
-      "quote": "ORDINANCE NO. 50-26: AN ORDINANCE OF THE CITY COMMISSION OF THE CITY OF DELRAY BEACH, FLORIDA, AMENDING THE LAND DEVELOPMENT REGULATIONS... TO ADD THE DELRAY BEACH MEMORIAL GARDENS MUNICIPAL CEMETERY... TO THE LOCAL REGISTER OF HISTORIC PLACES",
+      "quote": "ORDINANCE NO. 50-26: AN ORDINANCE OF THE CITY COMMISSION OF THE CITY OF DELRAY BEACH, FLORIDA, AMENDING THE LAND DEVELOPMENT REGULATIONS... TO ADD THE DELRAY BEACH MEMORIAL GARDENS MUNICIPAL CEMETERY, LOCATED AT 800 SW 8TH AVENUE... TO THE LOCAL REGISTER OF HISTORIC PLACES",
       "page": null,
       "verified": false
      },
@@ -14094,6 +14137,127 @@
      "body": "Town Commission Meeting",
      "date": "2026-12-17",
      "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_12172026-77"
+    }
+   ]
+  },
+  "MANALAPAN|2026-12-08|town commission meeting": {
+   "doc_hash": "8bf39543e47b37b6",
+   "analyzed_at": "2026-12-13",
+   "items": [
+    {
+     "headline": "Approval of engineering services contract for injection well rehabilitation design",
+     "kind": "contract_vendor",
+     "address": "",
+     "case_no": "CSA #125",
+     "entities": [
+      {
+       "name": "Mock Roos",
+       "role": "vendor"
+      }
+     ],
+     "amount": null,
+     "action": "approve",
+     "consent": true,
+     "summary": "The town is considering a construction services agreement with Mock Roos for R/O injection well rehabilitation, well construction, and hydropneumatic tank removal design, permitting, and bidding services.",
+     "evidence": {
+      "quote": "Mock Roos Construction Services Agreement (CSA) #125 for R/O Injection Well Rehabilitation, Well Construction, and Hydropneumatic Tank Removal Design, Permitting and Bidding Services",
+      "page": 1,
+      "verified": true
+     },
+     "muni_short": "MANALAPAN",
+     "muni_full": "Town of Manalapan",
+     "body": "Town Commission Meeting",
+     "date": "2026-12-08",
+     "link": "https://manalapan.org/wp-content/uploads/2026/07/2026_1208-Agenda.pdf"
+    },
+    {
+     "headline": "Review of architectural commission town hall option recommendations",
+     "kind": "design_review",
+     "address": "",
+     "case_no": "",
+     "entities": [],
+     "amount": null,
+     "action": "review",
+     "consent": false,
+     "summary": "The town commission will review recommendations from ARCOM regarding Town Hall options under old business.",
+     "evidence": {
+      "quote": "Review of ARCOM Town Hall Option recommendations",
+      "page": 1,
+      "verified": true
+     },
+     "muni_short": "MANALAPAN",
+     "muni_full": "Town of Manalapan",
+     "body": "Town Commission Meeting",
+     "date": "2026-12-08",
+     "link": "https://manalapan.org/wp-content/uploads/2026/07/2026_1208-Agenda.pdf"
+    },
+    {
+     "headline": "Recommendation from selection committee regarding request for qualifications",
+     "kind": "contract_vendor",
+     "address": "",
+     "case_no": "RFQ No. 2027-001",
+     "entities": [],
+     "amount": null,
+     "action": "review",
+     "consent": false,
+     "summary": "The commission will consider a recommendation from the Selection Committee regarding RFQ No. 2027-001 under new business.",
+     "evidence": {
+      "quote": "Recommendation from Selection Committee regarding RFQ No. 2027-001",
+      "page": 1,
+      "verified": true
+     },
+     "muni_short": "MANALAPAN",
+     "muni_full": "Town of Manalapan",
+     "body": "Town Commission Meeting",
+     "date": "2026-12-08",
+     "link": "https://manalapan.org/wp-content/uploads/2026/07/2026_1208-Agenda.pdf"
+    },
+    {
+     "headline": "Update regarding surrounding potential water utility partners",
+     "kind": "contract_vendor",
+     "address": "",
+     "case_no": "",
+     "entities": [
+      {
+       "name": "Mock Roos",
+       "role": "vendor"
+      }
+     ],
+     "amount": null,
+     "action": "review",
+     "consent": false,
+     "summary": "Mock Roos will provide an update regarding potential surrounding water utility partners.",
+     "evidence": {
+      "quote": "Mock Roos update regarding surrounding potential water utility partners",
+      "page": 1,
+      "verified": true
+     },
+     "muni_short": "MANALAPAN",
+     "muni_full": "Town of Manalapan",
+     "body": "Town Commission Meeting",
+     "date": "2026-12-08",
+     "link": "https://manalapan.org/wp-content/uploads/2026/07/2026_1208-Agenda.pdf"
+    },
+    {
+     "headline": "Second reading of comprehensive plan amendment for water supply facilities",
+     "kind": "comp_plan_amendment",
+     "address": "",
+     "case_no": "Ordinance #408",
+     "entities": [],
+     "amount": null,
+     "action": "second reading",
+     "consent": false,
+     "summary": "The Town Commission holds a public hearing for the second reading of Ordinance #408, amending the comprehensive development plan to adopt an updated ten-year water supply facilities work plan.",
+     "evidence": {
+      "quote": "PH 1 \u2013 Ordinance #408 - AN ORDINANCE OF THE TOWN COMMISSION OF THE TOWN OF MANALAPAN, FLORIDA, AMENDING ITS COMPREHENSIVE DEVELOPMENT PLAN TO ADOPT AN UPDATED TEN YEAR WATER SUPPLY FACILITIES WORK PLAN",
+      "page": 1,
+      "verified": true
+     },
+     "muni_short": "MANALAPAN",
+     "muni_full": "Town of Manalapan",
+     "body": "Town Commission Meeting",
+     "date": "2026-12-08",
+     "link": "https://manalapan.org/wp-content/uploads/2026/07/2026_1208-Agenda.pdf"
     }
    ]
   }

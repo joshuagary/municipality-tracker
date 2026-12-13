@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "generated_at": "2026-12-12T14:08:59.651410+00:00",
-  "today": "2026-12-12",
+  "generated_at": "2026-12-13T12:10:20.567825+00:00",
+  "today": "2026-12-13",
   "lookback_months": 6,
-  "meetings_scanned": 355,
-  "meetings_pending_analysis": 2,
+  "meetings_scanned": 356,
+  "meetings_pending_analysis": 0,
   "llm_available": true,
   "coverage_by_municipality": {
     "BOCA": {
@@ -15,7 +15,7 @@
       "pending": 0
     },
     "BOYNTON": {
-      "meetings": 40,
+      "meetings": 41,
       "with_document": 0,
       "with_items": 0,
       "items": 0,
@@ -32,8 +32,8 @@
       "meetings": 35,
       "with_document": 35,
       "with_items": 29,
-      "items": 170,
-      "pending": 1
+      "items": 171,
+      "pending": 0
     },
     "JUIC": {
       "meetings": 22,
@@ -59,9 +59,9 @@
     "MANALAPAN": {
       "meetings": 9,
       "with_document": 9,
-      "with_items": 8,
-      "items": 32,
-      "pending": 1
+      "with_items": 9,
+      "items": 37,
+      "pending": 0
     },
     "NPB": {
       "meetings": 18,
@@ -108,8 +108,8 @@
     "WPB": {
       "meetings": 40,
       "with_document": 38,
-      "with_items": 5,
-      "items": 5,
+      "with_items": 6,
+      "items": 6,
       "pending": 0
     }
   },
@@ -349,9 +349,9 @@
       ],
       "hypothesis": true,
       "hypothesis_text": "Neighboring addresses handled together can mean one owner assembling lots. Check ownership before treating this as fact.",
-      "hook": "Approval of a Level 4 site plan, landscape plan, architectural elevations, and conditional use to extend a commercial use in excess of 150 feet from West Atlantic Avenue. / Approval of a Level 4 site plan, landscape plan, architectural elevations, and conditional use to extend a commercial use in excess of 150 feet from West Atlantic Avenue. On agendas 3 times since Nov 16. The agenda wording differs between Nov 16 and Dec 15. Compare the two entries. Handled together with neighboring addresses: 32 NW 6th Avenue, 34 NW 6th Avenue.",
+      "hook": "Quasi-judicial approval of a Level 4 site plan, landscape plan, architectural elevations, and a conditional use to extend a commercial use in excess of 150 feet from West Atlantic Avenue. / Quasi-judicial approval of a Level 4 site plan, landscape plan, architectural elevations, and a conditional use to extend a commercial use in excess of 150 feet from West Atlantic Avenue. On agendas 3 times since Nov 16. The agenda wording differs between Nov 16 and Dec 15. Compare the two entries. Handled together with neighboring addresses: 32 NW 6th Avenue, 34 NW 6th Avenue.",
       "evidence": {
-        "quote": "RESOLUTION NO. 179-26: A RESOLUTION OF THE CITY COMMISSION OF THE CITY OF DELRAY BEACH, FLORIDA, APPROVING A LEVEL 4 SITE PLAN, LANDSCAPE PLAN, ARCHITECTURAL ELEVATIONS, AND A CONDITIONAL USE",
+        "quote": "RESOLUTION NO. 179-26: A RESOLUTION OF THE CITY COMMISSION OF THE CITY OF DELRAY BEACH, FLORIDA, APPROVING A LEVEL 4 SITE PLAN, LANDSCAPE PLAN, ARCHITECTURAL ELEVATIONS, AND A CONDITIONAL USE TO ALLOW THE EXTENSION OF A COMMERCIAL USE IN EXCESS OF 150 FEET FROM WEST ATLANTIC AVENUE FOR THE PROPERTY ",
         "page": null,
         "verified": true,
         "date": "2026-12-15",
@@ -383,7 +383,7 @@
           "date": "2026-12-15",
           "body": "City Commission",
           "action": "approve",
-          "summary": "Approval of a Level 4 site plan, landscape plan, architectural elevations, and conditional use to extend a commercial use in excess of 150 feet from West Atlantic Avenue. / Approval of a Level 4 site plan, landscape plan, architectural elevations, and conditional use to extend a commercial use in excess of 150 feet from West Atlantic Avenue.",
+          "summary": "Quasi-judicial approval of a Level 4 site plan, landscape plan, architectural elevations, and a conditional use to extend a commercial use in excess of 150 feet from West Atlantic Avenue. / Quasi-judicial approval of a Level 4 site plan, landscape plan, architectural elevations, and a conditional use to extend a commercial use in excess of 150 feet from West Atlantic Avenue.",
           "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4634&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314",
           "addresses": [
             "32 NW 6th Avenue",
@@ -789,7 +789,7 @@
         "mentions": []
       },
       "first_seen": "2026-12-12",
-      "is_new": true
+      "is_new": false
     },
     {
       "key": "RIVBEACH|addr|190 e 13th st",
@@ -972,9 +972,141 @@
       "is_new": false
     },
     {
+      "key": "WPB|addr|401 clematis st",
+      "type": "address",
+      "title": "Upcoming West Palm Beach Planning Board meeting addressing land use and development",
+      "address": "401 Clematis St, West Palm Beach, FL 33401",
+      "munis": [
+        "WPB"
+      ],
+      "muni_names": "City of West Palm Beach",
+      "body": "Planning Board",
+      "kind": "site_plan",
+      "kind_label": "Site plan",
+      "group": "development",
+      "signals": [
+        {
+          "id": "kind",
+          "label": "Site plan",
+          "tone": "info"
+        },
+        {
+          "id": "repeat",
+          "label": "On 6 agendas",
+          "tone": "warn"
+        },
+        {
+          "id": "upcoming",
+          "label": "On Dec 15 agenda",
+          "tone": "success"
+        },
+        {
+          "id": "wording_changed",
+          "label": "Agenda wording changed",
+          "tone": "warn"
+        }
+      ],
+      "hypothesis": false,
+      "hypothesis_text": null,
+      "hook": "The City of West Palm Beach Planning Board is scheduled to hold a meeting on December 15, 2026, to review land use and development items. On agendas 6 times since Jul 6. The agenda wording differs between Jul 6 and Dec 15. Compare the two entries.",
+      "evidence": {
+        "quote": "Planning Board Next date: Tuesday, December 15, 2026 | 06:00 PM",
+        "page": null,
+        "verified": true,
+        "date": "2026-12-15",
+        "link": "https://www.wpb.org/Events-Folder/2026/121526-PB"
+      },
+      "timeline": [
+        {
+          "date": "2026-07-06",
+          "body": "City Commission Meeting",
+          "action": "public hearing",
+          "summary": "The City of West Palm Beach published the City Commission meeting agenda for July 6, 2026, held at the Commission Chambers.",
+          "link": "https://www.wpb.org/Events-Folder/2026/City-Commission-Meeting-2026",
+          "addresses": [
+            "401 Clematis Street"
+          ]
+        },
+        {
+          "date": "2026-07-21",
+          "body": "Planning Board",
+          "action": "public hearing",
+          "summary": "The Planning Board of the City of West Palm Beach is scheduled to hold a meeting at City Hall, City Commission Chambers.",
+          "link": "https://www.wpb.org/Events-Folder/2026/072126-PB",
+          "addresses": [
+            "401 Clematis St, 33401"
+          ]
+        },
+        {
+          "date": "2026-07-23",
+          "body": "Plans & Plats Review Committee",
+          "action": "public hearing",
+          "summary": "The Plans & Plats Review Committee is holding a meeting at City Hall to review planning and platting items.",
+          "link": "https://www.wpb.org/Events-Folder/2026/072326-PPRC",
+          "addresses": [
+            "401 Clematis St, Floor 2, 33401"
+          ]
+        },
+        {
+          "date": "2026-08-13",
+          "body": "Plans & Plats Review Committee",
+          "action": "public hearing",
+          "summary": "The Plans & Plats Review Committee will hold a meeting on Thursday, August 13, 2026, at City Hall to review planning matters.",
+          "link": "https://www.wpb.org/Events-Folder/2026/081326-PPRC",
+          "addresses": [
+            "401 Clematis St, Floor 2, 33401"
+          ]
+        },
+        {
+          "date": "2026-11-12",
+          "body": "Plans & Plats Review Committee",
+          "action": "public hearing",
+          "summary": "The Plans & Plats Review Committee held a meeting at City Hall to review planning and plat applications.",
+          "link": "https://www.wpb.org/Events-Folder/2026/111226-PPRC",
+          "addresses": [
+            "401 Clematis St, Floor 2, West Palm Beach, FL 33401"
+          ]
+        },
+        {
+          "date": "2026-12-15",
+          "body": "Planning Board",
+          "action": "public hearing",
+          "summary": "The City of West Palm Beach Planning Board is scheduled to hold a meeting on December 15, 2026, to review land use and development items.",
+          "link": "https://www.wpb.org/Events-Folder/2026/121526-PB",
+          "addresses": [
+            "401 Clematis St, West Palm Beach, FL 33401"
+          ]
+        }
+      ],
+      "appearance_count": 6,
+      "first_date": "2026-07-06",
+      "latest_date": "2026-12-15",
+      "next_date": "2026-12-15",
+      "next_body_meeting": {
+        "date": "2026-12-15",
+        "title": "Planning Board",
+        "link": "https://www.wpb.org/Events-Folder/2026/121526-PB"
+      },
+      "entities": [],
+      "amount": null,
+      "questions": [
+        "What changed between the Jul 6 and Dec 15 versions of this item?",
+        "Who is the developer, and what is the unit count or square footage?",
+        "What conditions were attached to the approval?",
+        "What do the traffic and drainage reviews say?"
+      ],
+      "score": 75,
+      "web": {
+        "checked": false,
+        "mentions": []
+      },
+      "first_seen": "2026-11-21",
+      "is_new": false
+    },
+    {
       "key": "DELRAY|addr|300 w atlantic ave",
       "type": "address",
-      "title": "Approve lease amendment with Verizon Wireless for antenna and ground space",
+      "title": "Approval of Fifth Amendment to Lease Agreement with Verizon Wireless for Antenna and Ground Space",
       "address": "300 W. Atlantic Avenue",
       "munis": [
         "DELRAY"
@@ -1003,7 +1135,7 @@
       ],
       "hypothesis": false,
       "hypothesis_text": null,
-      "hook": "The city commission is considering a fifth amendment to the lease agreement with Verizon Wireless for antenna and ground space. On agendas 2 times since Aug 18.",
+      "hook": "The City Commission is asked to approve a fifth amendment to the lease agreement with Verizon Wireless for antenna and ground space at 300 W. Atlantic Avenue. On agendas 2 times since Aug 18.",
       "evidence": {
         "quote": "MOTION TO APPROVE THE FIFTH AMENDMENT TO LEASE AGREEMENT WITH CELLCO PARTNERSHIP D/B/A VERIZON WIRELESS FOR ANTENNA AND GROUND SPACE AT 300 W. ATLANTIC AVENUE",
         "page": null,
@@ -1026,7 +1158,7 @@
           "date": "2026-12-15",
           "body": "City Commission",
           "action": "approve",
-          "summary": "The city commission is considering a fifth amendment to the lease agreement with Verizon Wireless for antenna and ground space.",
+          "summary": "The City Commission is asked to approve a fifth amendment to the lease agreement with Verizon Wireless for antenna and ground space at 300 W. Atlantic Avenue.",
           "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4634&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314",
           "addresses": [
             "300 W. Atlantic Avenue"
@@ -1053,7 +1185,7 @@
         },
         {
           "name": "Cellco Partnership d/b/a Verizon Wireless",
-          "role": "applicant"
+          "role": "vendor"
         }
       ],
       "amount": null,
@@ -1242,148 +1374,9 @@
       "is_new": false
     },
     {
-      "key": "DELRAY|addr|334 palm trl",
-      "type": "address",
-      "title": "Accept right-of-way dedication for property located at 334 Palm Trail",
-      "address": "334 Palm Trail",
-      "munis": [
-        "DELRAY"
-      ],
-      "muni_names": "City of Delray Beach",
-      "body": "City Commission",
-      "kind": "land_transaction",
-      "kind_label": "Land deal",
-      "group": "land",
-      "signals": [
-        {
-          "id": "kind",
-          "label": "Land deal",
-          "tone": "warn"
-        },
-        {
-          "id": "upcoming",
-          "label": "On Dec 15 agenda",
-          "tone": "success"
-        }
-      ],
-      "hypothesis": false,
-      "hypothesis_text": null,
-      "hook": "Acceptance of a right-of-way dedication for Palm Trail.",
-      "evidence": {
-        "quote": "ACCEPTANCE OF A RIGHT-OF-WAY DEDICATION FOR PALM TRAIL LOCATED AT THE PROPERTY ADDRESSED AS 334 PALM TRAIL.",
-        "page": null,
-        "verified": true,
-        "date": "2026-12-15",
-        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4634&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
-      },
-      "timeline": [
-        {
-          "date": "2026-12-15",
-          "body": "City Commission",
-          "action": "accept",
-          "summary": "Acceptance of a right-of-way dedication for Palm Trail.",
-          "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4634&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314",
-          "addresses": [
-            "334 Palm Trail"
-          ]
-        }
-      ],
-      "appearance_count": 1,
-      "first_date": "2026-12-15",
-      "latest_date": "2026-12-15",
-      "next_date": "2026-12-15",
-      "next_body_meeting": {
-        "date": "2026-12-14",
-        "title": "City Commission",
-        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4790&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
-      },
-      "entities": [],
-      "amount": null,
-      "questions": [
-        "Who is buying or leasing, and at what price?",
-        "Was the property appraised or competitively offered?",
-        "Who owned it before and what was it last sold for?"
-      ],
-      "score": 43,
-      "web": {
-        "checked": false,
-        "mentions": []
-      },
-      "first_seen": "2026-12-09",
-      "is_new": false
-    },
-    {
-      "key": "DELRAY|case|261592",
-      "type": "address",
-      "title": "Consider amendments to land development regulations regarding workforce housing in-lieu payments",
-      "address": "26-1592",
-      "munis": [
-        "DELRAY"
-      ],
-      "muni_names": "City of Delray Beach",
-      "body": "City Commission",
-      "kind": "incentive_abatement",
-      "kind_label": "Incentive or abatement",
-      "group": "land",
-      "signals": [
-        {
-          "id": "kind",
-          "label": "Incentive or abatement",
-          "tone": "warn"
-        },
-        {
-          "id": "upcoming",
-          "label": "On Dec 15 agenda",
-          "tone": "success"
-        }
-      ],
-      "hypothesis": false,
-      "hypothesis_text": null,
-      "hook": "A resolution considering amendments to land development regulations regarding payments to the Housing Trust Fund in lieu of workforce housing and extending the pending ordinance doctrine.",
-      "evidence": {
-        "quote": "RESOLUTION NO. 195-26: A RESOLUTION OF THE CITY COMMISSION OF THE CITY OF DELRAY BEACH, FLORIDA, RECOGNIZING THAT THE CITY OF DELRAY BEACH IS CONSIDERING AMENDMENTS TO THE CITY\u2019S LAND DEVELOPMENT REGULATIONS",
-        "page": null,
-        "verified": true,
-        "date": "2026-12-15",
-        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4634&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
-      },
-      "timeline": [
-        {
-          "date": "2026-12-15",
-          "body": "City Commission",
-          "action": "approve",
-          "summary": "A resolution considering amendments to land development regulations regarding payments to the Housing Trust Fund in lieu of workforce housing and extending the pending ordinance doctrine.",
-          "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4634&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314",
-          "addresses": []
-        }
-      ],
-      "appearance_count": 1,
-      "first_date": "2026-12-15",
-      "latest_date": "2026-12-15",
-      "next_date": "2026-12-15",
-      "next_body_meeting": {
-        "date": "2026-12-14",
-        "title": "City Commission",
-        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4790&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
-      },
-      "entities": [],
-      "amount": null,
-      "questions": [
-        "What is the dollar value of the incentive, and over how many years?",
-        "What does the recipient have to deliver, and who checks?"
-      ],
-      "score": 43,
-      "web": {
-        "checked": false,
-        "mentions": []
-      },
-      "first_seen": "2026-12-09",
-      "is_new": false
-    },
-    {
       "key": "DELRAY|addr|800 sw 8th ave",
       "type": "address",
-      "title": "Add Delray Beach Memorial Gardens Municipal Cemetery to local register of historic places",
+      "title": "Ordinance to Add Delray Beach Memorial Gardens Municipal Cemetery to Local Register of Historic Places",
       "address": "800 SW 8th Avenue",
       "munis": [
         "DELRAY"
@@ -1412,9 +1405,9 @@
       ],
       "hypothesis": false,
       "hypothesis_text": null,
-      "hook": "An ordinance amending the land development regulations to add the Delray Beach Memorial Gardens Municipal Cemetery to the Local Register of Historic Places. On agendas 2 times since Nov 16.",
+      "hook": "An ordinance amending land development regulations to add the Delray Beach Memorial Gardens Municipal Cemetery to the Local Register of Historic Places. On agendas 2 times since Nov 16.",
       "evidence": {
-        "quote": "ORDINANCE NO. 50-26: AN ORDINANCE OF THE CITY COMMISSION OF THE CITY OF DELRAY BEACH, FLORIDA, AMENDING THE LAND DEVELOPMENT REGULATIONS... TO ADD THE DELRAY BEACH MEMORIAL GARDENS MUNICIPAL CEMETERY... TO THE LOCAL REGISTER OF HISTORIC PLACES",
+        "quote": "ORDINANCE NO. 50-26: AN ORDINANCE OF THE CITY COMMISSION OF THE CITY OF DELRAY BEACH, FLORIDA, AMENDING THE LAND DEVELOPMENT REGULATIONS... TO ADD THE DELRAY BEACH MEMORIAL GARDENS MUNICIPAL CEMETERY, LOCATED AT 800 SW 8TH AVENUE... TO THE LOCAL REGISTER OF HISTORIC PLACES",
         "page": null,
         "verified": false,
         "date": "2026-12-15",
@@ -1435,7 +1428,7 @@
           "date": "2026-12-15",
           "body": "City Commission",
           "action": "first reading",
-          "summary": "An ordinance amending the land development regulations to add the Delray Beach Memorial Gardens Municipal Cemetery to the Local Register of Historic Places.",
+          "summary": "An ordinance amending land development regulations to add the Delray Beach Memorial Gardens Municipal Cemetery to the Local Register of Historic Places.",
           "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4634&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314",
           "addresses": [
             "800 SW 8th Avenue"
@@ -1468,20 +1461,20 @@
     {
       "key": "DELRAY|addr|37 w atlantic ave",
       "type": "address",
-      "title": "Accept landscape maintenance agreements and pedestrian easement for City Center Delray",
+      "title": "Acceptance of Landscape Maintenance and Easement Agreements for City Center Delray",
       "address": "37 West Atlantic Avenue",
       "munis": [
         "DELRAY"
       ],
       "muni_names": "City of Delray Beach",
       "body": "City Commission",
-      "kind": "easement",
-      "kind_label": "Easement",
-      "group": "land",
+      "kind": "other",
+      "kind_label": "Property item",
+      "group": "development",
       "signals": [
         {
           "id": "kind",
-          "label": "Easement",
+          "label": "Property item",
           "tone": "info"
         },
         {
@@ -1502,7 +1495,7 @@
       ],
       "hypothesis": true,
       "hypothesis_text": "Easements and maintenance agreements are often conditions of a site plan approval. Look for the project behind them.",
-      "hook": "Acceptance of landscape maintenance agreements and a pedestrian clear zone easement for the property known as City Center Delray. On agendas 2 times since Oct 13.",
+      "hook": "Acceptance of landscape maintenance agreements and a pedestrian clear zone easement agreement for the property known as City Center Delray. On agendas 2 times since Oct 13.",
       "evidence": {
         "quote": "ITEM 1 - ACCEPTANCE OF A LANDSCAPE MAINTENANCE AGREEMENT (LMA) ALONG WEST ATLANTIC AVENUE AND NORTH SWINTON AVENUE FOR THE PROPERTY KNOWN AS CITY CENTER DELRAY LOCATED AT 37 WEST ATLANTIC AVENUE.",
         "page": null,
@@ -1524,8 +1517,8 @@
         {
           "date": "2026-12-15",
           "body": "City Commission",
-          "action": "accept",
-          "summary": "Acceptance of landscape maintenance agreements and a pedestrian clear zone easement for the property known as City Center Delray.",
+          "action": "approve",
+          "summary": "Acceptance of landscape maintenance agreements and a pedestrian clear zone easement agreement for the property known as City Center Delray.",
           "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4634&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314",
           "addresses": [
             "37 West Atlantic Avenue"
@@ -1544,11 +1537,158 @@
       "entities": [],
       "amount": null,
       "questions": [
-        "Which project requires this easement?",
-        "Who owns the property and who benefits?",
-        "Is this a condition of a development approval?"
+        "Who owns the property and who is the applicant?",
+        "What is the next decision and when?"
       ],
-      "score": 35,
+      "score": 29,
+      "web": {
+        "checked": false,
+        "mentions": []
+      },
+      "first_seen": "2026-12-09",
+      "is_new": false
+    },
+    {
+      "key": "DELRAY|case|261534",
+      "type": "address",
+      "title": "Approval of Additional Spending for Construction Engineering Services for Thomas Street Stormwater Pump Station",
+      "address": "26-1534",
+      "munis": [
+        "DELRAY"
+      ],
+      "muni_names": "City of Delray Beach",
+      "body": "City Commission",
+      "kind": "other",
+      "kind_label": "Property item",
+      "group": "development",
+      "signals": [
+        {
+          "id": "kind",
+          "label": "Property item",
+          "tone": "info"
+        },
+        {
+          "id": "upcoming",
+          "label": "On Dec 15 agenda",
+          "tone": "success"
+        },
+        {
+          "id": "amount",
+          "label": "$560K",
+          "tone": "info"
+        }
+      ],
+      "hypothesis": false,
+      "hypothesis_text": null,
+      "hook": "Approval of additional spending for construction engineering and inspection services for the Thomas Street Stormwater Pump Station replacement project.",
+      "evidence": {
+        "quote": "APPROVAL OF ADDITIONAL SPENDING FOR AGREEMENT RFQ NO. 2023-048 WITH MOCK, ROOS & ASSOCIATES, INC. FOR CONSTRUCTION ENGINEERING, AND INSPECTION (CEI) SERVICES IN THE AMOUNT OF $560,000",
+        "page": null,
+        "verified": false,
+        "date": "2026-12-15",
+        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4634&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
+      },
+      "timeline": [
+        {
+          "date": "2026-12-15",
+          "body": "City Commission",
+          "action": "approve",
+          "summary": "Approval of additional spending for construction engineering and inspection services for the Thomas Street Stormwater Pump Station replacement project.",
+          "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4634&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314",
+          "addresses": []
+        }
+      ],
+      "appearance_count": 1,
+      "first_date": "2026-12-15",
+      "latest_date": "2026-12-15",
+      "next_date": "2026-12-15",
+      "next_body_meeting": {
+        "date": "2026-12-14",
+        "title": "City Commission",
+        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4790&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
+      },
+      "entities": [
+        {
+          "name": "Mock, Roos & Associates, Inc.",
+          "role": "engineer"
+        }
+      ],
+      "amount": 560000,
+      "questions": [
+        "Who owns the property and who is the applicant?",
+        "What is the next decision and when?"
+      ],
+      "score": 29,
+      "web": {
+        "checked": false,
+        "mentions": []
+      },
+      "first_seen": "2026-12-13",
+      "is_new": true
+    },
+    {
+      "key": "DELRAY|addr|334 palm trl",
+      "type": "address",
+      "title": "Acceptance of a Right-of-Way Dedication for Palm Trail",
+      "address": "334 Palm Trail",
+      "munis": [
+        "DELRAY"
+      ],
+      "muni_names": "City of Delray Beach",
+      "body": "City Commission",
+      "kind": "other",
+      "kind_label": "Property item",
+      "group": "development",
+      "signals": [
+        {
+          "id": "kind",
+          "label": "Property item",
+          "tone": "info"
+        },
+        {
+          "id": "upcoming",
+          "label": "On Dec 15 agenda",
+          "tone": "success"
+        }
+      ],
+      "hypothesis": false,
+      "hypothesis_text": null,
+      "hook": "Acceptance of a right-of-way dedication for Palm Trail located at the property addressed as 334 Palm Trail.",
+      "evidence": {
+        "quote": "ACCEPTANCE OF A RIGHT-OF-WAY DEDICATION FOR PALM TRAIL LOCATED AT THE PROPERTY ADDRESSED AS 334 PALM TRAIL.",
+        "page": null,
+        "verified": true,
+        "date": "2026-12-15",
+        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4634&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
+      },
+      "timeline": [
+        {
+          "date": "2026-12-15",
+          "body": "City Commission",
+          "action": "approve",
+          "summary": "Acceptance of a right-of-way dedication for Palm Trail located at the property addressed as 334 Palm Trail.",
+          "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4634&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314",
+          "addresses": [
+            "334 Palm Trail"
+          ]
+        }
+      ],
+      "appearance_count": 1,
+      "first_date": "2026-12-15",
+      "latest_date": "2026-12-15",
+      "next_date": "2026-12-15",
+      "next_body_meeting": {
+        "date": "2026-12-14",
+        "title": "City Commission",
+        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4790&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
+      },
+      "entities": [],
+      "amount": null,
+      "questions": [
+        "Who owns the property and who is the applicant?",
+        "What is the next decision and when?"
+      ],
+      "score": 19,
       "web": {
         "checked": false,
         "mentions": []
@@ -1559,38 +1699,33 @@
     {
       "key": "DELRAY|case|261515",
       "type": "address",
-      "title": "Accept general utility easement agreement for parcel at East Atlantic Avenue and Salina Avenue",
+      "title": "Acceptance of a General Utility Easement Agreement at E Atlantic Avenue and Salina Avenue",
       "address": "26-1515",
       "munis": [
         "DELRAY"
       ],
       "muni_names": "City of Delray Beach",
       "body": "City Commission",
-      "kind": "easement",
-      "kind_label": "Easement",
-      "group": "land",
+      "kind": "other",
+      "kind_label": "Property item",
+      "group": "development",
       "signals": [
         {
           "id": "kind",
-          "label": "Easement",
+          "label": "Property item",
           "tone": "info"
         },
         {
           "id": "upcoming",
           "label": "On Dec 15 agenda",
           "tone": "success"
-        },
-        {
-          "id": "public_easement",
-          "label": "Easements or state-road agreement",
-          "tone": "info"
         }
       ],
-      "hypothesis": true,
-      "hypothesis_text": "Easements and maintenance agreements are often conditions of a site plan approval. Look for the project behind them.",
-      "hook": "Acceptance of a general utility easement agreement for an unaddressed parcel.",
+      "hypothesis": false,
+      "hypothesis_text": null,
+      "hook": "Acceptance of a general utility easement agreement for an unaddressed parcel located at E Atlantic Avenue and Salina Avenue.",
       "evidence": {
-        "quote": "ACCEPTANCE OF A GENERAL UTILITY EASEMENT AGREEMENT FOR AN UNADDRESSED PARCEL LOCATED AT E ATLANTIC AVENUE AND SALINA AVENUE",
+        "quote": "ACCEPTANCE OF A GENERAL UTILITY EASEMENT AGREEMENT FOR AN UNADDRESSED PARCEL LOCATED AT E ATLANTIC AVENUE AND SALINA AVENUE (PROPERTY CONTROL NUMBER 12-43-46-16-28-001-0191)",
         "page": null,
         "verified": true,
         "date": "2026-12-15",
@@ -1600,8 +1735,8 @@
         {
           "date": "2026-12-15",
           "body": "City Commission",
-          "action": "accept",
-          "summary": "Acceptance of a general utility easement agreement for an unaddressed parcel.",
+          "action": "approve",
+          "summary": "Acceptance of a general utility easement agreement for an unaddressed parcel located at E Atlantic Avenue and Salina Avenue.",
           "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4634&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314",
           "addresses": []
         }
@@ -1618,11 +1753,292 @@
       "entities": [],
       "amount": null,
       "questions": [
-        "Which project requires this easement?",
-        "Who owns the property and who benefits?",
-        "Is this a condition of a development approval?"
+        "Who owns the property and who is the applicant?",
+        "What is the next decision and when?"
       ],
-      "score": 25,
+      "score": 19,
+      "web": {
+        "checked": false,
+        "mentions": []
+      },
+      "first_seen": "2026-12-09",
+      "is_new": false
+    },
+    {
+      "key": "DELRAY|case|261550",
+      "type": "address",
+      "title": "Approval of Additional Design Services Spending for Pompey Park Community Center Project",
+      "address": "26-1550",
+      "munis": [
+        "DELRAY"
+      ],
+      "muni_names": "City of Delray Beach",
+      "body": "City Commission",
+      "kind": "other",
+      "kind_label": "Property item",
+      "group": "development",
+      "signals": [
+        {
+          "id": "kind",
+          "label": "Property item",
+          "tone": "info"
+        },
+        {
+          "id": "upcoming",
+          "label": "On Dec 15 agenda",
+          "tone": "success"
+        }
+      ],
+      "hypothesis": false,
+      "hypothesis_text": null,
+      "hook": "Approval of additional spending for design services for the Pompey Park Community Center & Campus Improvements Project.",
+      "evidence": {
+        "quote": "APPROVAL OF ADDITIONAL SPENDING FOR AGREEMENT RFQ NO. 2019-050 WITH JUSTIN ARCHITECTS, P.A. FOR DESIGN SERVICES FOR THE POMPEY PARK COMMUNITY CENTER & CAMPUS IMPROVEMENTS PROJECT IN THE AMOUNT OF $349,836.65",
+        "page": null,
+        "verified": false,
+        "date": "2026-12-15",
+        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4634&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
+      },
+      "timeline": [
+        {
+          "date": "2026-12-15",
+          "body": "City Commission",
+          "action": "approve",
+          "summary": "Approval of additional spending for design services for the Pompey Park Community Center & Campus Improvements Project.",
+          "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4634&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314",
+          "addresses": []
+        }
+      ],
+      "appearance_count": 1,
+      "first_date": "2026-12-15",
+      "latest_date": "2026-12-15",
+      "next_date": "2026-12-15",
+      "next_body_meeting": {
+        "date": "2026-12-14",
+        "title": "City Commission",
+        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4790&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
+      },
+      "entities": [
+        {
+          "name": "Justin Architects, P.A.",
+          "role": "architect"
+        }
+      ],
+      "amount": null,
+      "questions": [
+        "Who owns the property and who is the applicant?",
+        "What is the next decision and when?"
+      ],
+      "score": 19,
+      "web": {
+        "checked": false,
+        "mentions": []
+      },
+      "first_seen": "2026-12-13",
+      "is_new": true
+    },
+    {
+      "key": "DELRAY|case|261552",
+      "type": "address",
+      "title": "Approval of Construction Services Amendment for Thomas Street Stormwater Pump Station Project",
+      "address": "26-1552",
+      "munis": [
+        "DELRAY"
+      ],
+      "muni_names": "City of Delray Beach",
+      "body": "City Commission",
+      "kind": "other",
+      "kind_label": "Property item",
+      "group": "development",
+      "signals": [
+        {
+          "id": "kind",
+          "label": "Property item",
+          "tone": "info"
+        },
+        {
+          "id": "upcoming",
+          "label": "On Dec 15 agenda",
+          "tone": "success"
+        }
+      ],
+      "hypothesis": false,
+      "hypothesis_text": null,
+      "hook": "Approval of Amendment No. 1 for construction services for the Thomas Street Stormwater Pump Station Replacement Project, bringing the revised total to $16,921,552.57.",
+      "evidence": {
+        "quote": "APPROVAL OF AMENDMENT NO. 1 TO AGREEMENT ITBC NO. 2024-040 WITH MAN-CON, INC. FOR CONSTRUCTION SERVICES FOR THE THOMAS STREET STORMWATER PUMP STATION REPLACEMENT PROJECT IN THE AMOUNT OF $857,178.57",
+        "page": null,
+        "verified": true,
+        "date": "2026-12-15",
+        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4634&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
+      },
+      "timeline": [
+        {
+          "date": "2026-12-15",
+          "body": "City Commission",
+          "action": "approve",
+          "summary": "Approval of Amendment No. 1 for construction services for the Thomas Street Stormwater Pump Station Replacement Project, bringing the revised total to $16,921,552.57.",
+          "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4634&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314",
+          "addresses": []
+        }
+      ],
+      "appearance_count": 1,
+      "first_date": "2026-12-15",
+      "latest_date": "2026-12-15",
+      "next_date": "2026-12-15",
+      "next_body_meeting": {
+        "date": "2026-12-14",
+        "title": "City Commission",
+        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4790&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
+      },
+      "entities": [
+        {
+          "name": "Man-Con, Inc.",
+          "role": "contractor"
+        }
+      ],
+      "amount": null,
+      "questions": [
+        "Who owns the property and who is the applicant?",
+        "What is the next decision and when?"
+      ],
+      "score": 19,
+      "web": {
+        "checked": false,
+        "mentions": []
+      },
+      "first_seen": "2026-12-13",
+      "is_new": true
+    },
+    {
+      "key": "DELRAY|case|261457",
+      "type": "address",
+      "title": "Report of Appealable Development Application Actions",
+      "address": "26-1457",
+      "munis": [
+        "DELRAY"
+      ],
+      "muni_names": "City of Delray Beach",
+      "body": "City Commission",
+      "kind": "other",
+      "kind_label": "Property item",
+      "group": "development",
+      "signals": [
+        {
+          "id": "kind",
+          "label": "Property item",
+          "tone": "info"
+        },
+        {
+          "id": "upcoming",
+          "label": "On Dec 15 agenda",
+          "tone": "success"
+        }
+      ],
+      "hypothesis": false,
+      "hypothesis_text": null,
+      "hook": "A report covering appealable development application actions taken between December 1, 2026, and December 8, 2026.",
+      "evidence": {
+        "quote": "REPORT OF APPEALABLE DEVELOPMENT APPLICATION ACTIONS DECEMBER 1, 2026, THROUGH DECEMBER 8, 2026.",
+        "page": null,
+        "verified": true,
+        "date": "2026-12-15",
+        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4634&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
+      },
+      "timeline": [
+        {
+          "date": "2026-12-15",
+          "body": "City Commission",
+          "action": "report",
+          "summary": "A report covering appealable development application actions taken between December 1, 2026, and December 8, 2026.",
+          "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4634&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314",
+          "addresses": []
+        }
+      ],
+      "appearance_count": 1,
+      "first_date": "2026-12-15",
+      "latest_date": "2026-12-15",
+      "next_date": "2026-12-15",
+      "next_body_meeting": {
+        "date": "2026-12-14",
+        "title": "City Commission",
+        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4790&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
+      },
+      "entities": [],
+      "amount": null,
+      "questions": [
+        "Who owns the property and who is the applicant?",
+        "What is the next decision and when?"
+      ],
+      "score": 19,
+      "web": {
+        "checked": false,
+        "mentions": []
+      },
+      "first_seen": "2026-12-13",
+      "is_new": true
+    },
+    {
+      "key": "DELRAY|case|261592",
+      "type": "address",
+      "title": "Resolution Regarding Workforce Housing In-Lieu Fee Amendments and Pending Ordinance Doctrine Extension",
+      "address": "26-1592",
+      "munis": [
+        "DELRAY"
+      ],
+      "muni_names": "City of Delray Beach",
+      "body": "City Commission",
+      "kind": "other",
+      "kind_label": "Property item",
+      "group": "development",
+      "signals": [
+        {
+          "id": "kind",
+          "label": "Property item",
+          "tone": "info"
+        },
+        {
+          "id": "upcoming",
+          "label": "On Dec 15 agenda",
+          "tone": "success"
+        }
+      ],
+      "hypothesis": false,
+      "hypothesis_text": null,
+      "hook": "A resolution considering amendments to Land Development Regulations regarding payments to the Housing Trust Fund in lieu of workforce housing, extending the pending ordinance doctrine, and deferring workforce housing in-lieu requests.",
+      "evidence": {
+        "quote": "RESOLUTION NO. 195-26: A RESOLUTION OF THE CITY COMMISSION OF THE CITY OF DELRAY BEACH, FLORIDA, RECOGNIZING THAT THE CITY OF DELRAY BEACH IS CONSIDERING AMENDMENTS TO THE CITY\u2019S LAND DEVELOPMENT REGULATIONS REGARDING PAYMENTS TO THE CITY OF DELRAY BEACH HOUSING TRUST FUND",
+        "page": null,
+        "verified": true,
+        "date": "2026-12-15",
+        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4634&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
+      },
+      "timeline": [
+        {
+          "date": "2026-12-15",
+          "body": "City Commission",
+          "action": "approve",
+          "summary": "A resolution considering amendments to Land Development Regulations regarding payments to the Housing Trust Fund in lieu of workforce housing, extending the pending ordinance doctrine, and deferring workforce housing in-lieu requests.",
+          "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4634&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314",
+          "addresses": []
+        }
+      ],
+      "appearance_count": 1,
+      "first_date": "2026-12-15",
+      "latest_date": "2026-12-15",
+      "next_date": "2026-12-15",
+      "next_body_meeting": {
+        "date": "2026-12-14",
+        "title": "City Commission",
+        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4790&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
+      },
+      "entities": [],
+      "amount": null,
+      "questions": [
+        "Who owns the property and who is the applicant?",
+        "What is the next decision and when?"
+      ],
+      "score": 19,
       "web": {
         "checked": false,
         "mentions": []
@@ -1962,7 +2378,7 @@
         "mentions": []
       },
       "first_seen": "2026-12-12",
-      "is_new": true
+      "is_new": false
     },
     {
       "key": "ENTITY|chen moore and associates",
@@ -3030,119 +3446,6 @@
         "mentions": []
       },
       "first_seen": "2026-12-09",
-      "is_new": false
-    },
-    {
-      "key": "WPB|addr|401 clematis st",
-      "type": "address",
-      "title": "Plans and Plats Review Committee meeting regarding development applications in West Palm Beach",
-      "address": "401 Clematis St, Floor 2, West Palm Beach, FL 33401",
-      "munis": [
-        "WPB"
-      ],
-      "muni_names": "City of West Palm Beach",
-      "body": "Plans & Plats Review Committee",
-      "kind": "site_plan",
-      "kind_label": "Site plan",
-      "group": "development",
-      "signals": [
-        {
-          "id": "kind",
-          "label": "Site plan",
-          "tone": "info"
-        },
-        {
-          "id": "repeat",
-          "label": "On 5 agendas",
-          "tone": "warn"
-        },
-        {
-          "id": "wording_changed",
-          "label": "Agenda wording changed",
-          "tone": "warn"
-        }
-      ],
-      "hypothesis": false,
-      "hypothesis_text": null,
-      "hook": "The Plans & Plats Review Committee held a meeting at City Hall to review planning and plat applications. On agendas 5 times since Jul 6. The agenda wording differs between Jul 6 and Nov 12. Compare the two entries.",
-      "evidence": {
-        "quote": "Plans & Plats Review Committee When Thursday, November 12, 2026 | 01:00 PM Location City Hall, 2nd Floor Open Planning Area, 401 Clematis St, Floor 2, 33401",
-        "page": null,
-        "verified": true,
-        "date": "2026-11-12",
-        "link": "https://www.wpb.org/Events-Folder/2026/111226-PPRC"
-      },
-      "timeline": [
-        {
-          "date": "2026-07-06",
-          "body": "City Commission Meeting",
-          "action": "public hearing",
-          "summary": "The City of West Palm Beach published the City Commission meeting agenda for July 6, 2026, held at the Commission Chambers.",
-          "link": "https://www.wpb.org/Events-Folder/2026/City-Commission-Meeting-2026",
-          "addresses": [
-            "401 Clematis Street"
-          ]
-        },
-        {
-          "date": "2026-07-21",
-          "body": "Planning Board",
-          "action": "public hearing",
-          "summary": "The Planning Board of the City of West Palm Beach is scheduled to hold a meeting at City Hall, City Commission Chambers.",
-          "link": "https://www.wpb.org/Events-Folder/2026/072126-PB",
-          "addresses": [
-            "401 Clematis St, 33401"
-          ]
-        },
-        {
-          "date": "2026-07-23",
-          "body": "Plans & Plats Review Committee",
-          "action": "public hearing",
-          "summary": "The Plans & Plats Review Committee is holding a meeting at City Hall to review planning and platting items.",
-          "link": "https://www.wpb.org/Events-Folder/2026/072326-PPRC",
-          "addresses": [
-            "401 Clematis St, Floor 2, 33401"
-          ]
-        },
-        {
-          "date": "2026-08-13",
-          "body": "Plans & Plats Review Committee",
-          "action": "public hearing",
-          "summary": "The Plans & Plats Review Committee will hold a meeting on Thursday, August 13, 2026, at City Hall to review planning matters.",
-          "link": "https://www.wpb.org/Events-Folder/2026/081326-PPRC",
-          "addresses": [
-            "401 Clematis St, Floor 2, 33401"
-          ]
-        },
-        {
-          "date": "2026-11-12",
-          "body": "Plans & Plats Review Committee",
-          "action": "public hearing",
-          "summary": "The Plans & Plats Review Committee held a meeting at City Hall to review planning and plat applications.",
-          "link": "https://www.wpb.org/Events-Folder/2026/111226-PPRC",
-          "addresses": [
-            "401 Clematis St, Floor 2, West Palm Beach, FL 33401"
-          ]
-        }
-      ],
-      "appearance_count": 5,
-      "first_date": "2026-07-06",
-      "latest_date": "2026-11-12",
-      "next_date": null,
-      "next_body_meeting": null,
-      "entities": [],
-      "amount": null,
-      "questions": [
-        "What changed between the Jul 6 and Nov 12 versions of this item?",
-        "Who is the developer, and what is the unit count or square footage?",
-        "What conditions were attached to the approval?",
-        "What do the traffic and drainage reviews say?"
-      ],
-      "score": 60,
-      "web": {
-        "checked": false,
-        "mentions": []
-      },
-      "first_seen": "2026-11-21",
       "is_new": false
     },
     {
@@ -4373,7 +4676,7 @@
         "mentions": []
       },
       "first_seen": "2026-12-12",
-      "is_new": true
+      "is_new": false
     },
     {
       "key": "MANALAPAN|case|ORDINANCE401",
@@ -4446,7 +4749,7 @@
         "mentions": []
       },
       "first_seen": "2026-12-12",
-      "is_new": true
+      "is_new": false
     },
     {
       "key": "MANALAPAN|case|ORDINANCE402",
@@ -4519,7 +4822,7 @@
         "mentions": []
       },
       "first_seen": "2026-12-12",
-      "is_new": true
+      "is_new": false
     },
     {
       "key": "MANALAPAN|case|ORDINANCE403",
@@ -4592,7 +4895,7 @@
         "mentions": []
       },
       "first_seen": "2026-12-12",
-      "is_new": true
+      "is_new": false
     },
     {
       "key": "NPB|addr|2585 conroy dr",
@@ -5351,355 +5654,6 @@
         "mentions": []
       },
       "first_seen": "2026-12-07",
-      "is_new": false
-    },
-    {
-      "key": "DELRAY|addr|755 se 7th ave",
-      "type": "address",
-      "title": "Variance request for garage conversion and front setback parking at SE 7th Avenue",
-      "address": "755 SE 7th Avenue",
-      "munis": [
-        "DELRAY"
-      ],
-      "muni_names": "City of Delray Beach",
-      "body": "Board of Adjustment",
-      "kind": "variance",
-      "kind_label": "Variance",
-      "group": "zoning",
-      "signals": [
-        {
-          "id": "kind",
-          "label": "Variance",
-          "tone": "info"
-        },
-        {
-          "id": "repeat",
-          "label": "On 2 agendas",
-          "tone": "info"
-        },
-        {
-          "id": "tabled",
-          "label": "Tabled or continued",
-          "tone": "warn"
-        }
-      ],
-      "hypothesis": false,
-      "hypothesis_text": null,
-      "hook": "The applicant is seeking a variance from off-street parking regulations to allow a required parking space within the front setback as part of converting half of a garage to habitable space. On agendas 2 times since Sep 3. It was tabled or continued at least once.",
-      "evidence": {
-        "quote": "Consideration of a variance request from Land Development Regulations (LDR) Section 4.6.9(C)(2)(a)",
-        "page": null,
-        "verified": true,
-        "date": "2026-11-05",
-        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4468&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
-      },
-      "timeline": [
-        {
-          "date": "2026-09-03",
-          "body": "Board of Adjustment",
-          "action": "continued",
-          "summary": "Consideration of a variance request to reduce the minimum required off-street parking from two spaces to zero by converting an attached two-car garage to habitable floor area.",
-          "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4466&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314",
-          "addresses": [
-            "755 SE 7th Avenue"
-          ]
-        },
-        {
-          "date": "2026-11-05",
-          "body": "Board of Adjustment",
-          "action": "Consideration of a variance request",
-          "summary": "The applicant is seeking a variance from off-street parking regulations to allow a required parking space within the front setback as part of converting half of a garage to habitable space.",
-          "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4468&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314",
-          "addresses": [
-            "755 SE 7th Avenue"
-          ]
-        }
-      ],
-      "appearance_count": 2,
-      "first_date": "2026-09-03",
-      "latest_date": "2026-11-05",
-      "next_date": null,
-      "next_body_meeting": null,
-      "entities": [
-        {
-          "name": "Chimino Anthony D. Trust",
-          "role": "owner"
-        },
-        {
-          "name": "Smith Elizabeth R. Trust",
-          "role": "owner"
-        },
-        {
-          "name": "Andres Torres",
-          "role": "applicant"
-        },
-        {
-          "name": "Cesar Torres Construction, LLC",
-          "role": "contractor"
-        },
-        {
-          "name": "Chimino Anthony D. Trust & Smith Elizabeth R. Trust",
-          "role": "owner"
-        }
-      ],
-      "amount": null,
-      "questions": [
-        "Why was the item tabled or continued?",
-        "What exactly is being waived, and what did staff recommend?",
-        "Who is the applicant and what do they plan to build or change?",
-        "Have there been code or permit issues at this address?"
-      ],
-      "score": 38,
-      "web": {
-        "checked": false,
-        "mentions": []
-      },
-      "first_seen": "2026-12-09",
-      "is_new": false
-    },
-    {
-      "key": "DELRAY|addr|219 nw 12th st",
-      "type": "address",
-      "title": "Approve land development regulations waiver for 219 Northwest 12th Street",
-      "address": "219 Northwest 12th Street",
-      "munis": [
-        "DELRAY"
-      ],
-      "muni_names": "City of Delray Beach",
-      "body": "City Commission",
-      "kind": "variance",
-      "kind_label": "Variance",
-      "group": "zoning",
-      "signals": [
-        {
-          "id": "kind",
-          "label": "Variance",
-          "tone": "info"
-        },
-        {
-          "id": "repeat",
-          "label": "On 2 agendas",
-          "tone": "info"
-        },
-        {
-          "id": "tabled",
-          "label": "Tabled or continued",
-          "tone": "warn"
-        }
-      ],
-      "hypothesis": false,
-      "hypothesis_text": null,
-      "hook": "Approval of a waiver to land development regulations to allow a floor area ratio of 0.41 and upper floor area of 102 percent at 219 Northwest 12th Street. On agendas 2 times since Nov 2. It was tabled or continued at least once.",
-      "evidence": {
-        "quote": "RESOLUTION NO. 153-26: A RESOLUTION OF THE CITY COMMISSION OF THE CITY OF DELRAY BEACH, FLORIDA, APPROVING A WAIVER TO SECTION 4.4.3(F)(2)(B) OF THE LAND DEVELOPMENT REGULATIONS",
-        "page": null,
-        "verified": true,
-        "date": "2026-11-17",
-        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4632&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
-      },
-      "timeline": [
-        {
-          "date": "2026-11-02",
-          "body": "City Commission",
-          "action": "table",
-          "summary": "Resolution requesting approval of land development regulation waivers for a floor area ratio of 0.41 and upper floor area at 219 Northwest 12th Street.",
-          "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4631&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314",
-          "addresses": [
-            "219 Northwest 12th Street"
-          ]
-        },
-        {
-          "date": "2026-11-17",
-          "body": "City Commission",
-          "action": "approve",
-          "summary": "Approval of a waiver to land development regulations to allow a floor area ratio of 0.41 and upper floor area of 102 percent at 219 Northwest 12th Street.",
-          "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4632&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314",
-          "addresses": [
-            "219 Northwest 12th Street"
-          ]
-        }
-      ],
-      "appearance_count": 2,
-      "first_date": "2026-11-02",
-      "latest_date": "2026-11-17",
-      "next_date": null,
-      "next_body_meeting": {
-        "date": "2026-12-14",
-        "title": "City Commission",
-        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4790&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
-      },
-      "entities": [],
-      "amount": null,
-      "questions": [
-        "Why was the item tabled or continued?",
-        "What exactly is being waived, and what did staff recommend?",
-        "Who is the applicant and what do they plan to build or change?",
-        "Have there been code or permit issues at this address?"
-      ],
-      "score": 38,
-      "web": {
-        "checked": false,
-        "mentions": []
-      },
-      "first_seen": "2026-12-09",
-      "is_new": false
-    },
-    {
-      "key": "WESTLAKE|case|ORDINANCENO202611",
-      "type": "address",
-      "title": "Second reading for ordinance establishing regulations and definitions for synthetic turf",
-      "address": "Ordinance No. 2026-11",
-      "munis": [
-        "WESTLAKE"
-      ],
-      "muni_names": "City of Westlake",
-      "body": "City Council Regular Meeting",
-      "kind": "comp_plan_amendment",
-      "kind_label": "Comp plan change",
-      "group": "zoning",
-      "signals": [
-        {
-          "id": "kind",
-          "label": "Comp plan change",
-          "tone": "warn"
-        },
-        {
-          "id": "repeat",
-          "label": "On 2 agendas",
-          "tone": "info"
-        }
-      ],
-      "hypothesis": false,
-      "hypothesis_text": null,
-      "hook": "The City Council is holding a second reading on an ordinance to amend the code of ordinances to establish a definition and regulations for synthetic turf. On agendas 2 times since Nov 10.",
-      "evidence": {
-        "quote": "SECOND READING Ordinance No. 2026-11 - Synthetic Turf Regulations",
-        "page": 2,
-        "verified": true,
-        "date": "2026-12-01",
-        "link": "https://mccmeetings.blob.core.usgovcloudapi.net/westlakefl-pubu/MEET-Agenda-2634067dfa81411f9a3044268d339bb6.pdf"
-      },
-      "timeline": [
-        {
-          "date": "2026-11-10",
-          "body": "City Council Regular Meeting",
-          "action": "first reading",
-          "summary": "An ordinance is introduced to amend landscaping and general code provisions to establish a definition and regulations for synthetic turf.",
-          "link": "https://mccmeetings.blob.core.usgovcloudapi.net/westlakefl-pubu/MEET-Agenda-03996a538be94d01a43e193b329b39f0.pdf",
-          "addresses": []
-        },
-        {
-          "date": "2026-12-01",
-          "body": "City Council Regular Meeting",
-          "action": "second reading",
-          "summary": "The City Council is holding a second reading on an ordinance to amend the code of ordinances to establish a definition and regulations for synthetic turf.",
-          "link": "https://mccmeetings.blob.core.usgovcloudapi.net/westlakefl-pubu/MEET-Agenda-2634067dfa81411f9a3044268d339bb6.pdf",
-          "addresses": []
-        }
-      ],
-      "appearance_count": 2,
-      "first_date": "2026-11-10",
-      "latest_date": "2026-12-01",
-      "next_date": null,
-      "next_body_meeting": {
-        "date": "2027-01-05",
-        "title": "City Council Regular Meeting",
-        "link": "https://www.westlakegov.com/meetings"
-      },
-      "entities": [],
-      "amount": null,
-      "questions": [
-        "Which parcels does this affect and who owns them?",
-        "What density or use change does it allow?",
-        "Is a specific developer behind the request?"
-      ],
-      "score": 38,
-      "web": {
-        "checked": false,
-        "mentions": []
-      },
-      "first_seen": "2026-12-07",
-      "is_new": false
-    },
-    {
-      "key": "RIVBEACH|addr|1851 broadway",
-      "type": "address",
-      "title": "Approve transfer of city-owned real property to the Riviera Beach Community Redevelopment Agency",
-      "address": "1851 Broadway",
-      "munis": [
-        "RIVBEACH"
-      ],
-      "muni_names": "City of Riviera Beach",
-      "body": "Event,City Council",
-      "kind": "cra_property",
-      "kind_label": "CRA property",
-      "group": "land",
-      "signals": [
-        {
-          "id": "kind",
-          "label": "CRA property",
-          "tone": "info"
-        },
-        {
-          "id": "repeat",
-          "label": "On 2 agendas",
-          "tone": "info"
-        }
-      ],
-      "hypothesis": false,
-      "hypothesis_text": null,
-      "hook": "The city is authorizing the transfer of certain city-owned real property to the CRA to consolidate with CRA-owned property for the proposed 1851 Development. On agendas 2 times since Oct 7.",
-      "evidence": {
-        "quote": "Resolution Number 122-26: A Resolution of the City Council of the City of Riviera Beach, Florida, authorizing the transfer of certain City-Owned real property to the Riviera Beach Community Redevelopment Agency (RBCRA);",
-        "page": 10,
-        "verified": true,
-        "date": "2026-10-21",
-        "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=787"
-      },
-      "timeline": [
-        {
-          "date": "2026-10-07",
-          "body": "Event,City Council",
-          "action": "approve",
-          "summary": "The city council will consider transferring city-owned real property to the Riviera Beach Community Redevelopment Agency to consolidate with CRA-owned property for redevelopment in connection with the proposed 1851 Development.",
-          "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=788",
-          "addresses": [
-            "1851 Broadway"
-          ]
-        },
-        {
-          "date": "2026-10-21",
-          "body": "Event,City Council",
-          "action": "approve",
-          "summary": "The city is authorizing the transfer of certain city-owned real property to the CRA to consolidate with CRA-owned property for the proposed 1851 Development.",
-          "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=787",
-          "addresses": [
-            "1851 Broadway"
-          ]
-        }
-      ],
-      "appearance_count": 2,
-      "first_date": "2026-10-07",
-      "latest_date": "2026-10-21",
-      "next_date": null,
-      "next_body_meeting": null,
-      "entities": [
-        {
-          "name": "Forest Development",
-          "role": "developer"
-        }
-      ],
-      "amount": null,
-      "questions": [
-        "Who is getting CRA property or money, and on what terms?",
-        "Was it competitively bid or offered?"
-      ],
-      "score": 34,
-      "web": {
-        "checked": false,
-        "mentions": []
-      },
-      "first_seen": "2026-12-11",
       "is_new": false
     }
   ]
