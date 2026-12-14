@@ -1,9 +1,9 @@
 {
   "schema": 2,
-  "generated_at": "2026-12-13T12:10:20.567825+00:00",
-  "today": "2026-12-13",
+  "generated_at": "2026-12-14T13:00:10.910581+00:00",
+  "today": "2026-12-14",
   "lookback_months": 6,
-  "meetings_scanned": 356,
+  "meetings_scanned": 352,
   "meetings_pending_analysis": 0,
   "llm_available": true,
   "coverage_by_municipality": {
@@ -15,7 +15,7 @@
       "pending": 0
     },
     "BOYNTON": {
-      "meetings": 41,
+      "meetings": 42,
       "with_document": 0,
       "with_items": 0,
       "items": 0,
@@ -29,17 +29,17 @@
       "pending": 0
     },
     "DELRAY": {
-      "meetings": 35,
-      "with_document": 35,
-      "with_items": 29,
-      "items": 171,
+      "meetings": 37,
+      "with_document": 37,
+      "with_items": 31,
+      "items": 176,
       "pending": 0
     },
     "JUIC": {
-      "meetings": 22,
-      "with_document": 21,
-      "with_items": 21,
-      "items": 71,
+      "meetings": 23,
+      "with_document": 22,
+      "with_items": 22,
+      "items": 74,
       "pending": 0
     },
     "JUNOBEACH": {
@@ -54,13 +54,6 @@
       "with_document": 0,
       "with_items": 0,
       "items": 0,
-      "pending": 0
-    },
-    "MANALAPAN": {
-      "meetings": 9,
-      "with_document": 9,
-      "with_items": 9,
-      "items": 37,
       "pending": 0
     },
     "NPB": {
@@ -92,10 +85,10 @@
       "pending": 0
     },
     "RIVBEACH": {
-      "meetings": 30,
-      "with_document": 30,
-      "with_items": 29,
-      "items": 103,
+      "meetings": 31,
+      "with_document": 31,
+      "with_items": 30,
+      "items": 107,
       "pending": 0
     },
     "WESTLAKE": {
@@ -219,8 +212,8 @@
     {
       "key": "ENTITY|civicplus",
       "type": "entity",
-      "title": "CivicPlus, LLC appears on agendas in 2 municipalities",
-      "address": "CivicPlus, LLC",
+      "title": "CivicPlus appears on agendas in 2 municipalities",
+      "address": "CivicPlus",
       "munis": [
         "JUIC",
         "RIVBEACH"
@@ -289,7 +282,7 @@
       "next_body_meeting": null,
       "entities": [
         {
-          "name": "CivicPlus, LLC",
+          "name": "CivicPlus",
           "role": "vendor"
         }
       ],
@@ -1624,7 +1617,7 @@
         "mentions": []
       },
       "first_seen": "2026-12-13",
-      "is_new": true
+      "is_new": false
     },
     {
       "key": "DELRAY|addr|334 palm trl",
@@ -1835,7 +1828,7 @@
         "mentions": []
       },
       "first_seen": "2026-12-13",
-      "is_new": true
+      "is_new": false
     },
     {
       "key": "DELRAY|case|261552",
@@ -1908,7 +1901,7 @@
         "mentions": []
       },
       "first_seen": "2026-12-13",
-      "is_new": true
+      "is_new": false
     },
     {
       "key": "DELRAY|case|261457",
@@ -1976,7 +1969,7 @@
         "mentions": []
       },
       "first_seen": "2026-12-13",
-      "is_new": true
+      "is_new": false
     },
     {
       "key": "DELRAY|case|261592",
@@ -2045,6 +2038,295 @@
       },
       "first_seen": "2026-12-09",
       "is_new": false
+    },
+    {
+      "key": "RIVBEACH|addr|3930 n ocean",
+      "type": "address",
+      "title": "Discussion on initiating the process to rescind Ordinance Number 4279 and zoning code text amendment",
+      "address": "3930 N Ocean",
+      "munis": [
+        "RIVBEACH"
+      ],
+      "muni_names": "City of Riviera Beach",
+      "body": "Event,City Council",
+      "kind": "rezoning",
+      "kind_label": "Rezoning",
+      "group": "zoning",
+      "signals": [
+        {
+          "id": "kind",
+          "label": "Rezoning",
+          "tone": "warn"
+        },
+        {
+          "id": "repeat",
+          "label": "On 3 agendas",
+          "tone": "warn"
+        },
+        {
+          "id": "upcoming",
+          "label": "On Dec 16 agenda",
+          "tone": "success"
+        },
+        {
+          "id": "wording_changed",
+          "label": "Agenda wording changed",
+          "tone": "warn"
+        }
+      ],
+      "hypothesis": false,
+      "hypothesis_text": null,
+      "hook": "Council is discussing giving direction to staff to initiate the process to rescind Ordinance Number 4279, which approved minimum building setbacks and created a parks and recreation trust fund for high density multifamily dwellings. On agendas 3 times since Oct 21. The agenda wording differs between Oct 21 and Dec 16. Compare the two entries.",
+      "evidence": {
+        "quote": "Discussion and direction to staff to initiate the process to rescind Ordinance Number 4279 and to bring zoning code text amendment application ZA-24-0005 back for new public hearings.",
+        "page": 9,
+        "verified": true,
+        "date": "2026-12-16",
+        "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=782"
+      },
+      "timeline": [
+        {
+          "date": "2026-10-21",
+          "body": "Event,City Council",
+          "action": "approve",
+          "summary": "The applicant HHC Singer Island, LLC requested a zoning code text amendment to amend minimum building setbacks and create a Parks and Recreation Trust Fund.",
+          "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=787",
+          "addresses": []
+        },
+        {
+          "date": "2026-12-02",
+          "body": "Event,City Council",
+          "action": "second and final reading",
+          "summary": "An ordinance is considered on second reading approving a zoning code text amendment for minimum building setbacks and creating a parks and recreation trust fund in the RM-20 High Density Multifamily Dwelling District.",
+          "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=783",
+          "addresses": []
+        },
+        {
+          "date": "2026-12-16",
+          "body": "Event,City Council",
+          "action": "direct staff",
+          "summary": "Council is discussing giving direction to staff to initiate the process to rescind Ordinance Number 4279, which approved minimum building setbacks and created a parks and recreation trust fund for high density multifamily dwellings.",
+          "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=782",
+          "addresses": [
+            "3930 N Ocean"
+          ]
+        }
+      ],
+      "appearance_count": 3,
+      "first_date": "2026-10-21",
+      "latest_date": "2026-12-16",
+      "next_date": "2026-12-16",
+      "next_body_meeting": {
+        "date": "2026-12-16",
+        "title": "Event,City Council",
+        "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=782"
+      },
+      "entities": [
+        {
+          "name": "HHC Singer Island, LLC",
+          "role": "applicant"
+        }
+      ],
+      "amount": null,
+      "questions": [
+        "What changed between the Oct 21 and Dec 16 versions of this item?",
+        "What can be built under the new zoning that cannot be built now?",
+        "Who owns the land and who is the applicant?",
+        "What did staff and neighbors say?"
+      ],
+      "score": 77,
+      "web": {
+        "checked": false,
+        "mentions": []
+      },
+      "first_seen": "2026-12-14",
+      "is_new": true
+    },
+    {
+      "key": "RIVBEACH|addr|3930 n ocean dr",
+      "type": "address",
+      "title": "Repealing site plan approval for a high-rise residential condominium building on North Ocean Drive",
+      "address": "3930 North Ocean Drive",
+      "munis": [
+        "RIVBEACH"
+      ],
+      "muni_names": "City of Riviera Beach",
+      "body": "Event,City Council",
+      "kind": "site_plan",
+      "kind_label": "Site plan",
+      "group": "development",
+      "signals": [
+        {
+          "id": "kind",
+          "label": "Site plan",
+          "tone": "info"
+        },
+        {
+          "id": "repeat",
+          "label": "On 3 agendas",
+          "tone": "warn"
+        },
+        {
+          "id": "upcoming",
+          "label": "On Dec 16 agenda",
+          "tone": "success"
+        },
+        {
+          "id": "wording_changed",
+          "label": "Agenda wording changed",
+          "tone": "warn"
+        }
+      ],
+      "hypothesis": false,
+      "hypothesis_text": null,
+      "hook": "The city council is considering a resolution to repeal a previous resolution that approved a site plan application to construct a 200-foot-tall, 52-unit high-rise residential condominium building. On agendas 3 times since Oct 21. The agenda wording differs between Oct 21 and Dec 16. Compare the two entries.",
+      "evidence": {
+        "quote": "repealing Resolution Number 54-26, adopted on December 2, 2026, which approved a site plan application (SP-24-0013) by the applicant, HHC Singer Island, LLC, to construct a 200-foot-tall, 52-unit high-rise residential condominium building",
+        "page": 8,
+        "verified": true,
+        "date": "2026-12-16",
+        "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=782"
+      },
+      "timeline": [
+        {
+          "date": "2026-10-21",
+          "body": "Event,City Council",
+          "action": "approve",
+          "summary": "HHC Singer Island, LLC applied to construct a 200-foot-tall, 52-unit high-rise residential condominium building over a two-story parking podium.",
+          "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=787",
+          "addresses": [
+            "3930 North Ocean Drive"
+          ]
+        },
+        {
+          "date": "2026-12-02",
+          "body": "Event,City Council",
+          "action": "approve",
+          "summary": "A resolution to approve a site plan application to construct a 200-foot-tall, 52-unit high-rise residential condominium building over a two-story parking podium with 121 private garage parking spaces.",
+          "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=783",
+          "addresses": [
+            "3930 North Ocean Drive"
+          ]
+        },
+        {
+          "date": "2026-12-16",
+          "body": "Event,City Council",
+          "action": "receive and consider",
+          "summary": "The city council is considering a resolution to repeal a previous resolution that approved a site plan application to construct a 200-foot-tall, 52-unit high-rise residential condominium building.",
+          "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=782",
+          "addresses": [
+            "3930 North Ocean Drive"
+          ]
+        }
+      ],
+      "appearance_count": 3,
+      "first_date": "2026-10-21",
+      "latest_date": "2026-12-16",
+      "next_date": "2026-12-16",
+      "next_body_meeting": {
+        "date": "2026-12-16",
+        "title": "Event,City Council",
+        "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=782"
+      },
+      "entities": [
+        {
+          "name": "HHC Singer Island, LLC",
+          "role": "applicant"
+        }
+      ],
+      "amount": null,
+      "questions": [
+        "What changed between the Oct 21 and Dec 16 versions of this item?",
+        "Who is the developer, and what is the unit count or square footage?",
+        "What conditions were attached to the approval?",
+        "What do the traffic and drainage reviews say?"
+      ],
+      "score": 65,
+      "web": {
+        "checked": false,
+        "mentions": []
+      },
+      "first_seen": "2026-12-14",
+      "is_new": true
+    },
+    {
+      "key": "RIVBEACH|case|RESOLUTIONNUMBER14026",
+      "type": "address",
+      "title": "City council to consider acquiring surplus property from FDOT for housing",
+      "address": "Resolution Number 140-26",
+      "munis": [
+        "RIVBEACH"
+      ],
+      "muni_names": "City of Riviera Beach",
+      "body": "Event,City Council",
+      "kind": "land_transaction",
+      "kind_label": "Land deal",
+      "group": "land",
+      "signals": [
+        {
+          "id": "kind",
+          "label": "Land deal",
+          "tone": "warn"
+        },
+        {
+          "id": "upcoming",
+          "label": "On Dec 16 agenda",
+          "tone": "success"
+        },
+        {
+          "id": "amount",
+          "label": "$150K",
+          "tone": "info"
+        },
+        {
+          "id": "consent",
+          "label": "On consent agenda",
+          "tone": "warn"
+        }
+      ],
+      "hypothesis": false,
+      "hypothesis_text": null,
+      "hook": "The City Council is considering a resolution to authorize the city manager to request surplus property from the Florida Department of Transportation for public use or housing, with a payment not to exceed $150,000.",
+      "evidence": {
+        "quote": "Authorizing the Director of Finance to make payment from project number 27007 (Municipal Facilities) in an amount not to exceed $150,000",
+        "page": 4,
+        "verified": true,
+        "date": "2026-12-16",
+        "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=782"
+      },
+      "timeline": [
+        {
+          "date": "2026-12-16",
+          "body": "Event,City Council",
+          "action": "approve",
+          "summary": "The City Council is considering a resolution to authorize the city manager to request surplus property from the Florida Department of Transportation for public use or housing, with a payment not to exceed $150,000.",
+          "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=782",
+          "addresses": []
+        }
+      ],
+      "appearance_count": 1,
+      "first_date": "2026-12-16",
+      "latest_date": "2026-12-16",
+      "next_date": "2026-12-16",
+      "next_body_meeting": {
+        "date": "2026-12-16",
+        "title": "Event,City Council",
+        "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=782"
+      },
+      "entities": [],
+      "amount": 150000,
+      "questions": [
+        "Who is buying or leasing, and at what price?",
+        "Was the property appraised or competitively offered?",
+        "Who owned it before and what was it last sold for?"
+      ],
+      "score": 63,
+      "web": {
+        "checked": false,
+        "mentions": []
+      },
+      "first_seen": "2026-12-14",
+      "is_new": true
     },
     {
       "key": "JUIC|addr|234 shelter ln",
@@ -3242,7 +3524,11 @@
       "first_date": "2026-08-13",
       "latest_date": "2026-12-02",
       "next_date": null,
-      "next_body_meeting": null,
+      "next_body_meeting": {
+        "date": "2026-12-16",
+        "title": "Event,City Council",
+        "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=782"
+      },
       "entities": [],
       "amount": null,
       "questions": [
@@ -3612,7 +3898,11 @@
       "first_date": "2026-06-17",
       "latest_date": "2026-07-15",
       "next_date": null,
-      "next_body_meeting": null,
+      "next_body_meeting": {
+        "date": "2026-12-16",
+        "title": "Event,City Council",
+        "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=782"
+      },
       "entities": [],
       "amount": 115000000,
       "questions": [
@@ -4323,7 +4613,11 @@
       "first_date": "2026-09-24",
       "latest_date": "2026-12-02",
       "next_date": null,
-      "next_body_meeting": null,
+      "next_body_meeting": {
+        "date": "2026-12-16",
+        "title": "Event,City Council",
+        "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=782"
+      },
       "entities": [],
       "amount": null,
       "questions": [
@@ -4587,317 +4881,6 @@
       "is_new": false
     },
     {
-      "key": "MANALAPAN|addr|2000 s ocean blvd",
-      "type": "address",
-      "title": "Variances requested for lot expansion, fourth pedestrian tunnel, and engineering building setbacks",
-      "address": "2000 S. Ocean Blvd.",
-      "munis": [
-        "MANALAPAN"
-      ],
-      "muni_names": "Town of Manalapan",
-      "body": "Town Commission Meeting",
-      "kind": "variance",
-      "kind_label": "Variance",
-      "group": "zoning",
-      "signals": [
-        {
-          "id": "kind",
-          "label": "Variance",
-          "tone": "info"
-        },
-        {
-          "id": "repeat",
-          "label": "On 2 agendas",
-          "tone": "info"
-        },
-        {
-          "id": "wording_changed",
-          "label": "Agenda wording changed",
-          "tone": "warn"
-        }
-      ],
-      "hypothesis": false,
-      "hypothesis_text": null,
-      "hook": "The applicant seeks variances to expand a non-conforming lot, add a fourth pedestrian tunnel under A-1-A, construct a pedestrian access ramp, and reduce side setbacks for a proposed engineering building. On agendas 2 times since Jun 23. The agenda wording differs between Jun 23 and Jul 14. Compare the two entries.",
-      "evidence": {
-        "quote": "* Variance-VAR-26-04 \u2013 2000 S. Ocean Blvd., Florida Realty LLC seeks the Town Commission\u2019s approval for several variances.",
-        "page": 1,
-        "verified": true,
-        "date": "2026-07-14",
-        "link": "https://manalapan.org/wp-content/uploads/2026/07/2026_0714-Agenda.pdf"
-      },
-      "timeline": [
-        {
-          "date": "2026-06-23",
-          "body": "Town Commission Meeting",
-          "action": "Quasi-Judicial Hearing",
-          "summary": "Florida Realty, LLC is requesting variance approval to expand and improve the Tennis Building with the addition of a second story at 2000 South Ocean Boulevard.",
-          "link": "https://manalapan.org/wp-content/uploads/2026/05/2026_0623-Agenda.pdf",
-          "addresses": [
-            "2000 South Ocean Boulevard"
-          ]
-        },
-        {
-          "date": "2026-07-14",
-          "body": "Town Commission Meeting",
-          "action": "Quasi-Judicial Hearing",
-          "summary": "The applicant seeks variances to expand a non-conforming lot, add a fourth pedestrian tunnel under A-1-A, construct a pedestrian access ramp, and reduce side setbacks for a proposed engineering building.",
-          "link": "https://manalapan.org/wp-content/uploads/2026/07/2026_0714-Agenda.pdf",
-          "addresses": [
-            "2000 S. Ocean Blvd."
-          ]
-        }
-      ],
-      "appearance_count": 2,
-      "first_date": "2026-06-23",
-      "latest_date": "2026-07-14",
-      "next_date": null,
-      "next_body_meeting": null,
-      "entities": [
-        {
-          "name": "Florida Realty, LLC",
-          "role": "applicant"
-        },
-        {
-          "name": "Florida Realty LLC",
-          "role": "applicant"
-        }
-      ],
-      "amount": null,
-      "questions": [
-        "What changed between the Jun 23 and Jul 14 versions of this item?",
-        "What exactly is being waived, and what did staff recommend?",
-        "Who is the applicant and what do they plan to build or change?",
-        "Have there been code or permit issues at this address?"
-      ],
-      "score": 40,
-      "web": {
-        "checked": false,
-        "mentions": []
-      },
-      "first_seen": "2026-12-12",
-      "is_new": false
-    },
-    {
-      "key": "MANALAPAN|case|ORDINANCE401",
-      "type": "address",
-      "title": "Second reading of ordinance amending zoning map to combine districts into R1-D",
-      "address": "Ordinance #401",
-      "munis": [
-        "MANALAPAN"
-      ],
-      "muni_names": "Town of Manalapan",
-      "body": "Town Commission Meeting",
-      "kind": "rezoning",
-      "kind_label": "Rezoning",
-      "group": "zoning",
-      "signals": [
-        {
-          "id": "kind",
-          "label": "Rezoning",
-          "tone": "warn"
-        },
-        {
-          "id": "repeat",
-          "label": "On 2 agendas",
-          "tone": "info"
-        }
-      ],
-      "hypothesis": false,
-      "hypothesis_text": null,
-      "hook": "An ordinance amending the zoning map to combine zoning district R1-F and portions of R3-A into R1-D while eliminating metes and bounds descriptions from the code. On agendas 2 times since Jun 23.",
-      "evidence": {
-        "quote": "PH 1 - Ordinance #401 \u2013 AN ORDINANCE OF THE TOWN COMMISSION OF THE TOWN OF MANALAPAN, FLORIDA, AMENDING THE MANALAPAN CODE OF ORDINANCES AT CHAPTER 151. ZONING.",
-        "page": 2,
-        "verified": true,
-        "date": "2026-07-14",
-        "link": "https://manalapan.org/wp-content/uploads/2026/07/2026_0714-Agenda.pdf"
-      },
-      "timeline": [
-        {
-          "date": "2026-06-23",
-          "body": "Town Commission Meeting",
-          "action": "First Reading",
-          "summary": "An ordinance amending the zoning code to provide for a revised official zoning map that combines zoning district R1-F and portions of R3-A into zoning district R1-D.",
-          "link": "https://manalapan.org/wp-content/uploads/2026/05/2026_0623-Agenda.pdf",
-          "addresses": []
-        },
-        {
-          "date": "2026-07-14",
-          "body": "Town Commission Meeting",
-          "action": "second reading",
-          "summary": "An ordinance amending the zoning map to combine zoning district R1-F and portions of R3-A into R1-D while eliminating metes and bounds descriptions from the code.",
-          "link": "https://manalapan.org/wp-content/uploads/2026/07/2026_0714-Agenda.pdf",
-          "addresses": []
-        }
-      ],
-      "appearance_count": 2,
-      "first_date": "2026-06-23",
-      "latest_date": "2026-07-14",
-      "next_date": null,
-      "next_body_meeting": null,
-      "entities": [],
-      "amount": null,
-      "questions": [
-        "What can be built under the new zoning that cannot be built now?",
-        "Who owns the land and who is the applicant?",
-        "What did staff and neighbors say?"
-      ],
-      "score": 40,
-      "web": {
-        "checked": false,
-        "mentions": []
-      },
-      "first_seen": "2026-12-12",
-      "is_new": false
-    },
-    {
-      "key": "MANALAPAN|case|ORDINANCE402",
-      "type": "address",
-      "title": "Second reading of ordinance creating a consolidated division for boats, docks, and bulkheads",
-      "address": "Ordinance #402",
-      "munis": [
-        "MANALAPAN"
-      ],
-      "muni_names": "Town of Manalapan",
-      "body": "Town Commission Meeting",
-      "kind": "rezoning",
-      "kind_label": "Rezoning",
-      "group": "zoning",
-      "signals": [
-        {
-          "id": "kind",
-          "label": "Rezoning",
-          "tone": "warn"
-        },
-        {
-          "id": "repeat",
-          "label": "On 2 agendas",
-          "tone": "info"
-        }
-      ],
-      "hypothesis": false,
-      "hypothesis_text": null,
-      "hook": "An ordinance creating a new division for boats, boathouses, docks, and bulkheads and dividing the town into 16 waterway zones. On agendas 2 times since Jun 23.",
-      "evidence": {
-        "quote": "PH 2 \u2013 Ordinance #402 - AN ORDINANCE OF THE TOWN COMMISSION OF THE TOWN OF MANALAPAN, FLORIDA, AMENDING THE MANALAPAN CODE OF ORDINANCES AT CHAPTER 151. ZONING. CREATING AN ENTIRELY NEW DIVISION",
-        "page": 2,
-        "verified": true,
-        "date": "2026-07-14",
-        "link": "https://manalapan.org/wp-content/uploads/2026/07/2026_0714-Agenda.pdf"
-      },
-      "timeline": [
-        {
-          "date": "2026-06-23",
-          "body": "Town Commission Meeting",
-          "action": "First Reading",
-          "summary": "An ordinance creating a new division for boats, boathouses, docks, and bulkheads, dividing the town into 16 waterway zones and relocating existing regulations.",
-          "link": "https://manalapan.org/wp-content/uploads/2026/05/2026_0623-Agenda.pdf",
-          "addresses": []
-        },
-        {
-          "date": "2026-07-14",
-          "body": "Town Commission Meeting",
-          "action": "second reading",
-          "summary": "An ordinance creating a new division for boats, boathouses, docks, and bulkheads and dividing the town into 16 waterway zones.",
-          "link": "https://manalapan.org/wp-content/uploads/2026/07/2026_0714-Agenda.pdf",
-          "addresses": []
-        }
-      ],
-      "appearance_count": 2,
-      "first_date": "2026-06-23",
-      "latest_date": "2026-07-14",
-      "next_date": null,
-      "next_body_meeting": null,
-      "entities": [],
-      "amount": null,
-      "questions": [
-        "What can be built under the new zoning that cannot be built now?",
-        "Who owns the land and who is the applicant?",
-        "What did staff and neighbors say?"
-      ],
-      "score": 40,
-      "web": {
-        "checked": false,
-        "mentions": []
-      },
-      "first_seen": "2026-12-12",
-      "is_new": false
-    },
-    {
-      "key": "MANALAPAN|case|ORDINANCE403",
-      "type": "address",
-      "title": "Second reading of ordinance adopting revised official zoning map and waterway zones map",
-      "address": "Ordinance #403",
-      "munis": [
-        "MANALAPAN"
-      ],
-      "muni_names": "Town of Manalapan",
-      "body": "Town Commission Meeting",
-      "kind": "rezoning",
-      "kind_label": "Rezoning",
-      "group": "zoning",
-      "signals": [
-        {
-          "id": "kind",
-          "label": "Rezoning",
-          "tone": "warn"
-        },
-        {
-          "id": "repeat",
-          "label": "On 2 agendas",
-          "tone": "info"
-        }
-      ],
-      "hypothesis": false,
-      "hypothesis_text": null,
-      "hook": "An ordinance adopting a revised official zoning map re-zoning R1-F and R3-A properties west of Lands End Road into R1-D, and establishing a new waterway zones map. On agendas 2 times since Jun 23.",
-      "evidence": {
-        "quote": "PH 3 \u2013 Ordinance #403 - AN ORDINANCE OF THE TOWN COMMISSION OF THE TOWN OF MANALAPAN, FLORIDA, ADOPTING A NEWLY REVISED AND AMENDED OFFICIAL ZONING MAP FOR THE TOWN OF MANALAPAN, FLORIDA",
-        "page": 3,
-        "verified": true,
-        "date": "2026-07-14",
-        "link": "https://manalapan.org/wp-content/uploads/2026/07/2026_0714-Agenda.pdf"
-      },
-      "timeline": [
-        {
-          "date": "2026-06-23",
-          "body": "Town Commission Meeting",
-          "action": "First Reading",
-          "summary": "An ordinance adopting a newly revised and amended official zoning map re-zoning R1-F and certain R3-A properties into R1-D, and adopting a new map for waterway zones.",
-          "link": "https://manalapan.org/wp-content/uploads/2026/05/2026_0623-Agenda.pdf",
-          "addresses": []
-        },
-        {
-          "date": "2026-07-14",
-          "body": "Town Commission Meeting",
-          "action": "second reading",
-          "summary": "An ordinance adopting a revised official zoning map re-zoning R1-F and R3-A properties west of Lands End Road into R1-D, and establishing a new waterway zones map.",
-          "link": "https://manalapan.org/wp-content/uploads/2026/07/2026_0714-Agenda.pdf",
-          "addresses": []
-        }
-      ],
-      "appearance_count": 2,
-      "first_date": "2026-06-23",
-      "latest_date": "2026-07-14",
-      "next_date": null,
-      "next_body_meeting": null,
-      "entities": [],
-      "amount": null,
-      "questions": [
-        "What can be built under the new zoning that cannot be built now?",
-        "Who owns the land and who is the applicant?",
-        "What did staff and neighbors say?"
-      ],
-      "score": 40,
-      "web": {
-        "checked": false,
-        "mentions": []
-      },
-      "first_seen": "2026-12-12",
-      "is_new": false
-    },
-    {
       "key": "NPB|addr|2585 conroy dr",
       "type": "address",
       "title": "Variance approval for residential property located at 2585 Conroy Drive",
@@ -5051,7 +5034,11 @@
       "first_date": "2026-08-13",
       "latest_date": "2026-09-22",
       "next_date": null,
-      "next_body_meeting": null,
+      "next_body_meeting": {
+        "date": "2026-12-16",
+        "title": "Event,City Council",
+        "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=782"
+      },
       "entities": [
         {
           "name": "Schmidt Nichols",
@@ -5138,7 +5125,11 @@
       "first_date": "2026-09-02",
       "latest_date": "2026-10-07",
       "next_date": null,
-      "next_body_meeting": null,
+      "next_body_meeting": {
+        "date": "2026-12-16",
+        "title": "Event,City Council",
+        "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=782"
+      },
       "entities": [],
       "amount": null,
       "questions": [
@@ -5444,84 +5435,6 @@
       "is_new": false
     },
     {
-      "key": "RIVBEACH|case|ORDINANCENUMBER4279",
-      "type": "address",
-      "title": "Ordinance 4279 regarding a zoning code text amendment for high density multifamily",
-      "address": "Ordinance Number 4279",
-      "munis": [
-        "RIVBEACH"
-      ],
-      "muni_names": "City of Riviera Beach",
-      "body": "Event,City Council",
-      "kind": "rezoning",
-      "kind_label": "Rezoning",
-      "group": "zoning",
-      "signals": [
-        {
-          "id": "kind",
-          "label": "Rezoning",
-          "tone": "warn"
-        },
-        {
-          "id": "repeat",
-          "label": "On 2 agendas",
-          "tone": "info"
-        }
-      ],
-      "hypothesis": false,
-      "hypothesis_text": null,
-      "hook": "An ordinance is considered on second reading approving a zoning code text amendment for minimum building setbacks and creating a parks and recreation trust fund in the RM-20 High Density Multifamily Dwelling District. On agendas 2 times since Oct 21.",
-      "evidence": {
-        "quote": "Ordinance Number 4279: An Ordinance of the City Council of the City of Riviera Beach, Palm Beach County, Florida, approving a zoning code text amendment (ZA-24-0005)",
-        "page": 5,
-        "verified": true,
-        "date": "2026-12-02",
-        "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=783"
-      },
-      "timeline": [
-        {
-          "date": "2026-10-21",
-          "body": "Event,City Council",
-          "action": "approve",
-          "summary": "The applicant HHC Singer Island, LLC requested a zoning code text amendment to amend minimum building setbacks and create a Parks and Recreation Trust Fund.",
-          "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=787",
-          "addresses": []
-        },
-        {
-          "date": "2026-12-02",
-          "body": "Event,City Council",
-          "action": "second and final reading",
-          "summary": "An ordinance is considered on second reading approving a zoning code text amendment for minimum building setbacks and creating a parks and recreation trust fund in the RM-20 High Density Multifamily Dwelling District.",
-          "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=783",
-          "addresses": []
-        }
-      ],
-      "appearance_count": 2,
-      "first_date": "2026-10-21",
-      "latest_date": "2026-12-02",
-      "next_date": null,
-      "next_body_meeting": null,
-      "entities": [
-        {
-          "name": "HHC Singer Island, LLC",
-          "role": "applicant"
-        }
-      ],
-      "amount": null,
-      "questions": [
-        "What can be built under the new zoning that cannot be built now?",
-        "Who owns the land and who is the applicant?",
-        "What did staff and neighbors say?"
-      ],
-      "score": 40,
-      "web": {
-        "checked": false,
-        "mentions": []
-      },
-      "first_seen": "2026-11-27",
-      "is_new": false
-    },
-    {
       "key": "DELRAY|addr|94 sw 5th ave",
       "type": "address",
       "title": "CRA approves purchase and sale agreement for property at 94 SW 5th Avenue",
@@ -5655,6 +5568,197 @@
       },
       "first_seen": "2026-12-07",
       "is_new": false
+    },
+    {
+      "key": "DELRAY|addr|755 se 7th ave",
+      "type": "address",
+      "title": "Variance request for garage conversion and front setback parking at SE 7th Avenue",
+      "address": "755 SE 7th Avenue",
+      "munis": [
+        "DELRAY"
+      ],
+      "muni_names": "City of Delray Beach",
+      "body": "Board of Adjustment",
+      "kind": "variance",
+      "kind_label": "Variance",
+      "group": "zoning",
+      "signals": [
+        {
+          "id": "kind",
+          "label": "Variance",
+          "tone": "info"
+        },
+        {
+          "id": "repeat",
+          "label": "On 2 agendas",
+          "tone": "info"
+        },
+        {
+          "id": "tabled",
+          "label": "Tabled or continued",
+          "tone": "warn"
+        }
+      ],
+      "hypothesis": false,
+      "hypothesis_text": null,
+      "hook": "The applicant is seeking a variance from off-street parking regulations to allow a required parking space within the front setback as part of converting half of a garage to habitable space. On agendas 2 times since Sep 3. It was tabled or continued at least once.",
+      "evidence": {
+        "quote": "Consideration of a variance request from Land Development Regulations (LDR) Section 4.6.9(C)(2)(a)",
+        "page": null,
+        "verified": true,
+        "date": "2026-11-05",
+        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4468&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
+      },
+      "timeline": [
+        {
+          "date": "2026-09-03",
+          "body": "Board of Adjustment",
+          "action": "continued",
+          "summary": "Consideration of a variance request to reduce the minimum required off-street parking from two spaces to zero by converting an attached two-car garage to habitable floor area.",
+          "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4466&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314",
+          "addresses": [
+            "755 SE 7th Avenue"
+          ]
+        },
+        {
+          "date": "2026-11-05",
+          "body": "Board of Adjustment",
+          "action": "Consideration of a variance request",
+          "summary": "The applicant is seeking a variance from off-street parking regulations to allow a required parking space within the front setback as part of converting half of a garage to habitable space.",
+          "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4468&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314",
+          "addresses": [
+            "755 SE 7th Avenue"
+          ]
+        }
+      ],
+      "appearance_count": 2,
+      "first_date": "2026-09-03",
+      "latest_date": "2026-11-05",
+      "next_date": null,
+      "next_body_meeting": null,
+      "entities": [
+        {
+          "name": "Chimino Anthony D. Trust",
+          "role": "owner"
+        },
+        {
+          "name": "Smith Elizabeth R. Trust",
+          "role": "owner"
+        },
+        {
+          "name": "Andres Torres",
+          "role": "applicant"
+        },
+        {
+          "name": "Cesar Torres Construction, LLC",
+          "role": "contractor"
+        },
+        {
+          "name": "Chimino Anthony D. Trust & Smith Elizabeth R. Trust",
+          "role": "owner"
+        }
+      ],
+      "amount": null,
+      "questions": [
+        "Why was the item tabled or continued?",
+        "What exactly is being waived, and what did staff recommend?",
+        "Who is the applicant and what do they plan to build or change?",
+        "Have there been code or permit issues at this address?"
+      ],
+      "score": 38,
+      "web": {
+        "checked": false,
+        "mentions": []
+      },
+      "first_seen": "2026-12-14",
+      "is_new": true
+    },
+    {
+      "key": "DELRAY|addr|219 nw 12th st",
+      "type": "address",
+      "title": "Approve land development regulations waiver for 219 Northwest 12th Street",
+      "address": "219 Northwest 12th Street",
+      "munis": [
+        "DELRAY"
+      ],
+      "muni_names": "City of Delray Beach",
+      "body": "City Commission",
+      "kind": "variance",
+      "kind_label": "Variance",
+      "group": "zoning",
+      "signals": [
+        {
+          "id": "kind",
+          "label": "Variance",
+          "tone": "info"
+        },
+        {
+          "id": "repeat",
+          "label": "On 2 agendas",
+          "tone": "info"
+        },
+        {
+          "id": "tabled",
+          "label": "Tabled or continued",
+          "tone": "warn"
+        }
+      ],
+      "hypothesis": false,
+      "hypothesis_text": null,
+      "hook": "Approval of a waiver to land development regulations to allow a floor area ratio of 0.41 and upper floor area of 102 percent at 219 Northwest 12th Street. On agendas 2 times since Nov 2. It was tabled or continued at least once.",
+      "evidence": {
+        "quote": "RESOLUTION NO. 153-26: A RESOLUTION OF THE CITY COMMISSION OF THE CITY OF DELRAY BEACH, FLORIDA, APPROVING A WAIVER TO SECTION 4.4.3(F)(2)(B) OF THE LAND DEVELOPMENT REGULATIONS",
+        "page": null,
+        "verified": true,
+        "date": "2026-11-17",
+        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4632&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
+      },
+      "timeline": [
+        {
+          "date": "2026-11-02",
+          "body": "City Commission",
+          "action": "table",
+          "summary": "Resolution requesting approval of land development regulation waivers for a floor area ratio of 0.41 and upper floor area at 219 Northwest 12th Street.",
+          "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4631&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314",
+          "addresses": [
+            "219 Northwest 12th Street"
+          ]
+        },
+        {
+          "date": "2026-11-17",
+          "body": "City Commission",
+          "action": "approve",
+          "summary": "Approval of a waiver to land development regulations to allow a floor area ratio of 0.41 and upper floor area of 102 percent at 219 Northwest 12th Street.",
+          "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4632&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314",
+          "addresses": [
+            "219 Northwest 12th Street"
+          ]
+        }
+      ],
+      "appearance_count": 2,
+      "first_date": "2026-11-02",
+      "latest_date": "2026-11-17",
+      "next_date": null,
+      "next_body_meeting": {
+        "date": "2026-12-14",
+        "title": "City Commission",
+        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4790&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
+      },
+      "entities": [],
+      "amount": null,
+      "questions": [
+        "Why was the item tabled or continued?",
+        "What exactly is being waived, and what did staff recommend?",
+        "Who is the applicant and what do they plan to build or change?",
+        "Have there been code or permit issues at this address?"
+      ],
+      "score": 38,
+      "web": {
+        "checked": false,
+        "mentions": []
+      },
+      "first_seen": "2026-12-14",
+      "is_new": true
     }
   ]
 }
