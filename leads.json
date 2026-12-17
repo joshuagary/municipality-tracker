@@ -1,9 +1,9 @@
 {
   "schema": 2,
-  "generated_at": "2026-12-16T11:19:05.046509+00:00",
+  "generated_at": "2026-12-17T05:01:08.486604+00:00",
   "today": "2026-12-16",
   "lookback_months": 6,
-  "meetings_scanned": 340,
+  "meetings_scanned": 343,
   "meetings_pending_analysis": 0,
   "llm_available": true,
   "coverage_by_municipality": {
@@ -36,10 +36,10 @@
       "pending": 0
     },
     "JUIC": {
-      "meetings": 22,
-      "with_document": 21,
-      "with_items": 21,
-      "items": 71,
+      "meetings": 23,
+      "with_document": 22,
+      "with_items": 22,
+      "items": 74,
       "pending": 0
     },
     "JUNOBEACH": {
@@ -50,7 +50,7 @@
       "pending": 0
     },
     "JUP": {
-      "meetings": 23,
+      "meetings": 24,
       "with_document": 0,
       "with_items": 0,
       "items": 0,
@@ -85,7 +85,7 @@
       "pending": 0
     },
     "PBG": {
-      "meetings": 10,
+      "meetings": 11,
       "with_document": 0,
       "with_items": 0,
       "items": 0,
@@ -4776,7 +4776,7 @@
         "mentions": []
       },
       "first_seen": "2026-12-16",
-      "is_new": true
+      "is_new": false
     },
     {
       "key": "WESTLAKE|case|ORDINANCENO202611",
@@ -4853,7 +4853,7 @@
         "mentions": []
       },
       "first_seen": "2026-12-16",
-      "is_new": true
+      "is_new": false
     },
     {
       "key": "MANALAPAN|case|ORDINANCE408",
@@ -4926,7 +4926,7 @@
         "mentions": []
       },
       "first_seen": "2026-12-16",
-      "is_new": true
+      "is_new": false
     },
     {
       "key": "DELRAY|addr|300 w atlantic ave",
@@ -5183,7 +5183,7 @@
         "mentions": []
       },
       "first_seen": "2026-12-16",
-      "is_new": true
+      "is_new": false
     },
     {
       "key": "DELRAY|addr|216 nw 8th ave",
@@ -5259,7 +5259,7 @@
         "mentions": []
       },
       "first_seen": "2026-12-16",
-      "is_new": true
+      "is_new": false
     },
     {
       "key": "JUIC|addr|74 lighthouse dr",
@@ -5403,7 +5403,7 @@
         "mentions": []
       },
       "first_seen": "2026-12-16",
-      "is_new": true
+      "is_new": false
     },
     {
       "key": "RIVBEACH|case|ORDINANCE4320",
@@ -5463,7 +5463,7 @@
         "mentions": []
       },
       "first_seen": "2026-12-16",
-      "is_new": true
+      "is_new": false
     },
     {
       "key": "DELRAY|case|260930",
@@ -5523,7 +5523,7 @@
         "mentions": []
       },
       "first_seen": "2026-12-16",
-      "is_new": true
+      "is_new": false
     },
     {
       "key": "DELRAY|case|261200",
@@ -5588,7 +5588,7 @@
         "mentions": []
       },
       "first_seen": "2026-12-16",
-      "is_new": true
+      "is_new": false
     },
     {
       "key": "DELRAY|case|PZ0007412026",
@@ -5653,7 +5653,7 @@
         "mentions": []
       },
       "first_seen": "2026-12-16",
-      "is_new": true
+      "is_new": false
     }
   ]
 }

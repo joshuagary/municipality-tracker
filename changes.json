@@ -2617,5 +2617,23 @@
     "time": "6:00 PM",
     "type": "removed",
     "detected_at": "2026-12-16T11:16:36.031719+00:00"
+  },
+  {
+    "muni_short": "PBG",
+    "muni_full": "City of Palm Beach Gardens",
+    "title": "City Council Workshop",
+    "date": "2027-01-13",
+    "type": "added",
+    "time": "6:00 PM",
+    "detected_at": "2026-12-17T04:58:54.793259+00:00"
+  },
+  {
+    "muni_short": "JUP",
+    "muni_full": "Town of Jupiter",
+    "title": "Town Council Special Meeting",
+    "date": "2027-01-26",
+    "type": "added",
+    "time": "6:00 PM",
+    "detected_at": "2026-12-17T04:58:54.793259+00:00"
   }
 ]
