@@ -2635,5 +2635,32 @@
     "type": "added",
     "time": "6:00 PM",
     "detected_at": "2026-12-17T04:58:54.793259+00:00"
+  },
+  {
+    "muni_short": "NPB",
+    "muni_full": "Village of North Palm Beach",
+    "title": "Village Council",
+    "date": "2027-01-14",
+    "type": "added",
+    "time": "6:00 PM",
+    "detected_at": "2026-12-18T04:23:48.188163+00:00"
+  },
+  {
+    "muni_short": "BOYNTON",
+    "muni_full": "City of Boynton Beach",
+    "title": "CRA Advisory Board Meeting December 16, 2026 100 E. Ocean Avenue Event Details",
+    "date": "2026-12-16",
+    "time": "6:00 PM",
+    "type": "removed",
+    "detected_at": "2026-12-18T04:23:48.188163+00:00"
+  },
+  {
+    "muni_short": "NPB",
+    "muni_full": "Village of North Palm Beach",
+    "title": "Village Council Regular Session",
+    "date": "2026-12-10",
+    "time": "1:22 PM",
+    "type": "removed",
+    "detected_at": "2026-12-18T04:23:48.188163+00:00"
   }
 ]
