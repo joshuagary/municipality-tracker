@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated_at": "2026-12-18T04:26:27.639057+00:00",
-  "today": "2026-12-17",
+  "generated_at": "2026-12-19T04:19:43.077485+00:00",
+  "today": "2026-12-18",
   "lookback_months": 6,
   "meetings_scanned": 328,
   "meetings_pending_analysis": 0,
@@ -15,7 +15,7 @@
       "pending": 0
     },
     "BOYNTON": {
-      "meetings": 36,
+      "meetings": 37,
       "with_document": 0,
       "with_items": 0,
       "items": 0,
@@ -36,10 +36,10 @@
       "pending": 0
     },
     "JUIC": {
-      "meetings": 23,
-      "with_document": 22,
-      "with_items": 22,
-      "items": 74,
+      "meetings": 22,
+      "with_document": 21,
+      "with_items": 21,
+      "items": 71,
       "pending": 0
     },
     "JUNOBEACH": {
@@ -114,340 +114,6 @@
     }
   },
   "leads": [
-    {
-      "key": "JUIC|addr|234 shelter ln",
-      "type": "address",
-      "title": "Design review and site improvements for a two-story residence at 234 Shelter Lane",
-      "address": "234 Shelter Lane",
-      "munis": [
-        "JUIC"
-      ],
-      "muni_names": "Town of Jupiter Inlet Colony",
-      "body": "Town Commission Meeting",
-      "kind": "design_review",
-      "kind_label": "Design review",
-      "group": "development",
-      "signals": [
-        {
-          "id": "kind",
-          "label": "Design review",
-          "tone": "info"
-        },
-        {
-          "id": "repeat",
-          "label": "On 5 agendas",
-          "tone": "warn"
-        },
-        {
-          "id": "upcoming",
-          "label": "On Dec 17 agenda",
-          "tone": "success"
-        }
-      ],
-      "hypothesis": false,
-      "hypothesis_text": null,
-      "hook": "The committee considered and unanimously approved the second viewing of a design review for a 4,098-square-foot two-story residence with an outdoor pool, landscape, hardscape, and drainage plan. On agendas 5 times since Sep 14.",
-      "evidence": {
-        "quote": "Design Review for a proposed 4,098 square foot two-story residence with an outdoor pool.",
-        "page": 2,
-        "verified": true,
-        "date": "2026-12-17",
-        "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_12172026-77"
-      },
-      "timeline": [
-        {
-          "date": "2026-09-14",
-          "body": "Regular Town Commission Meeting",
-          "action": "approve",
-          "summary": "New single-family residence construction scheduled for review by the Building & Zoning Committee.",
-          "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_09142026-69",
-          "addresses": [
-            "234 Shelter Lane"
-          ]
-        },
-        {
-          "date": "2026-09-17",
-          "body": "Town Commission Meeting",
-          "action": "approve",
-          "summary": "The Building and Zoning Committee reviewed an impact review application for a proposed 4,098-square-foot two-story residence with an outdoor pool, landscaping, hardscape, and drainage plan.",
-          "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_09172026-70",
-          "addresses": [
-            "234 Shelter Lane"
-          ]
-        },
-        {
-          "date": "2026-10-15",
-          "body": "Town Commission Meeting",
-          "action": "approve",
-          "summary": "The Building and Zoning Committee is reviewing an impact and design review application for a proposed 4,098 square foot two-story residence with an outdoor pool, landscape, hardscape, and drainage plan at 234 Shelter Lane.",
-          "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_10152026-71",
-          "addresses": [
-            "234 Shelter Lane"
-          ]
-        },
-        {
-          "date": "2026-11-09",
-          "body": "Regular Town Commission Meeting",
-          "action": "approve",
-          "summary": "The Building and Zoning Committee approved a new single-family residence and noted that demolition is complete.",
-          "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_11092026-74",
-          "addresses": [
-            "234 Shelter Lane"
-          ]
-        },
-        {
-          "date": "2026-12-17",
-          "body": "Town Commission Meeting",
-          "action": "approve",
-          "summary": "The committee considered and unanimously approved the second viewing of a design review for a 4,098-square-foot two-story residence with an outdoor pool, landscape, hardscape, and drainage plan.",
-          "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_12172026-77",
-          "addresses": [
-            "234 Shelter Lane"
-          ]
-        }
-      ],
-      "appearance_count": 5,
-      "first_date": "2026-09-14",
-      "latest_date": "2026-12-17",
-      "next_date": "2026-12-17",
-      "next_body_meeting": {
-        "date": "2026-12-17",
-        "title": "Town Commission Meeting",
-        "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_12172026-77"
-      },
-      "entities": [
-        {
-          "name": "Studio Green",
-          "role": "architect"
-        },
-        {
-          "name": "Parker & Yanette",
-          "role": "architect"
-        },
-        {
-          "name": "Art of Engineering",
-          "role": "engineer"
-        }
-      ],
-      "amount": null,
-      "questions": [
-        "Who is the owner or applicant?",
-        "Is an existing structure being replaced?",
-        "Why has this needed more than one review?"
-      ],
-      "score": 55,
-      "web": {
-        "checked": false,
-        "mentions": []
-      },
-      "first_seen": "2026-11-21",
-      "is_new": false
-    },
-    {
-      "key": "JUIC|addr|50 colony rd",
-      "type": "address",
-      "title": "Town Hall renovation plans scheduled for presentation to Commission and Committee",
-      "address": "50 Colony Road",
-      "munis": [
-        "JUIC"
-      ],
-      "muni_names": "Town of Jupiter Inlet Colony",
-      "body": "Town Commission Meeting",
-      "kind": "design_review",
-      "kind_label": "Design review",
-      "group": "development",
-      "signals": [
-        {
-          "id": "kind",
-          "label": "Design review",
-          "tone": "info"
-        },
-        {
-          "id": "repeat",
-          "label": "On 5 agendas",
-          "tone": "warn"
-        },
-        {
-          "id": "upcoming",
-          "label": "On Dec 17 agenda",
-          "tone": "success"
-        }
-      ],
-      "hypothesis": false,
-      "hypothesis_text": null,
-      "hook": "Town Hall renovations are slated for a courtesy review presentation at upcoming Town Commission and Building & Zoning Committee meetings. On agendas 5 times since Jul 21.",
-      "evidence": {
-        "quote": "Courtesy Review: Town Hall Renovations",
-        "page": 1,
-        "verified": true,
-        "date": "2026-12-17",
-        "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_12172026-77"
-      },
-      "timeline": [
-        {
-          "date": "2026-07-21",
-          "body": "Special Town Commission Meeting",
-          "action": "approve",
-          "summary": "The Town Commission is considering Resolution 2026-09a to establish the proposed maximum millage rate of 5.560 mills for FY 2026-2027 and set the schedule for two budget public hearings.",
-          "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_07212026-55",
-          "addresses": [
-            "50 Colony Road, Jupiter Inlet Colony, Florida 33469"
-          ]
-        },
-        {
-          "date": "2026-08-19",
-          "body": "Town Commission Budget Workshop",
-          "action": "public hearing",
-          "summary": "The town is proposing a non-ad valorem assessment and impact fee study as part of its fiscal and operational responsibility initiatives in the FY 2027 budget.",
-          "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_08192026-65",
-          "addresses": [
-            "50 Colony Road, Jupiter Inlet Colony, FL 33469"
-          ]
-        },
-        {
-          "date": "2026-09-08",
-          "body": "Special Town Commission Meeting",
-          "action": "approve",
-          "summary": "The Town Commission recesses into a closed attorney-client session to discuss pending litigation involving Marie Rosner versus the Town of Jupiter Inlet Colony.",
-          "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_09082026-67",
-          "addresses": [
-            "50 Colony Road"
-          ]
-        },
-        {
-          "date": "2026-09-14",
-          "body": "Regular Town Commission Meeting",
-          "action": "approve",
-          "summary": "Town manager met with the Design/Build team for the renovation of Town Hall to review the scope of work.",
-          "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_09142026-69",
-          "addresses": [
-            "50 Colony Road"
-          ]
-        },
-        {
-          "date": "2026-12-17",
-          "body": "Town Commission Meeting",
-          "action": "present",
-          "summary": "Town Hall renovations are slated for a courtesy review presentation at upcoming Town Commission and Building & Zoning Committee meetings.",
-          "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_12172026-77",
-          "addresses": [
-            "50 Colony Road"
-          ]
-        }
-      ],
-      "appearance_count": 5,
-      "first_date": "2026-07-21",
-      "latest_date": "2026-12-17",
-      "next_date": "2026-12-17",
-      "next_body_meeting": {
-        "date": "2026-12-17",
-        "title": "Town Commission Meeting",
-        "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_12172026-77"
-      },
-      "entities": [
-        {
-          "name": "Marie Rosner",
-          "role": "applicant"
-        }
-      ],
-      "amount": null,
-      "questions": [
-        "Who is the owner or applicant?",
-        "Is an existing structure being replaced?",
-        "Why has this needed more than one review?"
-      ],
-      "score": 55,
-      "web": {
-        "checked": false,
-        "mentions": []
-      },
-      "first_seen": "2026-11-29",
-      "is_new": false
-    },
-    {
-      "key": "JUIC|addr|181 beacon ln",
-      "type": "address",
-      "title": "Design review for a 682-square-foot addition at 181 Beacon Lane",
-      "address": "181 Beacon Lane",
-      "munis": [
-        "JUIC"
-      ],
-      "muni_names": "Town of Jupiter Inlet Colony",
-      "body": "Town Commission Meeting",
-      "kind": "design_review",
-      "kind_label": "Design review",
-      "group": "development",
-      "signals": [
-        {
-          "id": "kind",
-          "label": "Design review",
-          "tone": "info"
-        },
-        {
-          "id": "upcoming",
-          "label": "On Dec 17 agenda",
-          "tone": "success"
-        }
-      ],
-      "hypothesis": false,
-      "hypothesis_text": null,
-      "hook": "The Building and Zoning Committee is reviewing a design application for a 682-square-foot addition to an existing one-story residence, bringing the under-air living area to 2,414 square feet.",
-      "evidence": {
-        "quote": "Design Review for a proposed 682-square-foot addition to an existing one-story residence, resulting in a total of 2,414 square feet of under-air living area.",
-        "page": 1,
-        "verified": true,
-        "date": "2026-12-17",
-        "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_12172026-77"
-      },
-      "timeline": [
-        {
-          "date": "2026-12-17",
-          "body": "Town Commission Meeting",
-          "action": "public hearing",
-          "summary": "The Building and Zoning Committee is reviewing a design application for a 682-square-foot addition to an existing one-story residence, bringing the under-air living area to 2,414 square feet.",
-          "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_12172026-77",
-          "addresses": [
-            "181 Beacon Lane"
-          ]
-        }
-      ],
-      "appearance_count": 1,
-      "first_date": "2026-12-17",
-      "latest_date": "2026-12-17",
-      "next_date": "2026-12-17",
-      "next_body_meeting": {
-        "date": "2026-12-17",
-        "title": "Town Commission Meeting",
-        "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_12172026-77"
-      },
-      "entities": [
-        {
-          "name": "John Dennis McDonald",
-          "role": "applicant"
-        },
-        {
-          "name": "John McDonald Company",
-          "role": "developer"
-        },
-        {
-          "name": "Sugg Design Studio",
-          "role": "architect"
-        }
-      ],
-      "amount": null,
-      "questions": [
-        "Who is the owner or applicant?",
-        "Is an existing structure being replaced?",
-        "Why has this needed more than one review?"
-      ],
-      "score": 25,
-      "web": {
-        "checked": false,
-        "mentions": []
-      },
-      "first_seen": "2026-12-12",
-      "is_new": false
-    },
     {
       "key": "NPB|case|502025CA004670XXXAMB",
       "type": "address",
@@ -528,7 +194,7 @@
         "mentions": []
       },
       "first_seen": "2026-12-17",
-      "is_new": true
+      "is_new": false
     },
     {
       "key": "ENTITY|chen moore and associates",
@@ -949,11 +615,7 @@
       "first_date": "2026-06-16",
       "latest_date": "2026-11-09",
       "next_date": null,
-      "next_body_meeting": {
-        "date": "2026-12-17",
-        "title": "Town Commission Meeting",
-        "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_12172026-77"
-      },
+      "next_body_meeting": null,
       "entities": [
         {
           "name": "Marie Rosner",
@@ -4003,6 +3665,238 @@
       "is_new": false
     },
     {
+      "key": "JUIC|addr|234 shelter ln",
+      "type": "address",
+      "title": "Design review and site improvements for a two-story residence at 234 Shelter Lane",
+      "address": "234 Shelter Lane",
+      "munis": [
+        "JUIC"
+      ],
+      "muni_names": "Town of Jupiter Inlet Colony",
+      "body": "Town Commission Meeting",
+      "kind": "design_review",
+      "kind_label": "Design review",
+      "group": "development",
+      "signals": [
+        {
+          "id": "kind",
+          "label": "Design review",
+          "tone": "info"
+        },
+        {
+          "id": "repeat",
+          "label": "On 5 agendas",
+          "tone": "warn"
+        }
+      ],
+      "hypothesis": false,
+      "hypothesis_text": null,
+      "hook": "The committee considered and unanimously approved the second viewing of a design review for a 4,098-square-foot two-story residence with an outdoor pool, landscape, hardscape, and drainage plan. On agendas 5 times since Sep 14.",
+      "evidence": {
+        "quote": "Design Review for a proposed 4,098 square foot two-story residence with an outdoor pool.",
+        "page": 2,
+        "verified": true,
+        "date": "2026-12-17",
+        "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_12172026-77"
+      },
+      "timeline": [
+        {
+          "date": "2026-09-14",
+          "body": "Regular Town Commission Meeting",
+          "action": "approve",
+          "summary": "New single-family residence construction scheduled for review by the Building & Zoning Committee.",
+          "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_09142026-69",
+          "addresses": [
+            "234 Shelter Lane"
+          ]
+        },
+        {
+          "date": "2026-09-17",
+          "body": "Town Commission Meeting",
+          "action": "approve",
+          "summary": "The Building and Zoning Committee reviewed an impact review application for a proposed 4,098-square-foot two-story residence with an outdoor pool, landscaping, hardscape, and drainage plan.",
+          "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_09172026-70",
+          "addresses": [
+            "234 Shelter Lane"
+          ]
+        },
+        {
+          "date": "2026-10-15",
+          "body": "Town Commission Meeting",
+          "action": "approve",
+          "summary": "The Building and Zoning Committee is reviewing an impact and design review application for a proposed 4,098 square foot two-story residence with an outdoor pool, landscape, hardscape, and drainage plan at 234 Shelter Lane.",
+          "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_10152026-71",
+          "addresses": [
+            "234 Shelter Lane"
+          ]
+        },
+        {
+          "date": "2026-11-09",
+          "body": "Regular Town Commission Meeting",
+          "action": "approve",
+          "summary": "The Building and Zoning Committee approved a new single-family residence and noted that demolition is complete.",
+          "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_11092026-74",
+          "addresses": [
+            "234 Shelter Lane"
+          ]
+        },
+        {
+          "date": "2026-12-17",
+          "body": "Town Commission Meeting",
+          "action": "approve",
+          "summary": "The committee considered and unanimously approved the second viewing of a design review for a 4,098-square-foot two-story residence with an outdoor pool, landscape, hardscape, and drainage plan.",
+          "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_12172026-77",
+          "addresses": [
+            "234 Shelter Lane"
+          ]
+        }
+      ],
+      "appearance_count": 5,
+      "first_date": "2026-09-14",
+      "latest_date": "2026-12-17",
+      "next_date": null,
+      "next_body_meeting": null,
+      "entities": [
+        {
+          "name": "Studio Green",
+          "role": "architect"
+        },
+        {
+          "name": "Parker & Yanette",
+          "role": "architect"
+        },
+        {
+          "name": "Art of Engineering",
+          "role": "engineer"
+        }
+      ],
+      "amount": null,
+      "questions": [
+        "Who is the owner or applicant?",
+        "Is an existing structure being replaced?",
+        "Why has this needed more than one review?"
+      ],
+      "score": 40,
+      "web": {
+        "checked": false,
+        "mentions": []
+      },
+      "first_seen": "2026-11-21",
+      "is_new": false
+    },
+    {
+      "key": "JUIC|addr|50 colony rd",
+      "type": "address",
+      "title": "Town Hall renovation plans scheduled for presentation to Commission and Committee",
+      "address": "50 Colony Road",
+      "munis": [
+        "JUIC"
+      ],
+      "muni_names": "Town of Jupiter Inlet Colony",
+      "body": "Town Commission Meeting",
+      "kind": "design_review",
+      "kind_label": "Design review",
+      "group": "development",
+      "signals": [
+        {
+          "id": "kind",
+          "label": "Design review",
+          "tone": "info"
+        },
+        {
+          "id": "repeat",
+          "label": "On 5 agendas",
+          "tone": "warn"
+        }
+      ],
+      "hypothesis": false,
+      "hypothesis_text": null,
+      "hook": "Town Hall renovations are slated for a courtesy review presentation at upcoming Town Commission and Building & Zoning Committee meetings. On agendas 5 times since Jul 21.",
+      "evidence": {
+        "quote": "Courtesy Review: Town Hall Renovations",
+        "page": 1,
+        "verified": true,
+        "date": "2026-12-17",
+        "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_12172026-77"
+      },
+      "timeline": [
+        {
+          "date": "2026-07-21",
+          "body": "Special Town Commission Meeting",
+          "action": "approve",
+          "summary": "The Town Commission is considering Resolution 2026-09a to establish the proposed maximum millage rate of 5.560 mills for FY 2026-2027 and set the schedule for two budget public hearings.",
+          "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_07212026-55",
+          "addresses": [
+            "50 Colony Road, Jupiter Inlet Colony, Florida 33469"
+          ]
+        },
+        {
+          "date": "2026-08-19",
+          "body": "Town Commission Budget Workshop",
+          "action": "public hearing",
+          "summary": "The town is proposing a non-ad valorem assessment and impact fee study as part of its fiscal and operational responsibility initiatives in the FY 2027 budget.",
+          "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_08192026-65",
+          "addresses": [
+            "50 Colony Road, Jupiter Inlet Colony, FL 33469"
+          ]
+        },
+        {
+          "date": "2026-09-08",
+          "body": "Special Town Commission Meeting",
+          "action": "approve",
+          "summary": "The Town Commission recesses into a closed attorney-client session to discuss pending litigation involving Marie Rosner versus the Town of Jupiter Inlet Colony.",
+          "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_09082026-67",
+          "addresses": [
+            "50 Colony Road"
+          ]
+        },
+        {
+          "date": "2026-09-14",
+          "body": "Regular Town Commission Meeting",
+          "action": "approve",
+          "summary": "Town manager met with the Design/Build team for the renovation of Town Hall to review the scope of work.",
+          "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_09142026-69",
+          "addresses": [
+            "50 Colony Road"
+          ]
+        },
+        {
+          "date": "2026-12-17",
+          "body": "Town Commission Meeting",
+          "action": "present",
+          "summary": "Town Hall renovations are slated for a courtesy review presentation at upcoming Town Commission and Building & Zoning Committee meetings.",
+          "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_12172026-77",
+          "addresses": [
+            "50 Colony Road"
+          ]
+        }
+      ],
+      "appearance_count": 5,
+      "first_date": "2026-07-21",
+      "latest_date": "2026-12-17",
+      "next_date": null,
+      "next_body_meeting": null,
+      "entities": [
+        {
+          "name": "Marie Rosner",
+          "role": "applicant"
+        }
+      ],
+      "amount": null,
+      "questions": [
+        "Who is the owner or applicant?",
+        "Is an existing structure being replaced?",
+        "Why has this needed more than one review?"
+      ],
+      "score": 40,
+      "web": {
+        "checked": false,
+        "mentions": []
+      },
+      "first_seen": "2026-11-29",
+      "is_new": false
+    },
+    {
       "key": "DELRAY|addr|94 sw 5th ave",
       "type": "address",
       "title": "CRA approves purchase and sale agreement for property at 94 SW 5th Avenue",
@@ -4870,11 +4764,7 @@
       "first_date": "2026-06-16",
       "latest_date": "2026-07-21",
       "next_date": null,
-      "next_body_meeting": {
-        "date": "2026-12-17",
-        "title": "Town Commission Meeting",
-        "link": "https://www.jupiterinletcolony.gov/AgendaCenter/ViewFile/Agenda/_12172026-77"
-      },
+      "next_body_meeting": null,
       "entities": [
         {
           "name": "Andre M. Webster",
@@ -5251,7 +5141,7 @@
         "mentions": []
       },
       "first_seen": "2026-12-17",
-      "is_new": true
+      "is_new": false
     },
     {
       "key": "DELRAY|case|261270",
@@ -5311,7 +5201,7 @@
         "mentions": []
       },
       "first_seen": "2026-12-17",
-      "is_new": true
+      "is_new": false
     },
     {
       "key": "DELRAY|case|261423",
@@ -5371,7 +5261,7 @@
         "mentions": []
       },
       "first_seen": "2026-12-17",
-      "is_new": true
+      "is_new": false
     },
     {
       "key": "DELRAY|case|ORDINANCENO4626",
@@ -5431,6 +5321,71 @@
         "mentions": []
       },
       "first_seen": "2026-12-17",
+      "is_new": false
+    },
+    {
+      "key": "RIVBEACH|case|VIIA",
+      "type": "address",
+      "title": "Lake Drive Property Owners requests rezoning for Gateway Mixed Use project",
+      "address": "VII.a",
+      "munis": [
+        "RIVBEACH"
+      ],
+      "muni_names": "City of Riviera Beach",
+      "body": "Event,Planning and Zoning Board Meeting",
+      "kind": "rezoning",
+      "kind_label": "Rezoning",
+      "group": "zoning",
+      "signals": [
+        {
+          "id": "kind",
+          "label": "Rezoning",
+          "tone": "warn"
+        }
+      ],
+      "hypothesis": false,
+      "hypothesis_text": null,
+      "hook": "An ordinance to rezone multiple parcels from Downtown Core and Multiple Family/Hotel District to Inlet Harbor Center-Planned Unit Development (IHC-PUD) for the Gateway Mixed Use project.",
+      "evidence": {
+        "quote": "Planning and Zoning Staff recommend that the Planning and Zoning Board recommend to the City of Riviera Beach City to DENY approval of the Gateway Mixed Use project.",
+        "page": 3,
+        "verified": true,
+        "date": "2026-12-10",
+        "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=677"
+      },
+      "timeline": [
+        {
+          "date": "2026-12-10",
+          "body": "Event,Planning and Zoning Board Meeting",
+          "action": "recommend to deny approval",
+          "summary": "An ordinance to rezone multiple parcels from Downtown Core and Multiple Family/Hotel District to Inlet Harbor Center-Planned Unit Development (IHC-PUD) for the Gateway Mixed Use project.",
+          "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=677",
+          "addresses": []
+        }
+      ],
+      "appearance_count": 1,
+      "first_date": "2026-12-10",
+      "latest_date": "2026-12-10",
+      "next_date": null,
+      "next_body_meeting": null,
+      "entities": [
+        {
+          "name": "Lake Drive Property Owners LLC",
+          "role": "applicant"
+        }
+      ],
+      "amount": null,
+      "questions": [
+        "What can be built under the new zoning that cannot be built now?",
+        "Who owns the land and who is the applicant?",
+        "What did staff and neighbors say?"
+      ],
+      "score": 30,
+      "web": {
+        "checked": false,
+        "mentions": []
+      },
+      "first_seen": "2026-12-18",
       "is_new": true
     }
   ]

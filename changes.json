@@ -1,38 +1,5 @@
 [
   {
-    "muni_short": "JUIC",
-    "muni_full": "Town of Jupiter Inlet Colony",
-    "title": "Town Commission Meeting",
-    "date": "2026-11-09",
-    "type": "added",
-    "time": "6:00 PM",
-    "detected_at": "2026-11-03T05:44:31.823040+00:00"
-  },
-  {
-    "muni_short": "JUIC",
-    "muni_full": "Town of Jupiter Inlet Colony",
-    "title": "Regular Town Commission Meeting",
-    "date": "2026-11-09",
-    "type": "added",
-    "time": "6:00 PM",
-    "detected_at": "2026-11-03T05:44:31.823040+00:00"
-  },
-  {
-    "muni_short": "NPB",
-    "muni_full": "Village of North Palm Beach",
-    "title": "Planning, Zoning, and Adjustment Board",
-    "date": "2026-11-04",
-    "type": "modified",
-    "time": "11:43 AM",
-    "fields_changed": {
-      "time": {
-        "old": "5:00PM",
-        "new": "11:43 AM"
-      }
-    },
-    "detected_at": "2026-11-03T05:44:31.823040+00:00"
-  },
-  {
     "muni_short": "PBC",
     "muni_full": "Palm Beach County",
     "title": "Board of County Commissioners Meeting",
@@ -2662,5 +2629,14 @@
     "time": "1:22 PM",
     "type": "removed",
     "detected_at": "2026-12-18T04:23:48.188163+00:00"
+  },
+  {
+    "muni_short": "BOYNTON",
+    "muni_full": "City of Boynton Beach",
+    "title": "CRA Advisory Board Meeting",
+    "date": "2027-01-07",
+    "type": "added",
+    "time": "6:00 PM",
+    "detected_at": "2026-12-19T04:17:57.652088+00:00"
   }
 ]
