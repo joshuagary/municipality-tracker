@@ -1,9 +1,9 @@
 {
   "schema": 2,
-  "generated_at": "2026-12-20T04:02:07.200892+00:00",
-  "today": "2026-12-19",
+  "generated_at": "2026-12-21T04:33:38.225916+00:00",
+  "today": "2026-12-20",
   "lookback_months": 6,
-  "meetings_scanned": 327,
+  "meetings_scanned": 315,
   "meetings_pending_analysis": 0,
   "llm_available": true,
   "coverage_by_municipality": {
@@ -43,7 +43,7 @@
       "pending": 0
     },
     "JUNOBEACH": {
-      "meetings": 26,
+      "meetings": 27,
       "with_document": 16,
       "with_items": 10,
       "items": 26,
@@ -68,13 +68,6 @@
       "with_document": 7,
       "with_items": 7,
       "items": 22,
-      "pending": 0
-    },
-    "PALMBEACH": {
-      "meetings": 13,
-      "with_document": 0,
-      "with_items": 0,
-      "items": 0,
       "pending": 0
     },
     "PBC": {
