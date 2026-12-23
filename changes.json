@@ -1,14 +1,5 @@
 [
   {
-    "muni_short": "JUNOBEACH",
-    "muni_full": "Town of Juno Beach",
-    "title": "Planning and Zoning Board",
-    "date": "2026-12-07",
-    "type": "added",
-    "time": "4:00 PM",
-    "detected_at": "2026-11-08T04:57:45.684407+00:00"
-  },
-  {
     "muni_short": "BOYNTON",
     "muni_full": "City of Boynton Beach",
     "title": "City Commission Agenda Review Workshop",
@@ -2623,5 +2614,32 @@
     "time": "6:00 PM",
     "type": "removed",
     "detected_at": "2026-12-22T05:52:42.583852+00:00"
+  },
+  {
+    "muni_short": "MANALAPAN",
+    "muni_full": "Town of Manalapan",
+    "title": "Special Town Commission Meeting",
+    "date": "2026-12-01",
+    "type": "added",
+    "time": "6:00 PM",
+    "detected_at": "2026-12-23T05:08:59.710404+00:00"
+  },
+  {
+    "muni_short": "MANALAPAN",
+    "muni_full": "Town of Manalapan",
+    "title": "Town Commission Meeting",
+    "date": "2026-12-08",
+    "type": "added",
+    "time": "6:00 PM",
+    "detected_at": "2026-12-23T05:08:59.710404+00:00"
+  },
+  {
+    "muni_short": "MANALAPAN",
+    "muni_full": "Town of Manalapan",
+    "title": "Town Commission Executive Session",
+    "date": "2026-12-08",
+    "type": "added",
+    "time": "6:00 PM",
+    "detected_at": "2026-12-23T05:08:59.710404+00:00"
   }
 ]
