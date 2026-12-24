@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated_at": "2026-12-23T05:11:38.494238+00:00",
-  "today": "2026-12-23",
+  "generated_at": "2026-12-24T05:17:17.101655+00:00",
+  "today": "2026-12-24",
   "lookback_months": 6,
   "meetings_scanned": 327,
   "meetings_pending_analysis": 0,
@@ -1878,7 +1878,7 @@
         "mentions": []
       },
       "first_seen": "2026-12-23",
-      "is_new": true
+      "is_new": false
     },
     {
       "key": "MANALAPAN|case|ORDINANCE403",
@@ -1957,7 +1957,7 @@
         "mentions": []
       },
       "first_seen": "2026-12-23",
-      "is_new": true
+      "is_new": false
     },
     {
       "key": "WESTLAKE|case|ORDINANCE202608",
@@ -3059,7 +3059,7 @@
         "mentions": []
       },
       "first_seen": "2026-12-23",
-      "is_new": true
+      "is_new": false
     },
     {
       "key": "MANALAPAN|case|ORDINANCE402",
@@ -3132,7 +3132,7 @@
         "mentions": []
       },
       "first_seen": "2026-12-23",
-      "is_new": true
+      "is_new": false
     },
     {
       "key": "NPB|addr|2585 conroy dr",
@@ -4374,7 +4374,7 @@
         "mentions": []
       },
       "first_seen": "2026-12-23",
-      "is_new": true
+      "is_new": false
     },
     {
       "key": "DELRAY|addr|300 w atlantic ave",
