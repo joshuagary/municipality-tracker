@@ -1,23 +1,5 @@
 [
   {
-    "muni_short": "PBG",
-    "muni_full": "City of Palm Beach Gardens",
-    "title": "City Council Meeting",
-    "date": "2026-11-05",
-    "time": "6:00 PM",
-    "type": "removed",
-    "detected_at": "2026-11-12T06:14:13.512993+00:00"
-  },
-  {
-    "muni_short": "PBG",
-    "muni_full": "City of Palm Beach Gardens",
-    "title": "City Council Meeting",
-    "date": "2026-12-03",
-    "time": "6:00 PM",
-    "type": "removed",
-    "detected_at": "2026-11-12T06:14:13.512993+00:00"
-  },
-  {
     "muni_short": "BOYNTON",
     "muni_full": "City of Boynton Beach",
     "title": "City Commission Agenda Review Workshop November 12, 2026 100 E. Ocean Avenue Event Details",
@@ -2515,5 +2497,14 @@
     "type": "added",
     "time": "6:00 PM",
     "detected_at": "2026-12-23T05:08:59.710404+00:00"
+  },
+  {
+    "muni_short": "JUNOBEACH",
+    "muni_full": "Town of Juno Beach",
+    "title": "Town Council Regular Meeting",
+    "date": "2027-01-27",
+    "type": "added",
+    "time": "5:30 PM",
+    "detected_at": "2026-12-28T05:11:43.893656+00:00"
   }
 ]
