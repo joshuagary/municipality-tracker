@@ -1,14 +1,14 @@
 {
   "schema": 2,
-  "generated_at": "2026-12-28T05:13:15.484203+00:00",
-  "today": "2026-12-28",
+  "generated_at": "2026-12-29T06:20:39.002281+00:00",
+  "today": "2026-12-29",
   "lookback_months": 6,
-  "meetings_scanned": 328,
+  "meetings_scanned": 332,
   "meetings_pending_analysis": 0,
   "llm_available": true,
   "coverage_by_municipality": {
     "BOCA": {
-      "meetings": 38,
+      "meetings": 41,
       "with_document": 1,
       "with_items": 0,
       "items": 0,
@@ -33,6 +33,13 @@
       "with_document": 35,
       "with_items": 29,
       "items": 171,
+      "pending": 0
+    },
+    "GULFSTREAM": {
+      "meetings": 1,
+      "with_document": 0,
+      "with_items": 0,
+      "items": 0,
       "pending": 0
     },
     "JUIC": {

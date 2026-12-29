@@ -1,383 +1,5 @@
 [
   {
-    "muni_short": "BOYNTON",
-    "muni_full": "City of Boynton Beach",
-    "title": "City Commission Agenda Review Workshop November 12, 2026 100 E. Ocean Avenue Event Details",
-    "date": "2026-11-12",
-    "time": "6:00 PM",
-    "type": "removed",
-    "detected_at": "2026-11-13T05:38:12.287421+00:00"
-  },
-  {
-    "muni_short": "BOYNTON",
-    "muni_full": "City of Boynton Beach",
-    "title": "City Commission Meeting",
-    "date": "2026-11-17",
-    "time": "6:00 PM",
-    "type": "removed",
-    "detected_at": "2026-11-13T05:38:12.287421+00:00"
-  },
-  {
-    "muni_short": "BOYNTON",
-    "muni_full": "City of Boynton Beach",
-    "title": "City Commission Meeting",
-    "date": "2026-11-05",
-    "time": "6:00 PM",
-    "type": "removed",
-    "detected_at": "2026-11-13T05:38:12.287421+00:00"
-  },
-  {
-    "muni_short": "BOYNTON",
-    "muni_full": "City of Boynton Beach",
-    "title": "Boynton Beach Community Redevelopment Agency (BBCRA) Board Monthly Meeting",
-    "date": "2026-11-10",
-    "time": "6:00 PM",
-    "type": "removed",
-    "detected_at": "2026-11-13T05:38:12.287421+00:00"
-  },
-  {
-    "muni_short": "BOYNTON",
-    "muni_full": "City of Boynton Beach",
-    "title": "City Commission Agenda Review Workshop",
-    "date": "2026-11-12",
-    "time": "6:00 PM",
-    "type": "removed",
-    "detected_at": "2026-11-13T05:38:12.287421+00:00"
-  },
-  {
-    "muni_short": "BOYNTON",
-    "muni_full": "City of Boynton Beach",
-    "title": "CRA Advisory Board Meeting",
-    "date": "2026-11-18",
-    "time": "6:00 PM",
-    "type": "removed",
-    "detected_at": "2026-11-13T05:38:12.287421+00:00"
-  },
-  {
-    "muni_short": "BOYNTON",
-    "muni_full": "City of Boynton Beach",
-    "title": "City Commission Agenda Review Workshop",
-    "date": "2026-11-25",
-    "time": "6:00 PM",
-    "type": "removed",
-    "detected_at": "2026-11-13T05:38:12.287421+00:00"
-  },
-  {
-    "muni_short": "BOYNTON",
-    "muni_full": "City of Boynton Beach",
-    "title": "City Commission Meeting",
-    "date": "2026-12-01",
-    "time": "6:00 PM",
-    "type": "removed",
-    "detected_at": "2026-11-13T05:38:12.287421+00:00"
-  },
-  {
-    "muni_short": "BOYNTON",
-    "muni_full": "City of Boynton Beach",
-    "title": "Boynton Beach Community Redevelopment Agency (BBCRA) Board Monthly Meeting",
-    "date": "2026-12-08",
-    "time": "6:00 PM",
-    "type": "removed",
-    "detected_at": "2026-11-13T05:38:12.287421+00:00"
-  },
-  {
-    "muni_short": "BOYNTON",
-    "muni_full": "City of Boynton Beach",
-    "title": "City Commission Agenda Review Workshop",
-    "date": "2026-12-10",
-    "time": "6:00 PM",
-    "type": "removed",
-    "detected_at": "2026-11-13T05:38:12.287421+00:00"
-  },
-  {
-    "muni_short": "BOYNTON",
-    "muni_full": "City of Boynton Beach",
-    "title": "City Commission Meeting",
-    "date": "2026-12-15",
-    "time": "6:00 PM",
-    "type": "removed",
-    "detected_at": "2026-11-13T05:38:12.287421+00:00"
-  },
-  {
-    "muni_short": "BOYNTON",
-    "muni_full": "City of Boynton Beach",
-    "title": "CRA Advisory Board Meeting",
-    "date": "2026-12-16",
-    "time": "6:00 PM",
-    "type": "removed",
-    "detected_at": "2026-11-13T05:38:12.287421+00:00"
-  },
-  {
-    "muni_short": "JUP",
-    "muni_full": "Town of Jupiter",
-    "title": "Community Redevelopment Agency (CRA) Regular Meeting",
-    "date": "2026-11-05",
-    "time": "6:30 PM",
-    "type": "removed",
-    "detected_at": "2026-11-13T05:38:12.287421+00:00"
-  },
-  {
-    "muni_short": "JUP",
-    "muni_full": "Town of Jupiter",
-    "title": "Town Council Regular Meeting",
-    "date": "2026-11-05",
-    "time": "7:00 PM",
-    "type": "removed",
-    "detected_at": "2026-11-13T05:38:12.287421+00:00"
-  },
-  {
-    "muni_short": "JUP",
-    "muni_full": "Town of Jupiter",
-    "title": "Town Council Regular Meeting",
-    "date": "2026-11-17",
-    "time": "7:00 PM",
-    "type": "removed",
-    "detected_at": "2026-11-13T05:38:12.287421+00:00"
-  },
-  {
-    "muni_short": "JUP",
-    "muni_full": "Town of Jupiter",
-    "title": "Town Council Regular Meeting",
-    "date": "2026-12-01",
-    "time": "7:00 PM",
-    "type": "removed",
-    "detected_at": "2026-11-13T05:38:12.287421+00:00"
-  },
-  {
-    "muni_short": "JUP",
-    "muni_full": "Town of Jupiter",
-    "title": "Town Council Regular Meeting",
-    "date": "2026-12-15",
-    "time": "7:00 PM",
-    "type": "removed",
-    "detected_at": "2026-11-13T05:38:12.287421+00:00"
-  },
-  {
-    "muni_short": "NPB",
-    "muni_full": "Village of North Palm Beach",
-    "title": "Village Council",
-    "date": "2026-11-05",
-    "time": "12:05 PM",
-    "type": "removed",
-    "detected_at": "2026-11-13T05:38:12.287421+00:00"
-  },
-  {
-    "muni_short": "NPB",
-    "muni_full": "Village of North Palm Beach",
-    "title": "Planning, Zoning, and Adjustment Board",
-    "date": "2026-11-04",
-    "time": "2:59 PM",
-    "type": "removed",
-    "detected_at": "2026-11-13T05:38:12.287421+00:00"
-  },
-  {
-    "muni_short": "BOYNTON",
-    "muni_full": "City of Boynton Beach",
-    "title": "City Commission Meeting November 17, 2026 100 E. Ocean Avenue Event Details",
-    "date": "2026-11-17",
-    "type": "added",
-    "time": "6:00 PM",
-    "detected_at": "2026-11-14T05:25:34.313859+00:00"
-  },
-  {
-    "muni_short": "BOYNTON",
-    "muni_full": "City of Boynton Beach",
-    "title": "CRA Advisory Board Meeting November 18, 2026 100 E. Ocean Avenue Event Details",
-    "date": "2026-11-18",
-    "type": "added",
-    "time": "6:00 PM",
-    "detected_at": "2026-11-14T05:25:34.313859+00:00"
-  },
-  {
-    "muni_short": "BOYNTON",
-    "muni_full": "City of Boynton Beach",
-    "title": "City Commission Meeting",
-    "date": "2026-11-17",
-    "type": "added",
-    "time": "6:00 PM",
-    "detected_at": "2026-11-14T05:25:34.313859+00:00"
-  },
-  {
-    "muni_short": "BOYNTON",
-    "muni_full": "City of Boynton Beach",
-    "title": "City Commission Meeting",
-    "date": "2026-11-05",
-    "type": "added",
-    "time": "6:00 PM",
-    "detected_at": "2026-11-14T05:25:34.313859+00:00"
-  },
-  {
-    "muni_short": "BOYNTON",
-    "muni_full": "City of Boynton Beach",
-    "title": "Boynton Beach Community Redevelopment Agency (BBCRA) Board Monthly Meeting",
-    "date": "2026-11-10",
-    "type": "added",
-    "time": "6:00 PM",
-    "detected_at": "2026-11-14T05:25:34.313859+00:00"
-  },
-  {
-    "muni_short": "BOYNTON",
-    "muni_full": "City of Boynton Beach",
-    "title": "CANCELED - City Commission Agenda Review Workshop",
-    "date": "2026-11-12",
-    "type": "added",
-    "time": "6:00 PM",
-    "detected_at": "2026-11-14T05:25:34.313859+00:00"
-  },
-  {
-    "muni_short": "BOYNTON",
-    "muni_full": "City of Boynton Beach",
-    "title": "CRA Advisory Board Meeting",
-    "date": "2026-11-18",
-    "type": "added",
-    "time": "6:00 PM",
-    "detected_at": "2026-11-14T05:25:34.313859+00:00"
-  },
-  {
-    "muni_short": "BOYNTON",
-    "muni_full": "City of Boynton Beach",
-    "title": "City Commission Agenda Review Workshop",
-    "date": "2026-11-25",
-    "type": "added",
-    "time": "6:00 PM",
-    "detected_at": "2026-11-14T05:25:34.313859+00:00"
-  },
-  {
-    "muni_short": "BOYNTON",
-    "muni_full": "City of Boynton Beach",
-    "title": "City Commission Meeting",
-    "date": "2026-12-01",
-    "type": "added",
-    "time": "6:00 PM",
-    "detected_at": "2026-11-14T05:25:34.313859+00:00"
-  },
-  {
-    "muni_short": "BOYNTON",
-    "muni_full": "City of Boynton Beach",
-    "title": "Boynton Beach Community Redevelopment Agency (BBCRA) Board Monthly Meeting",
-    "date": "2026-12-08",
-    "type": "added",
-    "time": "6:00 PM",
-    "detected_at": "2026-11-14T05:25:34.313859+00:00"
-  },
-  {
-    "muni_short": "BOYNTON",
-    "muni_full": "City of Boynton Beach",
-    "title": "City Commission Agenda Review Workshop",
-    "date": "2026-12-10",
-    "type": "added",
-    "time": "6:00 PM",
-    "detected_at": "2026-11-14T05:25:34.313859+00:00"
-  },
-  {
-    "muni_short": "BOYNTON",
-    "muni_full": "City of Boynton Beach",
-    "title": "City Commission Meeting",
-    "date": "2026-12-15",
-    "type": "added",
-    "time": "6:00 PM",
-    "detected_at": "2026-11-14T05:25:34.313859+00:00"
-  },
-  {
-    "muni_short": "BOYNTON",
-    "muni_full": "City of Boynton Beach",
-    "title": "CRA Advisory Board Meeting",
-    "date": "2026-12-16",
-    "type": "added",
-    "time": "6:00 PM",
-    "detected_at": "2026-11-14T05:25:34.313859+00:00"
-  },
-  {
-    "muni_short": "PBG",
-    "muni_full": "City of Palm Beach Gardens",
-    "title": "City Council Meeting",
-    "date": "2026-11-05",
-    "type": "added",
-    "time": "6:00 PM",
-    "detected_at": "2026-11-14T05:25:34.313859+00:00"
-  },
-  {
-    "muni_short": "PBG",
-    "muni_full": "City of Palm Beach Gardens",
-    "title": "City Council Meeting",
-    "date": "2026-12-03",
-    "type": "added",
-    "time": "6:00 PM",
-    "detected_at": "2026-11-14T05:25:34.313859+00:00"
-  },
-  {
-    "muni_short": "JUP",
-    "muni_full": "Town of Jupiter",
-    "title": "Community Redevelopment Agency (CRA) Regular Meeting",
-    "date": "2026-11-05",
-    "type": "added",
-    "time": "6:30 PM",
-    "detected_at": "2026-11-14T05:25:34.313859+00:00"
-  },
-  {
-    "muni_short": "JUP",
-    "muni_full": "Town of Jupiter",
-    "title": "Town Council Regular Meeting",
-    "date": "2026-11-05",
-    "type": "added",
-    "time": "7:00 PM",
-    "detected_at": "2026-11-14T05:25:34.313859+00:00"
-  },
-  {
-    "muni_short": "JUP",
-    "muni_full": "Town of Jupiter",
-    "title": "Town Council Regular Meeting",
-    "date": "2026-11-17",
-    "type": "added",
-    "time": "7:00 PM",
-    "detected_at": "2026-11-14T05:25:34.313859+00:00"
-  },
-  {
-    "muni_short": "JUP",
-    "muni_full": "Town of Jupiter",
-    "title": "Town Council Regular Meeting",
-    "date": "2026-12-01",
-    "type": "added",
-    "time": "7:00 PM",
-    "detected_at": "2026-11-14T05:25:34.313859+00:00"
-  },
-  {
-    "muni_short": "JUP",
-    "muni_full": "Town of Jupiter",
-    "title": "Town Council Regular Meeting",
-    "date": "2026-12-15",
-    "type": "added",
-    "time": "7:00 PM",
-    "detected_at": "2026-11-14T05:25:34.313859+00:00"
-  },
-  {
-    "muni_short": "NPB",
-    "muni_full": "Village of North Palm Beach",
-    "title": "Village Council",
-    "date": "2026-11-05",
-    "type": "added",
-    "time": "12:05 PM",
-    "detected_at": "2026-11-14T05:25:34.313859+00:00"
-  },
-  {
-    "muni_short": "NPB",
-    "muni_full": "Village of North Palm Beach",
-    "title": "Planning, Zoning, and Adjustment Board",
-    "date": "2026-11-04",
-    "type": "added",
-    "time": "2:59 PM",
-    "detected_at": "2026-11-14T05:25:34.313859+00:00"
-  },
-  {
-    "muni_short": "GULFSTREAM",
-    "muni_full": "Town of Gulf Stream",
-    "title": "Regular Town Commission Meeting",
-    "date": "2026-11-13",
-    "time": "9:00 AM",
-    "type": "removed",
-    "detected_at": "2026-11-14T05:25:34.313859+00:00"
-  },
-  {
     "muni_short": "WESTLAKE",
     "muni_full": "City of Westlake",
     "title": "City Council Workshop",
@@ -2506,5 +2128,41 @@
     "type": "added",
     "time": "5:30 PM",
     "detected_at": "2026-12-28T05:11:43.893656+00:00"
+  },
+  {
+    "muni_short": "BOCA",
+    "muni_full": "City of Boca Raton",
+    "title": "Community Redevelopment Agency Regular Meeting / City Council Workshop Meeting",
+    "date": "2027-01-11",
+    "type": "added",
+    "time": "1:30 PM",
+    "detected_at": "2026-12-29T06:18:15.130466+00:00"
+  },
+  {
+    "muni_short": "BOCA",
+    "muni_full": "City of Boca Raton",
+    "title": "City Council Regular Meeting",
+    "date": "2027-01-12",
+    "type": "added",
+    "time": "6:00 PM",
+    "detected_at": "2026-12-29T06:18:15.130466+00:00"
+  },
+  {
+    "muni_short": "BOCA",
+    "muni_full": "City of Boca Raton",
+    "title": "City Council Regular Meeting",
+    "date": "2027-01-26",
+    "type": "added",
+    "time": "6:00 PM",
+    "detected_at": "2026-12-29T06:18:15.130466+00:00"
+  },
+  {
+    "muni_short": "GULFSTREAM",
+    "muni_full": "Town of Gulf Stream",
+    "title": "Regular Town Commission Meeting",
+    "date": "2027-01-08",
+    "type": "added",
+    "time": "9:00 AM",
+    "detected_at": "2026-12-29T06:18:15.130466+00:00"
   }
 ]
