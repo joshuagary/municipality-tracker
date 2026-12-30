@@ -1,21 +1,21 @@
 {
   "schema": 2,
-  "generated_at": "2026-12-29T06:20:39.002281+00:00",
-  "today": "2026-12-29",
+  "generated_at": "2026-12-30T05:26:31.114556+00:00",
+  "today": "2026-12-30",
   "lookback_months": 6,
-  "meetings_scanned": 332,
+  "meetings_scanned": 334,
   "meetings_pending_analysis": 0,
   "llm_available": true,
   "coverage_by_municipality": {
     "BOCA": {
-      "meetings": 41,
+      "meetings": 42,
       "with_document": 1,
       "with_items": 0,
       "items": 0,
       "pending": 0
     },
     "BOYNTON": {
-      "meetings": 37,
+      "meetings": 38,
       "with_document": 0,
       "with_items": 0,
       "items": 0,
@@ -107,9 +107,9 @@
     },
     "WESTLAKE": {
       "meetings": 19,
-      "with_document": 18,
-      "with_items": 14,
-      "items": 43,
+      "with_document": 19,
+      "with_items": 15,
+      "items": 49,
       "pending": 0
     },
     "WPB": {
@@ -121,6 +121,80 @@
     }
   },
   "leads": [
+    {
+      "key": "WESTLAKE|case|RESOLUTION202702",
+      "type": "address",
+      "title": "City considers second amendment to property lease agreement with Minto PBLH",
+      "address": "Resolution 2027-02",
+      "munis": [
+        "WESTLAKE"
+      ],
+      "muni_names": "City of Westlake",
+      "body": "City Council Regular Meeting",
+      "kind": "land_transaction",
+      "kind_label": "Land deal",
+      "group": "land",
+      "signals": [
+        {
+          "id": "kind",
+          "label": "Land deal",
+          "tone": "warn"
+        },
+        {
+          "id": "upcoming",
+          "label": "On Jan 5 agenda",
+          "tone": "success"
+        }
+      ],
+      "hypothesis": false,
+      "hypothesis_text": null,
+      "hook": "The City Council is reviewing a second amendment to the property lease agreement between the city and Minto PBLH, LLC.",
+      "evidence": {
+        "quote": "Resolution 2027-02 \u2013 Second Amendment to the Property Lease Agreement between Minto PBLH, LLC and the City of Westlake",
+        "page": 3,
+        "verified": true,
+        "date": "2027-01-05",
+        "link": "https://mccmeetings.blob.core.usgovcloudapi.net/westlakefl-pubu/MEET-Agenda-55ae8f60a09048e8bf03713fa3b2630c.pdf"
+      },
+      "timeline": [
+        {
+          "date": "2027-01-05",
+          "body": "City Council Regular Meeting",
+          "action": "approve",
+          "summary": "The City Council is reviewing a second amendment to the property lease agreement between the city and Minto PBLH, LLC.",
+          "link": "https://mccmeetings.blob.core.usgovcloudapi.net/westlakefl-pubu/MEET-Agenda-55ae8f60a09048e8bf03713fa3b2630c.pdf",
+          "addresses": []
+        }
+      ],
+      "appearance_count": 1,
+      "first_date": "2027-01-05",
+      "latest_date": "2027-01-05",
+      "next_date": "2027-01-05",
+      "next_body_meeting": {
+        "date": "2027-01-05",
+        "title": "City Council Regular Meeting",
+        "link": "https://mccmeetings.blob.core.usgovcloudapi.net/westlakefl-pubu/MEET-Agenda-55ae8f60a09048e8bf03713fa3b2630c.pdf"
+      },
+      "entities": [
+        {
+          "name": "Minto PBLH, LLC",
+          "role": "owner"
+        }
+      ],
+      "amount": null,
+      "questions": [
+        "Who is buying or leasing, and at what price?",
+        "Was the property appraised or competitively offered?",
+        "Who owned it before and what was it last sold for?"
+      ],
+      "score": 43,
+      "web": {
+        "checked": false,
+        "mentions": []
+      },
+      "first_seen": "2026-12-30",
+      "is_new": true
+    },
     {
       "key": "NPB|case|502025CA004670XXXAMB",
       "type": "address",
@@ -4293,7 +4367,7 @@
       "next_body_meeting": {
         "date": "2027-01-05",
         "title": "City Council Regular Meeting",
-        "link": "https://www.westlakegov.com/meetings"
+        "link": "https://mccmeetings.blob.core.usgovcloudapi.net/westlakefl-pubu/MEET-Agenda-55ae8f60a09048e8bf03713fa3b2630c.pdf"
       },
       "entities": [],
       "amount": null,
@@ -5340,71 +5414,6 @@
         "mentions": []
       },
       "first_seen": "2026-12-17",
-      "is_new": false
-    },
-    {
-      "key": "RIVBEACH|case|VIIA",
-      "type": "address",
-      "title": "Lake Drive Property Owners requests rezoning for Gateway Mixed Use project",
-      "address": "VII.a",
-      "munis": [
-        "RIVBEACH"
-      ],
-      "muni_names": "City of Riviera Beach",
-      "body": "Event,Planning and Zoning Board Meeting",
-      "kind": "rezoning",
-      "kind_label": "Rezoning",
-      "group": "zoning",
-      "signals": [
-        {
-          "id": "kind",
-          "label": "Rezoning",
-          "tone": "warn"
-        }
-      ],
-      "hypothesis": false,
-      "hypothesis_text": null,
-      "hook": "An ordinance to rezone multiple parcels from Downtown Core and Multiple Family/Hotel District to Inlet Harbor Center-Planned Unit Development (IHC-PUD) for the Gateway Mixed Use project.",
-      "evidence": {
-        "quote": "Planning and Zoning Staff recommend that the Planning and Zoning Board recommend to the City of Riviera Beach City to DENY approval of the Gateway Mixed Use project.",
-        "page": 3,
-        "verified": true,
-        "date": "2026-12-10",
-        "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=677"
-      },
-      "timeline": [
-        {
-          "date": "2026-12-10",
-          "body": "Event,Planning and Zoning Board Meeting",
-          "action": "recommend to deny approval",
-          "summary": "An ordinance to rezone multiple parcels from Downtown Core and Multiple Family/Hotel District to Inlet Harbor Center-Planned Unit Development (IHC-PUD) for the Gateway Mixed Use project.",
-          "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=677",
-          "addresses": []
-        }
-      ],
-      "appearance_count": 1,
-      "first_date": "2026-12-10",
-      "latest_date": "2026-12-10",
-      "next_date": null,
-      "next_body_meeting": null,
-      "entities": [
-        {
-          "name": "Lake Drive Property Owners LLC",
-          "role": "applicant"
-        }
-      ],
-      "amount": null,
-      "questions": [
-        "What can be built under the new zoning that cannot be built now?",
-        "Who owns the land and who is the applicant?",
-        "What did staff and neighbors say?"
-      ],
-      "score": 30,
-      "web": {
-        "checked": false,
-        "mentions": []
-      },
-      "first_seen": "2026-12-18",
       "is_new": false
     }
   ]

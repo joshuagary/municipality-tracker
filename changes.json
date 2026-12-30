@@ -2164,5 +2164,68 @@
     "type": "added",
     "time": "9:00 AM",
     "detected_at": "2026-12-29T06:18:15.130466+00:00"
+  },
+  {
+    "muni_short": "BOCA",
+    "muni_full": "City of Boca Raton",
+    "title": "Community Redevelopment Agency Regular Meeting / City Council Workshop Meeting",
+    "date": "2027-01-25",
+    "type": "added",
+    "time": "1:30 PM",
+    "detected_at": "2026-12-30T05:24:32.537036+00:00"
+  },
+  {
+    "muni_short": "BOYNTON",
+    "muni_full": "City of Boynton Beach",
+    "title": "City Commission Meeting January 19, 2027 100 E. Ocean Avenue Event Details",
+    "date": "2027-01-19",
+    "type": "added",
+    "time": "6:00 PM",
+    "detected_at": "2026-12-30T05:24:32.537036+00:00"
+  },
+  {
+    "muni_short": "WESTLAKE",
+    "muni_full": "City of Westlake",
+    "title": "City Council Regular Meeting",
+    "date": "2027-01-05",
+    "type": "modified",
+    "time": "6:00 PM",
+    "fields_changed": {
+      "has_agenda": {
+        "old": false,
+        "new": true
+      }
+    },
+    "detected_at": "2026-12-30T05:24:32.537036+00:00"
+  },
+  {
+    "muni_short": "PALMBEACH",
+    "muni_full": "Town of Palm Beach",
+    "title": "Local Planning Agency (LPA)",
+    "date": "2027-01-13",
+    "type": "modified",
+    "time": "9:30 AM",
+    "fields_changed": {
+      "has_agenda": {
+        "old": false,
+        "new": true
+      }
+    },
+    "detected_at": "2026-12-30T05:24:32.537036+00:00"
+  },
+  {
+    "muni_short": "PALMBEACH",
+    "muni_full": "Town of Palm Beach",
+    "title": "Town Council Development Review Meeting",
+    "date": "2027-01-13",
+    "type": "modified",
+    "time": "9:45 AM",
+    "fields_changed": {
+      "time": {
+        "old": "9:30 AM",
+        "new": "9:45 AM"
+      }
+    },
+    "detected_at": "2026-12-30T05:24:32.537036+00:00"
   }
 ]

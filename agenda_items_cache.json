@@ -12954,6 +12954,156 @@
      "link": "https://manalapan.org/wp-content/uploads/2026/12/TOWN-COMMISSION-EXECUTIVE-SESSION-12082026-DOAH-Hearing.pdf"
     }
    ]
+  },
+  "WESTLAKE|2027-01-05|city council regular meeting": {
+   "doc_hash": "a8f47057b93cfc24",
+   "analyzed_at": "2026-12-30",
+   "items": [
+    {
+     "headline": "City considers second amendment to property lease agreement with Minto PBLH",
+     "kind": "land_transaction",
+     "address": "",
+     "case_no": "Resolution 2027-02",
+     "entities": [
+      {
+       "name": "Minto PBLH, LLC",
+       "role": "owner"
+      }
+     ],
+     "amount": null,
+     "action": "approve",
+     "consent": false,
+     "summary": "The City Council is reviewing a second amendment to the property lease agreement between the city and Minto PBLH, LLC.",
+     "evidence": {
+      "quote": "Resolution 2027-02 \u2013 Second Amendment to the Property Lease Agreement between Minto PBLH, LLC and the City of Westlake",
+      "page": 3,
+      "verified": true
+     },
+     "muni_short": "WESTLAKE",
+     "muni_full": "City of Westlake",
+     "body": "City Council Regular Meeting",
+     "date": "2027-01-05",
+     "link": "https://mccmeetings.blob.core.usgovcloudapi.net/westlakefl-pubu/MEET-Agenda-55ae8f60a09048e8bf03713fa3b2630c.pdf"
+    },
+    {
+     "headline": "Seminole Improvement District reimbursement agreement for Park Master Plan improvements",
+     "kind": "contract_vendor",
+     "address": "",
+     "case_no": "",
+     "entities": [],
+     "amount": null,
+     "action": "approve",
+     "consent": false,
+     "summary": "The City Manager submitted a reimbursement agreement with the Seminole Improvement District regarding Park Master Plan improvements.",
+     "evidence": {
+      "quote": "Park Master Plan Improvements \u2013 Reimbursement Agreement with Seminole Improvement District (SID)",
+      "page": 3,
+      "verified": true
+     },
+     "muni_short": "WESTLAKE",
+     "muni_full": "City of Westlake",
+     "body": "City Council Regular Meeting",
+     "date": "2027-01-05",
+     "link": "https://mccmeetings.blob.core.usgovcloudapi.net/westlakefl-pubu/MEET-Agenda-55ae8f60a09048e8bf03713fa3b2630c.pdf"
+    },
+    {
+     "headline": "Acceptance of State Legislative Appropriation and FDEP Grant for park improvements",
+     "kind": "contract_vendor",
+     "address": "",
+     "case_no": "L2628",
+     "entities": [],
+     "amount": 600000,
+     "action": "approve",
+     "consent": false,
+     "summary": "The city is accepting a $600,000 state legislative appropriation and FDEP Grant Agreement for park master plan improvements.",
+     "evidence": {
+      "quote": "Park Master Plan Improvements \u2013 Acceptance of $600,000 State Legislative Appropriation and FDEP Grant Agreement (L2628)",
+      "page": 3,
+      "verified": true
+     },
+     "muni_short": "WESTLAKE",
+     "muni_full": "City of Westlake",
+     "body": "City Council Regular Meeting",
+     "date": "2027-01-05",
+     "link": "https://mccmeetings.blob.core.usgovcloudapi.net/westlakefl-pubu/MEET-Agenda-55ae8f60a09048e8bf03713fa3b2630c.pdf"
+    },
+    {
+     "headline": "Termination of IT service agreements with Avatara and Dynamic Quest",
+     "kind": "contract_vendor",
+     "address": "",
+     "case_no": "",
+     "entities": [
+      {
+       "name": "Avatara, LLC",
+       "role": "vendor"
+      },
+      {
+       "name": "Dynamic Quest",
+       "role": "vendor"
+      },
+      {
+       "name": "NetOne Technologies",
+       "role": "vendor"
+      }
+     ],
+     "amount": null,
+     "action": "approve",
+     "consent": false,
+     "summary": "The City Manager submitted an item regarding the termination and non-renewal of IT service agreements with Avatara, LLC and Dynamic Quest.",
+     "evidence": {
+      "quote": "Termination and Non-Renewal of IT Service Agreements with Avatara, LLC and Dynamic Quest (formerly NetOne Technologies)",
+      "page": 3,
+      "verified": true
+     },
+     "muni_short": "WESTLAKE",
+     "muni_full": "City of Westlake",
+     "body": "City Council Regular Meeting",
+     "date": "2027-01-05",
+     "link": "https://mccmeetings.blob.core.usgovcloudapi.net/westlakefl-pubu/MEET-Agenda-55ae8f60a09048e8bf03713fa3b2630c.pdf"
+    },
+    {
+     "headline": "Authorization to pursue transportation funding for traffic signal installation",
+     "kind": "contract_vendor",
+     "address": "",
+     "case_no": "",
+     "entities": [],
+     "amount": null,
+     "action": "approve",
+     "consent": false,
+     "summary": "The City Manager seeks authorization to pursue transportation funding for a traffic signal at Seminole Pratt Whitney Road and Waters Edge Drive.",
+     "evidence": {
+      "quote": "Authorization to Pursue Transportation Funding \u2013 Seminole Pratt Whitney Road and Waters Edge Drive Traffic Signal",
+      "page": 4,
+      "verified": true
+     },
+     "muni_short": "WESTLAKE",
+     "muni_full": "City of Westlake",
+     "body": "City Council Regular Meeting",
+     "date": "2027-01-05",
+     "link": "https://mccmeetings.blob.core.usgovcloudapi.net/westlakefl-pubu/MEET-Agenda-55ae8f60a09048e8bf03713fa3b2630c.pdf"
+    },
+    {
+     "headline": "Discussion regarding city facility planning, site control, and future space needs",
+     "kind": "land_transaction",
+     "address": "",
+     "case_no": "",
+     "entities": [],
+     "amount": null,
+     "action": "approve",
+     "consent": false,
+     "summary": "The City Manager scheduled a discussion regarding city facility planning, site control, and future space needs.",
+     "evidence": {
+      "quote": "Discussion Regarding City Facility Planning, Site Control, and Future Space Needs",
+      "page": 4,
+      "verified": true
+     },
+     "muni_short": "WESTLAKE",
+     "muni_full": "City of Westlake",
+     "body": "City Council Regular Meeting",
+     "date": "2027-01-05",
+     "link": "https://mccmeetings.blob.core.usgovcloudapi.net/westlakefl-pubu/MEET-Agenda-55ae8f60a09048e8bf03713fa3b2630c.pdf"
+    }
+   ]
   }
  },
  "nodoc": {
@@ -13078,8 +13228,8 @@
   "JUP|2026-06-18|town council budget workshop": "2026-12-29",
   "PBC|2026-12-03|zoning commission": "2026-12-24",
   "JUNOBEACH|2026-12-07|planning and zoning board": "2026-12-29",
-  "JUNOBEACH|2026-12-09|town council regular meeting": "2026-12-23",
-  "PBC|2026-12-16|bcc zoning hearing": "2026-12-23",
+  "JUNOBEACH|2026-12-09|town council regular meeting": "2026-12-30",
+  "PBC|2026-12-16|bcc zoning hearing": "2026-12-30",
   "JUNOBEACH|2026-12-21|special town council meeting": "2026-12-28",
   "PALMBEACH|2026-06-02|planning and zoning commission meeting": "2026-12-29",
   "PALMBEACH|2026-06-09|town council regular meeting": "2026-12-29",
