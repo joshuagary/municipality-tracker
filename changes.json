@@ -1,14 +1,5 @@
 [
   {
-    "muni_short": "WESTLAKE",
-    "muni_full": "City of Westlake",
-    "title": "City Council Workshop",
-    "date": "2026-12-15",
-    "type": "added",
-    "time": "4:00 PM",
-    "detected_at": "2026-11-16T05:19:41.243666+00:00"
-  },
-  {
     "muni_short": "PALMBEACH",
     "muni_full": "Town of Palm Beach",
     "title": "Local Planning Agency (LPA)",
@@ -2227,5 +2218,41 @@
       }
     },
     "detected_at": "2026-12-30T05:24:32.537036+00:00"
+  },
+  {
+    "muni_short": "DELRAY",
+    "muni_full": "City of Delray Beach",
+    "title": "Board of Adjustment",
+    "date": "2027-01-07",
+    "type": "added",
+    "time": "5:01 PM",
+    "detected_at": "2026-12-31T05:26:26.006879+00:00"
+  },
+  {
+    "muni_short": "NPB",
+    "muni_full": "Village of North Palm Beach",
+    "title": "Planning, Zoning and Adjustment Board",
+    "date": "2027-01-05",
+    "type": "added",
+    "time": "6:00 PM",
+    "detected_at": "2026-12-31T05:26:26.006879+00:00"
+  },
+  {
+    "muni_short": "BOYNTON",
+    "muni_full": "City of Boynton Beach",
+    "title": "City Commission Meeting January 19, 2027 100 E. Ocean Avenue Event Details",
+    "date": "2027-01-19",
+    "time": "6:00 PM",
+    "type": "removed",
+    "detected_at": "2026-12-31T05:26:26.006879+00:00"
+  },
+  {
+    "muni_short": "NPB",
+    "muni_full": "Village of North Palm Beach",
+    "title": "Planning, Zoning & Adjustment Board",
+    "date": "2026-12-01",
+    "time": "11:16 AM",
+    "type": "removed",
+    "detected_at": "2026-12-31T05:26:26.006879+00:00"
   }
 ]

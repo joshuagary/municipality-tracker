@@ -5912,569 +5912,6 @@
     }
    ]
   },
-  "NPB|2026-11-04|planning, zoning, and adjustment board": {
-   "doc_hash": "8b75363db021e015",
-   "analyzed_at": "2026-11-22",
-   "items": [
-    {
-     "headline": "Approval requested for exterior paint color changes at a commercial shopping plaza",
-     "kind": "design_review",
-     "address": "784 US Highway 1",
-     "case_no": "PZ-2026-85",
-     "entities": [
-      {
-       "name": "784 US1 LLC",
-       "role": "owner"
-      }
-     ],
-     "amount": null,
-     "action": "approve",
-     "consent": false,
-     "summary": "The property owner requests appearance review approval to amend building paint colors without making other physical modifications.",
-     "evidence": {
-      "quote": "A request from 784 US1 LLC, owner of the subject property, requesting Appearance Review approval for an amendment to the building paint colors.",
-      "page": 1,
-      "verified": true
-     },
-     "muni_short": "NPB",
-     "muni_full": "Village of North Palm Beach",
-     "body": "Planning, Zoning, and Adjustment Board",
-     "date": "2026-11-04",
-     "link": "https://www.village-npb.org/AgendaCenter/ViewFile/Agenda/_11042026-1387"
-    },
-    {
-     "headline": "Development of a new office and warehouse building with a revised site plan",
-     "kind": "site_plan",
-     "address": "9250 Alternate A1A",
-     "case_no": "PZ-2026-60",
-     "entities": [
-      {
-       "name": "L&D Holdings, LLC",
-       "role": "applicant"
-      },
-      {
-       "name": "Agrusa and Sons Contracting, Inc.",
-       "role": "developer"
-      }
-     ],
-     "amount": null,
-     "action": "approve",
-     "consent": false,
-     "summary": "The applicant requests approval to develop a 3,000 square foot office and warehouse building on the southern half of a commercial property and approve a revised site plan for the northern half.",
-     "evidence": {
-      "quote": "Consideration of Approval: A request from L&D Holdings, LLC, contract purchaser of the subject property located at 9250 Alternate A1A, for the development of a 3,000 square foot office and warehouse building on the southern half of the commercial property and approving a revised site plan for the no",
-      "page": 2,
-      "verified": true
-     },
-     "muni_short": "NPB",
-     "muni_full": "Village of North Palm Beach",
-     "body": "Planning, Zoning, and Adjustment Board",
-     "date": "2026-11-04",
-     "link": "https://www.village-npb.org/AgendaCenter/ViewFile/Agenda/_11042026-1387"
-    },
-    {
-     "headline": "Site plan approval and special exception for vehicle sales and marine store",
-     "kind": "site_plan",
-     "address": "631 North Lake Boulevard",
-     "case_no": "",
-     "entities": [
-      {
-       "name": "Lott Brothers",
-       "role": "applicant"
-      },
-      {
-       "name": "Nautical Ventures",
-       "role": "applicant"
-      },
-      {
-       "name": "George Gentile",
-       "role": "architect"
-      },
-      {
-       "name": "Gentile & Co.",
-       "role": "architect"
-      }
-     ],
-     "amount": null,
-     "action": "approve",
-     "consent": false,
-     "summary": "The applicant presented a request for site plan approval and a special exception to permit watercraft sales and repair alongside continued operation of an existing marina.",
-     "evidence": {
-      "quote": "The applicant, represented by George Gentile of Gentile & Co., presented a request for site plan approval and a special exception to permit vehicle sales or repair at the property.",
-      "page": 4,
-      "verified": true
-     },
-     "muni_short": "NPB",
-     "muni_full": "Village of North Palm Beach",
-     "body": "Planning, Zoning, and Adjustment Board",
-     "date": "2026-11-04",
-     "link": "https://www.village-npb.org/AgendaCenter/ViewFile/Agenda/_11042026-1387"
-    },
-    {
-     "headline": "Site plan and appearance amendment for mixed-use development with waivers",
-     "kind": "site_plan",
-     "address": "200 Yacht Club Drive",
-     "case_no": "",
-     "entities": [
-      {
-       "name": "Lindsay Jean-Louis",
-       "role": "applicant"
-      },
-      {
-       "name": "Urban Design Studio",
-       "role": "applicant"
-      }
-     ],
-     "amount": null,
-     "action": "approve",
-     "consent": false,
-     "summary": "The applicant requested a site plan and appearance amendment for a previously approved mixed-use development, relocating the pool, revising unit mix, modifying Building C, and reducing parking spaces.",
-     "evidence": {
-      "quote": "Lindsay Jean-Louis of Urban Design Studio, representing the property owner and contract purchaser, presented a request for a site plan and appearance amendment to the previously approved mixed-use development at 200 Yacht Club Drive.",
-      "page": 4,
-      "verified": true
-     },
-     "muni_short": "NPB",
-     "muni_full": "Village of North Palm Beach",
-     "body": "Planning, Zoning, and Adjustment Board",
-     "date": "2026-11-04",
-     "link": "https://www.village-npb.org/AgendaCenter/ViewFile/Agenda/_11042026-1387"
-    },
-    {
-     "headline": "Appearance review for building paint color amendments on high density residential property",
-     "kind": "design_review",
-     "address": "100 Shore Court",
-     "case_no": "",
-     "entities": [
-      {
-       "name": "Shore Club Apartments \u201cA\u201d Inc.",
-       "role": "applicant"
-      },
-      {
-       "name": "Santiago Cleves",
-       "role": "applicant"
-      },
-      {
-       "name": "Chen Moore & Associates, Inc.",
-       "role": "vendor"
-      }
-     ],
-     "amount": null,
-     "action": "approve",
-     "consent": false,
-     "summary": "The condominium association requested appearance review approval to change the exterior building paint colors to Blue Cruise and Snowbound.",
-     "evidence": {
-      "quote": "Consideration of Approval: A request from Shore Club Apartments \u201cA\u201d Inc., the condominium association for the subject property, requesting Appearance Review approval for an amendment to the building paint colors.",
-      "page": 7,
-      "verified": true
-     },
-     "muni_short": "NPB",
-     "muni_full": "Village of North Palm Beach",
-     "body": "Planning, Zoning, and Adjustment Board",
-     "date": "2026-11-04",
-     "link": "https://www.village-npb.org/AgendaCenter/ViewFile/Agenda/_11042026-1387"
-    },
-    {
-     "headline": "Master sign plan amendment update for tenant signage criteria",
-     "kind": "design_review",
-     "address": "420 US Highway 1",
-     "case_no": "",
-     "entities": [
-      {
-       "name": "Mark Weber",
-       "role": "applicant"
-      },
-      {
-       "name": "Preferred Sign",
-       "role": "vendor"
-      },
-      {
-       "name": "SOVS HOLDINGS LLC",
-       "role": "owner"
-      },
-      {
-       "name": "Santiago Cleves",
-       "role": "applicant"
-      },
-      {
-       "name": "Chen Moore & Associates, Inc.",
-       "role": "vendor"
-      }
-     ],
-     "amount": null,
-     "action": "approve",
-     "consent": false,
-     "summary": "The applicant requested a master sign plan amendment to update tenant signage criteria, construction specifications, and permitted colors for the commercial property.",
-     "evidence": {
-      "quote": "Consideration of Approval: A request from, Mark Weber, Preferred Sign, on behalf of the property owner, SOVS HOLDINGS LLC, for a Master Sign Plan Amendment for the property located at 420 US Highway 1.",
-      "page": 7,
-      "verified": true
-     },
-     "muni_short": "NPB",
-     "muni_full": "Village of North Palm Beach",
-     "body": "Planning, Zoning, and Adjustment Board",
-     "date": "2026-11-04",
-     "link": "https://www.village-npb.org/AgendaCenter/ViewFile/Agenda/_11042026-1387"
-    },
-    {
-     "headline": "Variance requested for side setbacks to construct single-family home addition",
-     "kind": "variance",
-     "address": "2601 Conroy Drive",
-     "case_no": "68-43-42-17-05-000-0490",
-     "entities": [
-      {
-       "name": "Elizabeth Melanson",
-       "role": "owner"
-      }
-     ],
-     "amount": null,
-     "action": "approve",
-     "consent": false,
-     "summary": "The property owner requested a variance to allow a residential addition to encroach into the required 10-foot side setbacks using existing walls of the main structure.",
-     "evidence": {
-      "quote": "Consideration of Approval: A request from Elizabeth Melanson, property owner, for a variance to allow the construction of an addition that encroaches into the required 10-foot side setbacks by 0.3 feet (4 inches) on the west side and 0.8 feet (9 inches) on the east side.",
-      "page": 9,
-      "verified": true
-     },
-     "muni_short": "NPB",
-     "muni_full": "Village of North Palm Beach",
-     "body": "Planning, Zoning, and Adjustment Board",
-     "date": "2026-11-04",
-     "link": "https://www.village-npb.org/AgendaCenter/ViewFile/Agenda/_11042026-1387"
-    }
-   ]
-  },
-  "NPB|2026-10-06|planning, zoning and adjustment board": {
-   "doc_hash": "59e4d655c2cb3857",
-   "analyzed_at": "2026-11-22",
-   "items": [
-    {
-     "headline": "Appearance review requested for building paint color amendments at Shore Club Apartments",
-     "kind": "design_review",
-     "address": "100 Shore Court",
-     "case_no": "20261277",
-     "entities": [
-      {
-       "name": "Shore Club Apartments \u201cA\u201d Inc.",
-       "role": "applicant"
-      }
-     ],
-     "amount": null,
-     "action": "approve",
-     "consent": false,
-     "summary": "The condominium association is requesting Appearance Review approval to change the building paint colors to Blue Cruise and Snowbound with no other physical modifications.",
-     "evidence": {
-      "quote": "requesting Appearance Review approval for an amendment to the building paint colors.",
-      "page": 1,
-      "verified": true
-     },
-     "muni_short": "NPB",
-     "muni_full": "Village of North Palm Beach",
-     "body": "Planning, Zoning and Adjustment Board",
-     "date": "2026-10-06",
-     "link": "https://www.village-npb.org/AgendaCenter/ViewFile/Agenda/_10062026-1377"
-    },
-    {
-     "headline": "Master sign plan amendment requested for Shops at Village Square at 420 US Highway 1",
-     "kind": "design_review",
-     "address": "420 US Highway 1",
-     "case_no": "SP-2026-77",
-     "entities": [
-      {
-       "name": "Mark Weber",
-       "role": "applicant"
-      },
-      {
-       "name": "Preferred Sign",
-       "role": "applicant"
-      },
-      {
-       "name": "SOVS HOLDINGS LLC",
-       "role": "owner"
-      }
-     ],
-     "amount": null,
-     "action": "approve",
-     "consent": false,
-     "summary": "An application for a Master Sign Plan Amendment to establish a new unified tenant wall sign design and associated sign standards for the property.",
-     "evidence": {
-      "quote": "request from, Mark Weber, Preferred Sign, on behalf of the property owner, SOVS HOLDINGS LLC, for a Master Sign Plan Amendment",
-      "page": 1,
-      "verified": true
-     },
-     "muni_short": "NPB",
-     "muni_full": "Village of North Palm Beach",
-     "body": "Planning, Zoning and Adjustment Board",
-     "date": "2026-10-06",
-     "link": "https://www.village-npb.org/AgendaCenter/ViewFile/Agenda/_10062026-1377"
-    },
-    {
-     "headline": "Side setback variance requested for residential addition at 2601 Conroy Drive",
-     "kind": "variance",
-     "address": "2601 Conroy Drive",
-     "case_no": "68-43-42-17-05-000-0490",
-     "entities": [
-      {
-       "name": "Elizabeth Melanson",
-       "role": "applicant"
-      }
-     ],
-     "amount": null,
-     "action": "approve",
-     "consent": false,
-     "summary": "A property owner is seeking a variance to allow a home addition to encroach into the required side setbacks using existing walls of the main structure.",
-     "evidence": {
-      "quote": "request from Elizabeth Melanson, property owner, for a variance to allow the construction of an addition that encroaches into the required 10-foot side setbacks",
-      "page": 2,
-      "verified": true
-     },
-     "muni_short": "NPB",
-     "muni_full": "Village of North Palm Beach",
-     "body": "Planning, Zoning and Adjustment Board",
-     "date": "2026-10-06",
-     "link": "https://www.village-npb.org/AgendaCenter/ViewFile/Agenda/_10062026-1377"
-    }
-   ]
-  },
-  "NPB|2026-08-04|planning, zoning, and adjustment board": {
-   "doc_hash": "68000365cc70b1ef",
-   "analyzed_at": "2026-11-22",
-   "items": [
-    {
-     "headline": "Site plan update and watercraft sales special exception for commercial marina",
-     "kind": "site_plan",
-     "address": "631 Northlake Boulevard",
-     "case_no": "SP-2026-43",
-     "entities": [
-      {
-       "name": "Gentile and Co.",
-       "role": "applicant"
-      },
-      {
-       "name": "Lott Brothers",
-       "role": "owner"
-      },
-      {
-       "name": "Lott Holdings",
-       "role": "applicant"
-      },
-      {
-       "name": "Nautical Venture Group, Inc.",
-       "role": "applicant"
-      }
-     ],
-     "amount": null,
-     "action": "approve",
-     "consent": false,
-     "summary": "The applicant requests site plan approval for landscaping, parking, and signage updates along with a special exception use to add vehicle and watercraft sales at 631 Northlake Boulevard.",
-     "evidence": {
-      "quote": "A request from Gentile and Co., on behalf of the property owner and applicant, Lott Brothers/Lott Holdings, and Nautical Venture Group, Inc., for (1) site plan approval to update the property",
-      "page": 1,
-      "verified": true
-     },
-     "muni_short": "NPB",
-     "muni_full": "Village of North Palm Beach",
-     "body": "Planning, Zoning, and Adjustment Board",
-     "date": "2026-08-04",
-     "link": "https://www.village-npb.org/AgendaCenter/ViewFile/Agenda/_08042026-1363"
-    },
-    {
-     "headline": "Site plan and appearance amendment with waivers for mixed-use development project",
-     "kind": "site_plan",
-     "address": "200 Yacht Club Drive",
-     "case_no": "",
-     "entities": [
-      {
-       "name": "Urban Design Studio",
-       "role": "applicant"
-      },
-      {
-       "name": "Robbins NPB LLC",
-       "role": "owner"
-      },
-      {
-       "name": "Navarro Lowery, Inc.",
-       "role": "applicant"
-      }
-     ],
-     "amount": null,
-     "action": "public hearing",
-     "consent": false,
-     "summary": "An application was submitted for approval of a Site Plan and Appearance amendment with waivers for a previously approved mixed-use development project located at 200 Yacht Club Drive.",
-     "evidence": {
-      "quote": "A request from Urban Design Studio, agent for Robbins NPB LLC (property owner) and Navarro Lowery, Inc. (contract purchaser) for approval of Site Plan and Appearance amendment with waivers",
-      "page": 2,
-      "verified": true
-     },
-     "muni_short": "NPB",
-     "muni_full": "Village of North Palm Beach",
-     "body": "Planning, Zoning, and Adjustment Board",
-     "date": "2026-08-04",
-     "link": "https://www.village-npb.org/AgendaCenter/ViewFile/Agenda/_08042026-1363"
-    },
-    {
-     "headline": "Variance approval for residential property located at 2585 Conroy Drive",
-     "kind": "variance",
-     "address": "2585 Conroy Drive",
-     "case_no": "",
-     "entities": [],
-     "amount": null,
-     "action": "approve",
-     "consent": false,
-     "summary": "The board reviewed and approved a variance request for 2585 Conroy Drive after a staff presentation and public discussion regarding hardship and code requirements.",
-     "evidence": {
-      "quote": "1. 2585 Conroy Drive Variance",
-      "page": 4,
-      "verified": true
-     },
-     "muni_short": "NPB",
-     "muni_full": "Village of North Palm Beach",
-     "body": "Planning, Zoning, and Adjustment Board",
-     "date": "2026-08-04",
-     "link": "https://www.village-npb.org/AgendaCenter/ViewFile/Agenda/_08042026-1363"
-    }
-   ]
-  },
-  "NPB|2026-07-07|planning, zoning, and adjustment board": {
-   "doc_hash": "929429c13946107f",
-   "analyzed_at": "2026-11-22",
-   "items": [
-    {
-     "headline": "Board to consider side setback variance for 2585 Conroy Drive addition",
-     "kind": "variance",
-     "address": "2585 Conroy Drive",
-     "case_no": "",
-     "entities": [
-      {
-       "name": "Pavel Just",
-       "role": "applicant"
-      },
-      {
-       "name": "Michal Velek",
-       "role": "owner"
-      }
-     ],
-     "amount": null,
-     "action": "public hearing",
-     "consent": false,
-     "summary": "A request for a variance to allow an addition to encroach the required 10-foot side setback by 0.6 feet to utilize an existing wall.",
-     "evidence": {
-      "quote": "A request from Pavel Just, on behalf of Michal Velek, property owner, for a variance to allow for the construction of an addition that encroaches the required 10-foot side setback by 0.6 feet",
-      "page": 2,
-      "verified": true
-     },
-     "muni_short": "NPB",
-     "muni_full": "Village of North Palm Beach",
-     "body": "Planning, Zoning, and Adjustment Board",
-     "date": "2026-07-07",
-     "link": "https://www.village-npb.org/AgendaCenter/ViewFile/Agenda/_07072026-1350"
-    },
-    {
-     "headline": "Site plan and appearance review for improvements at 719 Northlake Blvd",
-     "kind": "site_plan",
-     "address": "719 Northlake Blvd",
-     "case_no": "",
-     "entities": [
-      {
-       "name": "Jennifer Morton",
-       "role": "applicant"
-      },
-      {
-       "name": "JMorton",
-       "role": "applicant"
-      }
-     ],
-     "amount": null,
-     "action": "approve",
-     "consent": false,
-     "summary": "The board approved proposed site improvements including landscaping, fa\u00e7ade changes, and repainting for the property.",
-     "evidence": {
-      "quote": "Ms. Lopez-Mojica gave a staff presentation explaining the proposed improvements on the site including landscaping, fa\u00e7ade changes, and repainting.",
-      "page": 4,
-      "verified": true
-     },
-     "muni_short": "NPB",
-     "muni_full": "Village of North Palm Beach",
-     "body": "Planning, Zoning, and Adjustment Board",
-     "date": "2026-07-07",
-     "link": "https://www.village-npb.org/AgendaCenter/ViewFile/Agenda/_07072026-1350"
-    }
-   ]
-  },
-  "NPB|2026-06-02|planning, zoning, and adjustment board": {
-   "doc_hash": "fd73fe598565769c",
-   "analyzed_at": "2026-11-22",
-   "items": [
-    {
-     "headline": "Site plan and appearance review for commercial property at 719 Northlake Blvd",
-     "kind": "site_plan",
-     "address": "719 Northlake Blvd",
-     "case_no": "SP-2026-45",
-     "entities": [
-      {
-       "name": "JMorton Planning and Landscape Architecture",
-       "role": "applicant"
-      },
-      {
-       "name": "Dawn Pfaff LLC",
-       "role": "owner"
-      },
-      {
-       "name": "Robert Pfaff LLC",
-       "role": "owner"
-      },
-      {
-       "name": "Michelle L. Duchene",
-       "role": "architect"
-      }
-     ],
-     "amount": null,
-     "action": "approve",
-     "consent": false,
-     "summary": "A request for Site Plan and Appearance Approval for landscaping improvements, a 5-foot-wide landscape buffer, vesting of existing nonconforming elements, a new cantilever roof extension, stucco over the front facade, column architectural improvements, and new exterior paint colors.",
-     "evidence": {
-      "quote": "A request from JMorton Planning and Landscape Architecture, on behalf of the property owners, Dawn Pfaff LLC and Robert Pfaff LLC, for Site Plan and Appearance Approval",
-      "page": 1,
-      "verified": true
-     },
-     "muni_short": "NPB",
-     "muni_full": "Village of North Palm Beach",
-     "body": "Planning, Zoning, and Adjustment Board",
-     "date": "2026-06-02",
-     "link": "https://www.village-npb.org/AgendaCenter/ViewFile/Agenda/_06022026-1343"
-    },
-    {
-     "headline": "Design review and site plan approval for an awning at Faith Lutheran Care Center",
-     "kind": "design_review",
-     "address": "301 Ebbtide Drive",
-     "case_no": "",
-     "entities": [
-      {
-       "name": "Faith Lutheran Care Center",
-       "role": "applicant"
-      },
-      {
-       "name": "Ivan Medugorac",
-       "role": "applicant"
-      }
-     ],
-     "amount": null,
-     "action": "approve",
-     "consent": false,
-     "summary": "Consideration of a proposed awning to provide ADA and wheelchair weather shelter to the front of the building.",
-     "evidence": {
-      "quote": "Ivan Medugorac, representing the Faith Lutheran Care Center, gave a brief description of the proposed awning, and how its purpose is to provide ADA/wheelchair weather shelter to the front of the building.",
-      "page": 4,
-      "verified": true
-     },
-     "muni_short": "NPB",
-     "muni_full": "Village of North Palm Beach",
-     "body": "Planning, Zoning, and Adjustment Board",
-     "date": "2026-06-02",
-     "link": "https://www.village-npb.org/AgendaCenter/ViewFile/Agenda/_06022026-1343"
-    }
-   ]
-  },
   "RIVBEACH|2026-11-23|event,community redevelopment agency": {
    "doc_hash": "38496bb6d742001f",
    "analyzed_at": "2026-11-23",
@@ -6891,140 +6328,6 @@
      "body": "Board of County Commissioners Meeting",
      "date": "2026-12-01",
      "link": "https://discover.pbc.gov/countycommissioners/Agenda_Master/20261201.pdf"
-    }
-   ]
-  },
-  "NPB|2026-12-01|planning, zoning & adjustment board": {
-   "doc_hash": "6e17f9e4c0320348",
-   "analyzed_at": "2026-11-27",
-   "items": [
-    {
-     "headline": "Request to replace monument sign at Safe Harbor Marina",
-     "kind": "design_review",
-     "address": "1037 Marina Drive",
-     "case_no": "PZ-2023-95",
-     "entities": [
-      {
-       "name": "Alternative Sign Group Inc.",
-       "role": "applicant"
-      },
-      {
-       "name": "SHM North Palm Beach LLC",
-       "role": "owner"
-      }
-     ],
-     "amount": null,
-     "action": "Consideration of Approval",
-     "consent": false,
-     "summary": "Alternative Sign Group Inc., on behalf of property owner SHM North Palm Beach LLC, requested approval for the replacement of a monument sign at 1037 Marina Drive.",
-     "evidence": {
-      "quote": "A request from, Alternative Sign Group Inc., on behalf of the property owner, SHM North Palm Beach LLC, for replacement of the monument sign for the property located at 1037 Marina Drive.",
-      "page": 1,
-      "verified": true
-     },
-     "muni_short": "NPB",
-     "muni_full": "Village of North Palm Beach",
-     "body": "Planning, Zoning & Adjustment Board",
-     "date": "2026-12-01",
-     "link": "https://www.village-npb.org/AgendaCenter/ViewFile/Agenda/_12012026-1396"
-    },
-    {
-     "headline": "Establishment of a Master Sign Plan for Family Church",
-     "kind": "design_review",
-     "address": "757 Lighthouse Drive",
-     "case_no": "PZ-2026-86",
-     "entities": [
-      {
-       "name": "Addie Mentry",
-       "role": "applicant"
-      },
-      {
-       "name": "AMLU Consulting",
-       "role": "applicant"
-      },
-      {
-       "name": "Family Church 17 LLC",
-       "role": "owner"
-      }
-     ],
-     "amount": null,
-     "action": "Consideration of Approval",
-     "consent": false,
-     "summary": "Addie Mentry with AMLU Consulting, on behalf of property owner Family Church 17 LLC, requested the establishment of a Master Sign Plan for 757 Lighthouse Drive.",
-     "evidence": {
-      "quote": "A request from Addie Mentry with AMLU Consulting, on behalf of the property owner, Family Church 17 LLC, for the establishment of a Master Sign Plan for the property locate at 757 Lighthouse Drive.",
-      "page": 2,
-      "verified": true
-     },
-     "muni_short": "NPB",
-     "muni_full": "Village of North Palm Beach",
-     "body": "Planning, Zoning & Adjustment Board",
-     "date": "2026-12-01",
-     "link": "https://www.village-npb.org/AgendaCenter/ViewFile/Agenda/_12012026-1396"
-    },
-    {
-     "headline": "Appearance review for building paint color amendments at 784 U.S. Highway 1",
-     "kind": "design_review",
-     "address": "784 U.S. Highway 1",
-     "case_no": "",
-     "entities": [
-      {
-       "name": "784 US1 LLC",
-       "role": "owner"
-      },
-      {
-       "name": "Zachary Parmisciano",
-       "role": "applicant"
-      }
-     ],
-     "amount": null,
-     "action": "approve",
-     "consent": false,
-     "summary": "784 US1 LLC sought appearance review approval for an amendment to the building paint colors and a whitewash finish for the brick.",
-     "evidence": {
-      "quote": "A request from 784 US1 LLC, owner of the subject property, requesting Appearance Review approval for an amendment to the building paint colors.",
-      "page": 4,
-      "verified": true
-     },
-     "muni_short": "NPB",
-     "muni_full": "Village of North Palm Beach",
-     "body": "Planning, Zoning & Adjustment Board",
-     "date": "2026-12-01",
-     "link": "https://www.village-npb.org/AgendaCenter/ViewFile/Agenda/_12012026-1396"
-    },
-    {
-     "headline": "Development of an office and warehouse building at 9250 Alternate A1A",
-     "kind": "site_plan",
-     "address": "9250 Alternate A1A",
-     "case_no": "PZ-2026-60",
-     "entities": [
-      {
-       "name": "L&D Holdings, LLC",
-       "role": "applicant"
-      },
-      {
-       "name": "Dino Agrusa",
-       "role": "applicant"
-      },
-      {
-       "name": "Stephan Yeckes",
-       "role": "architect"
-      }
-     ],
-     "amount": null,
-     "action": "approve",
-     "consent": false,
-     "summary": "L&D Holdings, LLC requested development of a 3,000 square foot office and warehouse building on the southern half of the commercial property and approval of a revised site plan for the north half.",
-     "evidence": {
-      "quote": "A request from L&D Holdings, LLC, contract purchaser of the subject property located at 9252 Alternate A1A, for the development of a 3,000 square foot office and warehouse building on the southern half of the commercial property and approving a revised site plan for the north half of the property.",
-      "page": 5,
-      "verified": true
-     },
-     "muni_short": "NPB",
-     "muni_full": "Village of North Palm Beach",
-     "body": "Planning, Zoning & Adjustment Board",
-     "date": "2026-12-01",
-     "link": "https://www.village-npb.org/AgendaCenter/ViewFile/Agenda/_12012026-1396"
     }
    ]
   },
@@ -12956,11 +12259,11 @@
    ]
   },
   "WESTLAKE|2027-01-05|city council regular meeting": {
-   "doc_hash": "a8f47057b93cfc24",
-   "analyzed_at": "2026-12-30",
+   "doc_hash": "98d7137be2c32a40",
+   "analyzed_at": "2026-12-31",
    "items": [
     {
-     "headline": "City considers second amendment to property lease agreement with Minto PBLH",
+     "headline": "City Council considers second amendment to property lease agreement with Minto PBLH",
      "kind": "land_transaction",
      "address": "",
      "case_no": "Resolution 2027-02",
@@ -12986,7 +12289,7 @@
      "link": "https://mccmeetings.blob.core.usgovcloudapi.net/westlakefl-pubu/MEET-Agenda-55ae8f60a09048e8bf03713fa3b2630c.pdf"
     },
     {
-     "headline": "Seminole Improvement District reimbursement agreement for Park Master Plan improvements",
+     "headline": "City considers park master plan improvements reimbursement agreement with Seminole Improvement District",
      "kind": "contract_vendor",
      "address": "",
      "case_no": "",
@@ -12994,7 +12297,7 @@
      "amount": null,
      "action": "approve",
      "consent": false,
-     "summary": "The City Manager submitted a reimbursement agreement with the Seminole Improvement District regarding Park Master Plan improvements.",
+     "summary": "The City Manager submitted a reimbursement agreement with the Seminole Improvement District concerning Park Master Plan Improvements.",
      "evidence": {
       "quote": "Park Master Plan Improvements \u2013 Reimbursement Agreement with Seminole Improvement District (SID)",
       "page": 3,
@@ -13007,15 +12310,15 @@
      "link": "https://mccmeetings.blob.core.usgovcloudapi.net/westlakefl-pubu/MEET-Agenda-55ae8f60a09048e8bf03713fa3b2630c.pdf"
     },
     {
-     "headline": "Acceptance of State Legislative Appropriation and FDEP Grant for park improvements",
-     "kind": "contract_vendor",
+     "headline": "City accepts state legislative appropriation and FDEP grant for park master plan",
+     "kind": "land_transaction",
      "address": "",
      "case_no": "L2628",
      "entities": [],
      "amount": 600000,
      "action": "approve",
      "consent": false,
-     "summary": "The city is accepting a $600,000 state legislative appropriation and FDEP Grant Agreement for park master plan improvements.",
+     "summary": "The city is accepting a $600,000 state legislative appropriation and an FDEP Grant Agreement for park master plan improvements.",
      "evidence": {
       "quote": "Park Master Plan Improvements \u2013 Acceptance of $600,000 State Legislative Appropriation and FDEP Grant Agreement (L2628)",
       "page": 3,
@@ -13028,62 +12331,7 @@
      "link": "https://mccmeetings.blob.core.usgovcloudapi.net/westlakefl-pubu/MEET-Agenda-55ae8f60a09048e8bf03713fa3b2630c.pdf"
     },
     {
-     "headline": "Termination of IT service agreements with Avatara and Dynamic Quest",
-     "kind": "contract_vendor",
-     "address": "",
-     "case_no": "",
-     "entities": [
-      {
-       "name": "Avatara, LLC",
-       "role": "vendor"
-      },
-      {
-       "name": "Dynamic Quest",
-       "role": "vendor"
-      },
-      {
-       "name": "NetOne Technologies",
-       "role": "vendor"
-      }
-     ],
-     "amount": null,
-     "action": "approve",
-     "consent": false,
-     "summary": "The City Manager submitted an item regarding the termination and non-renewal of IT service agreements with Avatara, LLC and Dynamic Quest.",
-     "evidence": {
-      "quote": "Termination and Non-Renewal of IT Service Agreements with Avatara, LLC and Dynamic Quest (formerly NetOne Technologies)",
-      "page": 3,
-      "verified": true
-     },
-     "muni_short": "WESTLAKE",
-     "muni_full": "City of Westlake",
-     "body": "City Council Regular Meeting",
-     "date": "2027-01-05",
-     "link": "https://mccmeetings.blob.core.usgovcloudapi.net/westlakefl-pubu/MEET-Agenda-55ae8f60a09048e8bf03713fa3b2630c.pdf"
-    },
-    {
-     "headline": "Authorization to pursue transportation funding for traffic signal installation",
-     "kind": "contract_vendor",
-     "address": "",
-     "case_no": "",
-     "entities": [],
-     "amount": null,
-     "action": "approve",
-     "consent": false,
-     "summary": "The City Manager seeks authorization to pursue transportation funding for a traffic signal at Seminole Pratt Whitney Road and Waters Edge Drive.",
-     "evidence": {
-      "quote": "Authorization to Pursue Transportation Funding \u2013 Seminole Pratt Whitney Road and Waters Edge Drive Traffic Signal",
-      "page": 4,
-      "verified": true
-     },
-     "muni_short": "WESTLAKE",
-     "muni_full": "City of Westlake",
-     "body": "City Council Regular Meeting",
-     "date": "2027-01-05",
-     "link": "https://mccmeetings.blob.core.usgovcloudapi.net/westlakefl-pubu/MEET-Agenda-55ae8f60a09048e8bf03713fa3b2630c.pdf"
-    },
-    {
-     "headline": "Discussion regarding city facility planning, site control, and future space needs",
+     "headline": "City plans discussion regarding city facility planning, site control, and space needs",
      "kind": "land_transaction",
      "address": "",
      "case_no": "",
@@ -13091,7 +12339,7 @@
      "amount": null,
      "action": "approve",
      "consent": false,
-     "summary": "The City Manager scheduled a discussion regarding city facility planning, site control, and future space needs.",
+     "summary": "City staff has scheduled a discussion regarding city facility planning, site control, and future space needs.",
      "evidence": {
       "quote": "Discussion Regarding City Facility Planning, Site Control, and Future Space Needs",
       "page": 4,
@@ -13102,6 +12350,232 @@
      "body": "City Council Regular Meeting",
      "date": "2027-01-05",
      "link": "https://mccmeetings.blob.core.usgovcloudapi.net/westlakefl-pubu/MEET-Agenda-55ae8f60a09048e8bf03713fa3b2630c.pdf"
+    }
+   ]
+  },
+  "DELRAY|2027-01-07|board of adjustment": {
+   "doc_hash": "91dabc649f5825e4",
+   "analyzed_at": "2026-12-31",
+   "items": [
+    {
+     "headline": "Consideration of setbacks and parking variances for carport enclosure at Vista Del Mar Drive",
+     "kind": "variance",
+     "address": "1222 Vista Del Mar Drive N",
+     "case_no": "PZ-000820-2026",
+     "entities": [
+      {
+       "name": "Leigh & Gwen Gove",
+       "role": "owner"
+      },
+      {
+       "name": "Joshua Berkoff",
+       "role": "applicant"
+      },
+      {
+       "name": "Berkoff Builders, LLC",
+       "role": "contractor"
+      }
+     ],
+     "amount": null,
+     "action": "Consideration of a variance",
+     "consent": false,
+     "summary": "Property owners request a variance to reduce the minimum required side interior setback and allow parking spaces within the front setback to enclose an existing carport.",
+     "evidence": {
+      "quote": "Consideration of a variance from Land Development Regulations (LDR) Section 4.3.4(K) and LDR Section 4.6.9(C)(2)(a) to reduce the minimum required side interior (west)setback from 10 feet to 7 feet, 8 inches",
+      "page": null,
+      "verified": true
+     },
+     "muni_short": "DELRAY",
+     "muni_full": "City of Delray Beach",
+     "body": "Board of Adjustment",
+     "date": "2027-01-07",
+     "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4738&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
+    },
+    {
+     "headline": "Consideration of a front setback variance for a single-family residence addition on Ingraham Avenue",
+     "kind": "variance",
+     "address": "1016 Ingraham Avenue",
+     "case_no": "PZ-000966-2026",
+     "entities": [
+      {
+       "name": "Augustus J Larson & Nancy E Larson",
+       "role": "owner"
+      },
+      {
+       "name": "Augustus J Larson",
+       "role": "applicant"
+      }
+     ],
+     "amount": null,
+     "action": "Consideration of a variance",
+     "consent": false,
+     "summary": "Applicants request a variance to reduce the required front setback from 25 feet to 20 feet for an addition to an existing single-family home.",
+     "evidence": {
+      "quote": "Consideration of a variance from Land Development Regulations (LDR) Section 4.3.4(K), Development Standards Matrix - Residential Zoning Districts, to reduce the required front setback from the minimum requirement of 25 feet to 20 feet",
+      "page": null,
+      "verified": true
+     },
+     "muni_short": "DELRAY",
+     "muni_full": "City of Delray Beach",
+     "body": "Board of Adjustment",
+     "date": "2027-01-07",
+     "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4738&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
+    },
+    {
+     "headline": "Consideration of a swimming pool yard encroachment setback variance on Casuarina Road",
+     "kind": "variance",
+     "address": "1111 Casuarina Road",
+     "case_no": "PZ-000991-2026",
+     "entities": [
+      {
+       "name": "1111 Casuarina LLC",
+       "role": "owner"
+      },
+      {
+       "name": "David Milledge",
+       "role": "applicant"
+      }
+     ],
+     "amount": null,
+     "action": "Consideration of one variance request",
+     "consent": false,
+     "summary": "The property owner seeks a variance to reduce the minimum setback requirement for a swimming pool adjacent to Gleason Street from 25 feet to 15 feet.",
+     "evidence": {
+      "quote": "Consideration of one variance request from Land Development Regulations (LDR) Section 4.6.15(G)(1)(a), Swimming pool, whirlpools, and spas: Yard encroachment, to reduce the minimum setback requirement from 25 feet to 15 feet",
+      "page": null,
+      "verified": true
+     },
+     "muni_short": "DELRAY",
+     "muni_full": "City of Delray Beach",
+     "body": "Board of Adjustment",
+     "date": "2027-01-07",
+     "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4738&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
+    },
+    {
+     "headline": "Consideration of front and side setback variances for a two-story addition on Vista Del Mar Drive North",
+     "kind": "variance",
+     "address": "1219 Vista Del Mar Drive North",
+     "case_no": "PZ-000576-2026",
+     "entities": [
+      {
+       "name": "Gerard Mastroianni and Laura Mastroianni",
+       "role": "owner"
+      },
+      {
+       "name": "Laura Mastroianni",
+       "role": "applicant"
+      }
+     ],
+     "amount": null,
+     "action": "Consideration of two variances",
+     "consent": false,
+     "summary": "Property owners request two variances to reduce the front and side interior setbacks to accommodate a proposed two-story addition to an existing single-family residence.",
+     "evidence": {
+      "quote": "Consideration of two variances from Land Development Regulations (LDR) Section 4.3.4(K), Development Standards Matrix - Residential Zoning Districts, to reduce the front (south) setback",
+      "page": null,
+      "verified": true
+     },
+     "muni_short": "DELRAY",
+     "muni_full": "City of Delray Beach",
+     "body": "Board of Adjustment",
+     "date": "2027-01-07",
+     "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4738&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
+    }
+   ]
+  },
+  "NPB|2027-01-05|planning, zoning and adjustment board": {
+   "doc_hash": "204e63f09f75597a",
+   "analyzed_at": "2026-12-31",
+   "items": [
+    {
+     "headline": "Replace old classroom building with three-story Student Union at private school",
+     "kind": "site_plan",
+     "address": "11000 Ellison Wilson Road",
+     "case_no": "PZ-2026-83",
+     "entities": [
+      {
+       "name": "Cotleur & Hearing",
+       "role": "applicant"
+      },
+      {
+       "name": "The Benjamin Private School, Inc.",
+       "role": "owner"
+      }
+     ],
+     "amount": null,
+     "action": "public hearing",
+     "consent": false,
+     "summary": "The applicant requests a major Planned Unit Development amendment to demolish an existing classroom building and construct a three-story, 25,290-square-foot Student Union with a dining hall and classrooms, reconfigure student drop-off, and approve three waivers.",
+     "evidence": {
+      "quote": "Consideration of Approval: A request from Cotleur & Hearing, on behalf of The Benjamin Private School, Inc., for a major amendment to the existing Planned Unit Development (PUD) to replace an existing classroom building with a three-story, 25,290-square-foot Student Union",
+      "page": 1,
+      "verified": true
+     },
+     "muni_short": "NPB",
+     "muni_full": "Village of North Palm Beach",
+     "body": "Planning, Zoning and Adjustment Board",
+     "date": "2027-01-05",
+     "link": "https://www.village-npb.org/AgendaCenter/ViewFile/Agenda/_01052027-1404"
+    },
+    {
+     "headline": "Replace existing monument sign for Safe Harbor Marina at Marina Drive",
+     "kind": "design_review",
+     "address": "1037 Marina Drive",
+     "case_no": "PZ-2026-95",
+     "entities": [
+      {
+       "name": "Alternative Sign Group, Inc.",
+       "role": "applicant"
+      },
+      {
+       "name": "SHM North Palm Beach LLC",
+       "role": "owner"
+      }
+     ],
+     "amount": null,
+     "action": "approve",
+     "consent": false,
+     "summary": "The applicant requested approval to replace one monument sign with a 27-square-foot internally illuminated cabinet sign.",
+     "evidence": {
+      "quote": "Consideration of Approval: A request from Alternative Sign Group, Inc., on behalf of the property owner, SHM North Palm Beach LLC for replacement of the monument sign for the property located at 1037 Marina Drive.",
+      "page": 4,
+      "verified": true
+     },
+     "muni_short": "NPB",
+     "muni_full": "Village of North Palm Beach",
+     "body": "Planning, Zoning and Adjustment Board",
+     "date": "2027-01-05",
+     "link": "https://www.village-npb.org/AgendaCenter/ViewFile/Agenda/_01052027-1404"
+    },
+    {
+     "headline": "Establish Master Sign Plan for Family Church property on Lighthouse Drive",
+     "kind": "design_review",
+     "address": "757 Lighthouse Drive",
+     "case_no": "PZ-2026-86",
+     "entities": [
+      {
+       "name": "Addie Mentry with AMLU Consulting",
+       "role": "applicant"
+      },
+      {
+       "name": "Family Church 17 LLC",
+       "role": "owner"
+      }
+     ],
+     "amount": null,
+     "action": "approve",
+     "consent": false,
+     "summary": "The applicant requested the establishment of a Master Sign Plan including a wall identification sign, a monument ground sign, and building identification numbers.",
+     "evidence": {
+      "quote": "Consideration of Approval: A request from Addie Mentry with AMLU Consulting, on behalf of the property owner, Family Church 17 LLC, for the establishment of a Master Sign Plan for the property located at 757 Lighthouse Drive.",
+      "page": 6,
+      "verified": true
+     },
+     "muni_short": "NPB",
+     "muni_full": "Village of North Palm Beach",
+     "body": "Planning, Zoning and Adjustment Board",
+     "date": "2027-01-05",
+     "link": "https://www.village-npb.org/AgendaCenter/ViewFile/Agenda/_01052027-1404"
     }
    ]
   }
@@ -13192,7 +12666,7 @@
   "JUNOBEACH|2026-10-19|planning and zoning board": "2026-12-26",
   "JUNOBEACH|2026-09-30|town council workshop - strategic plan": "2026-12-26",
   "JUIC|2026-06-03|town commission meeting": "2026-12-26",
-  "PBC|2026-11-16|bcc zoning hearing": "2026-12-24",
+  "PBC|2026-11-16|bcc zoning hearing": "2026-12-31",
   "BOCA|2026-11-09|community redevelopment agency/city council workshop": "2026-12-29",
   "BOCA|2026-11-10|city council regular meeting": "2026-12-29",
   "BOCA|2026-11-18|boca raton airport authority": "2026-12-29",
@@ -13226,7 +12700,7 @@
   "JUP|2026-06-02|town council regular meeting": "2026-12-29",
   "JUP|2026-06-16|town council regular meeting": "2026-12-29",
   "JUP|2026-06-18|town council budget workshop": "2026-12-29",
-  "PBC|2026-12-03|zoning commission": "2026-12-24",
+  "PBC|2026-12-03|zoning commission": "2026-12-31",
   "JUNOBEACH|2026-12-07|planning and zoning board": "2026-12-29",
   "JUNOBEACH|2026-12-09|town council regular meeting": "2026-12-30",
   "PBC|2026-12-16|bcc zoning hearing": "2026-12-30",

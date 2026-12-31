@@ -1,9 +1,9 @@
 {
   "schema": 2,
-  "generated_at": "2026-12-30T05:26:31.114556+00:00",
-  "today": "2026-12-30",
+  "generated_at": "2026-12-31T05:28:33.466488+00:00",
+  "today": "2026-12-31",
   "lookback_months": 6,
-  "meetings_scanned": 334,
+  "meetings_scanned": 329,
   "meetings_pending_analysis": 0,
   "llm_available": true,
   "coverage_by_municipality": {
@@ -15,7 +15,7 @@
       "pending": 0
     },
     "BOYNTON": {
-      "meetings": 38,
+      "meetings": 37,
       "with_document": 0,
       "with_items": 0,
       "items": 0,
@@ -29,10 +29,10 @@
       "pending": 0
     },
     "DELRAY": {
-      "meetings": 35,
-      "with_document": 35,
-      "with_items": 29,
-      "items": 171,
+      "meetings": 36,
+      "with_document": 36,
+      "with_items": 30,
+      "items": 175,
       "pending": 0
     },
     "GULFSTREAM": {
@@ -71,10 +71,10 @@
       "pending": 0
     },
     "NPB": {
-      "meetings": 7,
-      "with_document": 7,
-      "with_items": 7,
-      "items": 22,
+      "meetings": 2,
+      "with_document": 2,
+      "with_items": 2,
+      "items": 4,
       "pending": 0
     },
     "PALMBEACH": {
@@ -109,7 +109,7 @@
       "meetings": 19,
       "with_document": 19,
       "with_items": 15,
-      "items": 49,
+      "items": 47,
       "pending": 0
     },
     "WPB": {
@@ -122,9 +122,83 @@
   },
   "leads": [
     {
+      "key": "WESTLAKE|case|L2628",
+      "type": "address",
+      "title": "City accepts state legislative appropriation and FDEP grant for park master plan",
+      "address": "L2628",
+      "munis": [
+        "WESTLAKE"
+      ],
+      "muni_names": "City of Westlake",
+      "body": "City Council Regular Meeting",
+      "kind": "land_transaction",
+      "kind_label": "Land deal",
+      "group": "land",
+      "signals": [
+        {
+          "id": "kind",
+          "label": "Land deal",
+          "tone": "warn"
+        },
+        {
+          "id": "upcoming",
+          "label": "On Jan 5 agenda",
+          "tone": "success"
+        },
+        {
+          "id": "amount",
+          "label": "$600K",
+          "tone": "info"
+        }
+      ],
+      "hypothesis": false,
+      "hypothesis_text": null,
+      "hook": "The city is accepting a $600,000 state legislative appropriation and an FDEP Grant Agreement for park master plan improvements.",
+      "evidence": {
+        "quote": "Park Master Plan Improvements \u2013 Acceptance of $600,000 State Legislative Appropriation and FDEP Grant Agreement (L2628)",
+        "page": 3,
+        "verified": true,
+        "date": "2027-01-05",
+        "link": "https://mccmeetings.blob.core.usgovcloudapi.net/westlakefl-pubu/MEET-Agenda-55ae8f60a09048e8bf03713fa3b2630c.pdf"
+      },
+      "timeline": [
+        {
+          "date": "2027-01-05",
+          "body": "City Council Regular Meeting",
+          "action": "approve",
+          "summary": "The city is accepting a $600,000 state legislative appropriation and an FDEP Grant Agreement for park master plan improvements.",
+          "link": "https://mccmeetings.blob.core.usgovcloudapi.net/westlakefl-pubu/MEET-Agenda-55ae8f60a09048e8bf03713fa3b2630c.pdf",
+          "addresses": []
+        }
+      ],
+      "appearance_count": 1,
+      "first_date": "2027-01-05",
+      "latest_date": "2027-01-05",
+      "next_date": "2027-01-05",
+      "next_body_meeting": {
+        "date": "2027-01-05",
+        "title": "City Council Regular Meeting",
+        "link": "https://mccmeetings.blob.core.usgovcloudapi.net/westlakefl-pubu/MEET-Agenda-55ae8f60a09048e8bf03713fa3b2630c.pdf"
+      },
+      "entities": [],
+      "amount": 600000,
+      "questions": [
+        "Who is buying or leasing, and at what price?",
+        "Was the property appraised or competitively offered?",
+        "Who owned it before and what was it last sold for?"
+      ],
+      "score": 53,
+      "web": {
+        "checked": false,
+        "mentions": []
+      },
+      "first_seen": "2026-12-31",
+      "is_new": true
+    },
+    {
       "key": "WESTLAKE|case|RESOLUTION202702",
       "type": "address",
-      "title": "City considers second amendment to property lease agreement with Minto PBLH",
+      "title": "City Council considers second amendment to property lease agreement with Minto PBLH",
       "address": "Resolution 2027-02",
       "munis": [
         "WESTLAKE"
@@ -193,6 +267,616 @@
         "mentions": []
       },
       "first_seen": "2026-12-30",
+      "is_new": false
+    },
+    {
+      "key": "NPB|addr|11000 ellison wilson rd",
+      "type": "address",
+      "title": "Replace old classroom building with three-story Student Union at private school",
+      "address": "11000 Ellison Wilson Road",
+      "munis": [
+        "NPB"
+      ],
+      "muni_names": "Village of North Palm Beach",
+      "body": "Planning, Zoning and Adjustment Board",
+      "kind": "site_plan",
+      "kind_label": "Site plan",
+      "group": "development",
+      "signals": [
+        {
+          "id": "kind",
+          "label": "Site plan",
+          "tone": "info"
+        },
+        {
+          "id": "upcoming",
+          "label": "On Jan 5 agenda",
+          "tone": "success"
+        }
+      ],
+      "hypothesis": false,
+      "hypothesis_text": null,
+      "hook": "The applicant requests a major Planned Unit Development amendment to demolish an existing classroom building and construct a three-story, 25,290-square-foot Student Union with a dining hall and classrooms, reconfigure student drop-off, and approve three waivers.",
+      "evidence": {
+        "quote": "Consideration of Approval: A request from Cotleur & Hearing, on behalf of The Benjamin Private School, Inc., for a major amendment to the existing Planned Unit Development (PUD) to replace an existing classroom building with a three-story, 25,290-square-foot Student Union",
+        "page": 1,
+        "verified": true,
+        "date": "2027-01-05",
+        "link": "https://www.village-npb.org/AgendaCenter/ViewFile/Agenda/_01052027-1404"
+      },
+      "timeline": [
+        {
+          "date": "2027-01-05",
+          "body": "Planning, Zoning and Adjustment Board",
+          "action": "public hearing",
+          "summary": "The applicant requests a major Planned Unit Development amendment to demolish an existing classroom building and construct a three-story, 25,290-square-foot Student Union with a dining hall and classrooms, reconfigure student drop-off, and approve three waivers.",
+          "link": "https://www.village-npb.org/AgendaCenter/ViewFile/Agenda/_01052027-1404",
+          "addresses": [
+            "11000 Ellison Wilson Road"
+          ]
+        }
+      ],
+      "appearance_count": 1,
+      "first_date": "2027-01-05",
+      "latest_date": "2027-01-05",
+      "next_date": "2027-01-05",
+      "next_body_meeting": {
+        "date": "2027-01-05",
+        "title": "Planning, Zoning and Adjustment Board",
+        "link": "https://www.village-npb.org/AgendaCenter/ViewFile/Agenda/_01052027-1404"
+      },
+      "entities": [
+        {
+          "name": "Cotleur & Hearing",
+          "role": "applicant"
+        },
+        {
+          "name": "The Benjamin Private School, Inc.",
+          "role": "owner"
+        }
+      ],
+      "amount": null,
+      "questions": [
+        "Who is the developer, and what is the unit count or square footage?",
+        "What conditions were attached to the approval?",
+        "What do the traffic and drainage reviews say?"
+      ],
+      "score": 33,
+      "web": {
+        "checked": false,
+        "mentions": []
+      },
+      "first_seen": "2026-12-31",
+      "is_new": true
+    },
+    {
+      "key": "NPB|addr|1037 marina dr",
+      "type": "address",
+      "title": "Replace existing monument sign for Safe Harbor Marina at Marina Drive",
+      "address": "1037 Marina Drive",
+      "munis": [
+        "NPB"
+      ],
+      "muni_names": "Village of North Palm Beach",
+      "body": "Planning, Zoning and Adjustment Board",
+      "kind": "design_review",
+      "kind_label": "Design review",
+      "group": "development",
+      "signals": [
+        {
+          "id": "kind",
+          "label": "Design review",
+          "tone": "info"
+        },
+        {
+          "id": "upcoming",
+          "label": "On Jan 5 agenda",
+          "tone": "success"
+        }
+      ],
+      "hypothesis": false,
+      "hypothesis_text": null,
+      "hook": "The applicant requested approval to replace one monument sign with a 27-square-foot internally illuminated cabinet sign.",
+      "evidence": {
+        "quote": "Consideration of Approval: A request from Alternative Sign Group, Inc., on behalf of the property owner, SHM North Palm Beach LLC for replacement of the monument sign for the property located at 1037 Marina Drive.",
+        "page": 4,
+        "verified": true,
+        "date": "2027-01-05",
+        "link": "https://www.village-npb.org/AgendaCenter/ViewFile/Agenda/_01052027-1404"
+      },
+      "timeline": [
+        {
+          "date": "2027-01-05",
+          "body": "Planning, Zoning and Adjustment Board",
+          "action": "approve",
+          "summary": "The applicant requested approval to replace one monument sign with a 27-square-foot internally illuminated cabinet sign.",
+          "link": "https://www.village-npb.org/AgendaCenter/ViewFile/Agenda/_01052027-1404",
+          "addresses": [
+            "1037 Marina Drive"
+          ]
+        }
+      ],
+      "appearance_count": 1,
+      "first_date": "2027-01-05",
+      "latest_date": "2027-01-05",
+      "next_date": "2027-01-05",
+      "next_body_meeting": {
+        "date": "2027-01-05",
+        "title": "Planning, Zoning and Adjustment Board",
+        "link": "https://www.village-npb.org/AgendaCenter/ViewFile/Agenda/_01052027-1404"
+      },
+      "entities": [
+        {
+          "name": "Alternative Sign Group, Inc.",
+          "role": "applicant"
+        },
+        {
+          "name": "SHM North Palm Beach LLC",
+          "role": "owner"
+        }
+      ],
+      "amount": null,
+      "questions": [
+        "Who is the owner or applicant?",
+        "Is an existing structure being replaced?",
+        "Why has this needed more than one review?"
+      ],
+      "score": 25,
+      "web": {
+        "checked": false,
+        "mentions": []
+      },
+      "first_seen": "2026-12-31",
+      "is_new": true
+    },
+    {
+      "key": "NPB|addr|757 lighthouse dr",
+      "type": "address",
+      "title": "Establish Master Sign Plan for Family Church property on Lighthouse Drive",
+      "address": "757 Lighthouse Drive",
+      "munis": [
+        "NPB"
+      ],
+      "muni_names": "Village of North Palm Beach",
+      "body": "Planning, Zoning and Adjustment Board",
+      "kind": "design_review",
+      "kind_label": "Design review",
+      "group": "development",
+      "signals": [
+        {
+          "id": "kind",
+          "label": "Design review",
+          "tone": "info"
+        },
+        {
+          "id": "upcoming",
+          "label": "On Jan 5 agenda",
+          "tone": "success"
+        }
+      ],
+      "hypothesis": false,
+      "hypothesis_text": null,
+      "hook": "The applicant requested the establishment of a Master Sign Plan including a wall identification sign, a monument ground sign, and building identification numbers.",
+      "evidence": {
+        "quote": "Consideration of Approval: A request from Addie Mentry with AMLU Consulting, on behalf of the property owner, Family Church 17 LLC, for the establishment of a Master Sign Plan for the property located at 757 Lighthouse Drive.",
+        "page": 6,
+        "verified": true,
+        "date": "2027-01-05",
+        "link": "https://www.village-npb.org/AgendaCenter/ViewFile/Agenda/_01052027-1404"
+      },
+      "timeline": [
+        {
+          "date": "2027-01-05",
+          "body": "Planning, Zoning and Adjustment Board",
+          "action": "approve",
+          "summary": "The applicant requested the establishment of a Master Sign Plan including a wall identification sign, a monument ground sign, and building identification numbers.",
+          "link": "https://www.village-npb.org/AgendaCenter/ViewFile/Agenda/_01052027-1404",
+          "addresses": [
+            "757 Lighthouse Drive"
+          ]
+        }
+      ],
+      "appearance_count": 1,
+      "first_date": "2027-01-05",
+      "latest_date": "2027-01-05",
+      "next_date": "2027-01-05",
+      "next_body_meeting": {
+        "date": "2027-01-05",
+        "title": "Planning, Zoning and Adjustment Board",
+        "link": "https://www.village-npb.org/AgendaCenter/ViewFile/Agenda/_01052027-1404"
+      },
+      "entities": [
+        {
+          "name": "Addie Mentry with AMLU Consulting",
+          "role": "applicant"
+        },
+        {
+          "name": "Family Church 17 LLC",
+          "role": "owner"
+        }
+      ],
+      "amount": null,
+      "questions": [
+        "Who is the owner or applicant?",
+        "Is an existing structure being replaced?",
+        "Why has this needed more than one review?"
+      ],
+      "score": 25,
+      "web": {
+        "checked": false,
+        "mentions": []
+      },
+      "first_seen": "2026-12-31",
+      "is_new": true
+    },
+    {
+      "key": "DELRAY|addr|1222 vista del mar dr n",
+      "type": "address",
+      "title": "Consideration of setbacks and parking variances for carport enclosure at Vista Del Mar Drive",
+      "address": "1222 Vista Del Mar Drive N",
+      "munis": [
+        "DELRAY"
+      ],
+      "muni_names": "City of Delray Beach",
+      "body": "Board of Adjustment",
+      "kind": "variance",
+      "kind_label": "Variance",
+      "group": "zoning",
+      "signals": [
+        {
+          "id": "kind",
+          "label": "Variance",
+          "tone": "info"
+        },
+        {
+          "id": "repeat",
+          "label": "On 2 agendas",
+          "tone": "info"
+        },
+        {
+          "id": "upcoming",
+          "label": "On Jan 7 agenda",
+          "tone": "success"
+        },
+        {
+          "id": "wording_changed",
+          "label": "Agenda wording changed",
+          "tone": "warn"
+        }
+      ],
+      "hypothesis": false,
+      "hypothesis_text": null,
+      "hook": "Property owners request a variance to reduce the minimum required side interior setback and allow parking spaces within the front setback to enclose an existing carport. On agendas 2 times since Dec 3. The agenda wording differs between Dec 3 and Jan 7. Compare the two entries.",
+      "evidence": {
+        "quote": "Consideration of a variance from Land Development Regulations (LDR) Section 4.3.4(K) and LDR Section 4.6.9(C)(2)(a) to reduce the minimum required side interior (west)setback from 10 feet to 7 feet, 8 inches",
+        "page": null,
+        "verified": true,
+        "date": "2027-01-07",
+        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4738&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
+      },
+      "timeline": [
+        {
+          "date": "2026-12-03",
+          "body": "Board of Adjustment",
+          "action": "Consideration of a variance request",
+          "summary": "The property owner requests a variance to reduce the required west side-interior setback from 10 feet to 7 feet 8 inches to enclose an existing carport.",
+          "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4469&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314",
+          "addresses": [
+            "1222 Vista Del Mar Drive N"
+          ]
+        },
+        {
+          "date": "2027-01-07",
+          "body": "Board of Adjustment",
+          "action": "Consideration of a variance",
+          "summary": "Property owners request a variance to reduce the minimum required side interior setback and allow parking spaces within the front setback to enclose an existing carport.",
+          "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4738&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314",
+          "addresses": [
+            "1222 Vista Del Mar Drive N"
+          ]
+        }
+      ],
+      "appearance_count": 2,
+      "first_date": "2026-12-03",
+      "latest_date": "2027-01-07",
+      "next_date": "2027-01-07",
+      "next_body_meeting": {
+        "date": "2027-01-07",
+        "title": "Board of Adjustment",
+        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4738&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
+      },
+      "entities": [
+        {
+          "name": "Leigh & Gwen Gove",
+          "role": "owner"
+        },
+        {
+          "name": "Joshua Berkoff, Berkoff Builders, LLC",
+          "role": "applicant"
+        },
+        {
+          "name": "Joshua Berkoff",
+          "role": "applicant"
+        },
+        {
+          "name": "Berkoff Builders, LLC",
+          "role": "contractor"
+        }
+      ],
+      "amount": null,
+      "questions": [
+        "What changed between the Dec 3 and Jan 7 versions of this item?",
+        "What exactly is being waived, and what did staff recommend?",
+        "Who is the applicant and what do they plan to build or change?",
+        "Have there been code or permit issues at this address?"
+      ],
+      "score": 55,
+      "web": {
+        "checked": false,
+        "mentions": []
+      },
+      "first_seen": "2026-12-31",
+      "is_new": true
+    },
+    {
+      "key": "DELRAY|addr|1016 ingraham ave",
+      "type": "address",
+      "title": "Consideration of a front setback variance for a single-family residence addition on Ingraham Avenue",
+      "address": "1016 Ingraham Avenue",
+      "munis": [
+        "DELRAY"
+      ],
+      "muni_names": "City of Delray Beach",
+      "body": "Board of Adjustment",
+      "kind": "variance",
+      "kind_label": "Variance",
+      "group": "zoning",
+      "signals": [
+        {
+          "id": "kind",
+          "label": "Variance",
+          "tone": "info"
+        },
+        {
+          "id": "repeat",
+          "label": "On 2 agendas",
+          "tone": "info"
+        },
+        {
+          "id": "upcoming",
+          "label": "On Jan 7 agenda",
+          "tone": "success"
+        },
+        {
+          "id": "wording_changed",
+          "label": "Agenda wording changed",
+          "tone": "warn"
+        }
+      ],
+      "hypothesis": false,
+      "hypothesis_text": null,
+      "hook": "Applicants request a variance to reduce the required front setback from 25 feet to 20 feet for an addition to an existing single-family home. On agendas 2 times since Dec 3. The agenda wording differs between Dec 3 and Jan 7. Compare the two entries.",
+      "evidence": {
+        "quote": "Consideration of a variance from Land Development Regulations (LDR) Section 4.3.4(K), Development Standards Matrix - Residential Zoning Districts, to reduce the required front setback from the minimum requirement of 25 feet to 20 feet",
+        "page": null,
+        "verified": true,
+        "date": "2027-01-07",
+        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4738&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
+      },
+      "timeline": [
+        {
+          "date": "2026-12-03",
+          "body": "Board of Adjustment",
+          "action": "Consideration of a variance",
+          "summary": "The applicant requests a variance to reduce the required front setback from 25 feet to 20 feet for an addition to an existing single-family residence.",
+          "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4469&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314",
+          "addresses": [
+            "1016 Ingraham Avenue"
+          ]
+        },
+        {
+          "date": "2027-01-07",
+          "body": "Board of Adjustment",
+          "action": "Consideration of a variance",
+          "summary": "Applicants request a variance to reduce the required front setback from 25 feet to 20 feet for an addition to an existing single-family home.",
+          "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4738&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314",
+          "addresses": [
+            "1016 Ingraham Avenue"
+          ]
+        }
+      ],
+      "appearance_count": 2,
+      "first_date": "2026-12-03",
+      "latest_date": "2027-01-07",
+      "next_date": "2027-01-07",
+      "next_body_meeting": {
+        "date": "2027-01-07",
+        "title": "Board of Adjustment",
+        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4738&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
+      },
+      "entities": [
+        {
+          "name": "Augustus J Larson & Nancy E Larson",
+          "role": "owner"
+        },
+        {
+          "name": "Augustus J Larson",
+          "role": "applicant"
+        }
+      ],
+      "amount": null,
+      "questions": [
+        "What changed between the Dec 3 and Jan 7 versions of this item?",
+        "What exactly is being waived, and what did staff recommend?",
+        "Who is the applicant and what do they plan to build or change?",
+        "Have there been code or permit issues at this address?"
+      ],
+      "score": 55,
+      "web": {
+        "checked": false,
+        "mentions": []
+      },
+      "first_seen": "2026-12-31",
+      "is_new": true
+    },
+    {
+      "key": "DELRAY|addr|1111 casuarina rd",
+      "type": "address",
+      "title": "Consideration of a swimming pool yard encroachment setback variance on Casuarina Road",
+      "address": "1111 Casuarina Road",
+      "munis": [
+        "DELRAY"
+      ],
+      "muni_names": "City of Delray Beach",
+      "body": "Board of Adjustment",
+      "kind": "variance",
+      "kind_label": "Variance",
+      "group": "zoning",
+      "signals": [
+        {
+          "id": "kind",
+          "label": "Variance",
+          "tone": "info"
+        },
+        {
+          "id": "upcoming",
+          "label": "On Jan 7 agenda",
+          "tone": "success"
+        }
+      ],
+      "hypothesis": false,
+      "hypothesis_text": null,
+      "hook": "The property owner seeks a variance to reduce the minimum setback requirement for a swimming pool adjacent to Gleason Street from 25 feet to 15 feet.",
+      "evidence": {
+        "quote": "Consideration of one variance request from Land Development Regulations (LDR) Section 4.6.15(G)(1)(a), Swimming pool, whirlpools, and spas: Yard encroachment, to reduce the minimum setback requirement from 25 feet to 15 feet",
+        "page": null,
+        "verified": true,
+        "date": "2027-01-07",
+        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4738&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
+      },
+      "timeline": [
+        {
+          "date": "2027-01-07",
+          "body": "Board of Adjustment",
+          "action": "Consideration of one variance request",
+          "summary": "The property owner seeks a variance to reduce the minimum setback requirement for a swimming pool adjacent to Gleason Street from 25 feet to 15 feet.",
+          "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4738&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314",
+          "addresses": [
+            "1111 Casuarina Road"
+          ]
+        }
+      ],
+      "appearance_count": 1,
+      "first_date": "2027-01-07",
+      "latest_date": "2027-01-07",
+      "next_date": "2027-01-07",
+      "next_body_meeting": {
+        "date": "2027-01-07",
+        "title": "Board of Adjustment",
+        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4738&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
+      },
+      "entities": [
+        {
+          "name": "1111 Casuarina LLC",
+          "role": "owner"
+        },
+        {
+          "name": "David Milledge",
+          "role": "applicant"
+        }
+      ],
+      "amount": null,
+      "questions": [
+        "What exactly is being waived, and what did staff recommend?",
+        "Who is the applicant and what do they plan to build or change?",
+        "Have there been code or permit issues at this address?"
+      ],
+      "score": 33,
+      "web": {
+        "checked": false,
+        "mentions": []
+      },
+      "first_seen": "2026-12-31",
+      "is_new": true
+    },
+    {
+      "key": "DELRAY|addr|1219 vista del mar dr n",
+      "type": "address",
+      "title": "Consideration of front and side setback variances for a two-story addition on Vista Del Mar Drive North",
+      "address": "1219 Vista Del Mar Drive North",
+      "munis": [
+        "DELRAY"
+      ],
+      "muni_names": "City of Delray Beach",
+      "body": "Board of Adjustment",
+      "kind": "variance",
+      "kind_label": "Variance",
+      "group": "zoning",
+      "signals": [
+        {
+          "id": "kind",
+          "label": "Variance",
+          "tone": "info"
+        },
+        {
+          "id": "upcoming",
+          "label": "On Jan 7 agenda",
+          "tone": "success"
+        }
+      ],
+      "hypothesis": false,
+      "hypothesis_text": null,
+      "hook": "Property owners request two variances to reduce the front and side interior setbacks to accommodate a proposed two-story addition to an existing single-family residence.",
+      "evidence": {
+        "quote": "Consideration of two variances from Land Development Regulations (LDR) Section 4.3.4(K), Development Standards Matrix - Residential Zoning Districts, to reduce the front (south) setback",
+        "page": null,
+        "verified": true,
+        "date": "2027-01-07",
+        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4738&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
+      },
+      "timeline": [
+        {
+          "date": "2027-01-07",
+          "body": "Board of Adjustment",
+          "action": "Consideration of two variances",
+          "summary": "Property owners request two variances to reduce the front and side interior setbacks to accommodate a proposed two-story addition to an existing single-family residence.",
+          "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4738&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314",
+          "addresses": [
+            "1219 Vista Del Mar Drive North"
+          ]
+        }
+      ],
+      "appearance_count": 1,
+      "first_date": "2027-01-07",
+      "latest_date": "2027-01-07",
+      "next_date": "2027-01-07",
+      "next_body_meeting": {
+        "date": "2027-01-07",
+        "title": "Board of Adjustment",
+        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4738&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
+      },
+      "entities": [
+        {
+          "name": "Gerard Mastroianni and Laura Mastroianni",
+          "role": "owner"
+        },
+        {
+          "name": "Laura Mastroianni",
+          "role": "applicant"
+        }
+      ],
+      "amount": null,
+      "questions": [
+        "What exactly is being waived, and what did staff recommend?",
+        "Who is the applicant and what do they plan to build or change?",
+        "Have there been code or permit issues at this address?"
+      ],
+      "score": 33,
+      "web": {
+        "checked": false,
+        "mentions": []
+      },
+      "first_seen": "2026-12-31",
       "is_new": true
     },
     {
@@ -280,15 +964,14 @@
     {
       "key": "ENTITY|chen moore and associates",
       "type": "entity",
-      "title": "Chen Moore and Associates appears on agendas in 4 municipalities",
+      "title": "Chen Moore and Associates appears on agendas in 3 municipalities",
       "address": "Chen Moore and Associates",
       "munis": [
         "JUIC",
         "JUNOBEACH",
-        "NPB",
         "PBC"
       ],
-      "muni_names": "Palm Beach County and Town of Juno Beach and Town of Jupiter Inlet Colony and Village of North Palm Beach",
+      "muni_names": "Palm Beach County and Town of Juno Beach and Town of Jupiter Inlet Colony",
       "body": "Board of County Commissioners Meeting",
       "kind": "contract_vendor",
       "kind_label": "Engineer",
@@ -296,7 +979,7 @@
       "signals": [
         {
           "id": "cross_town",
-          "label": "4 municipalities",
+          "label": "3 municipalities",
           "tone": "warn"
         },
         {
@@ -312,7 +995,7 @@
       ],
       "hypothesis": false,
       "hypothesis_text": null,
-      "hook": "Nov 4 (NPB): The condominium association requested appearance review approval to change the exterior building paint colors to Blue Cruise and Snowbound. / The applicant requested a master sign plan amendment to update tenant signage criteria, construction specifications, and permitted colors for the commercial property. Nov 9 (JUIC): The Town Commission approved an agreement with Chen Moore & Associates to provide general engineering services as a second firm to the Town. Dec 1 (PBC): Approve $862,012.20 for Chen Moore and Associates construction engineering services for air release valve rehabilitation.",
+      "hook": "Oct 19 (JUIC): The Town Commission will vote on approving an agreement with Chen Moore and Associates for general engineering services, sponsored by the Town Manager. Nov 9 (JUIC): The Town Commission approved an agreement with Chen Moore & Associates to provide general engineering services as a second firm to the Town. Dec 1 (PBC): Approve $862,012.20 for Chen Moore and Associates construction engineering services for air release valve rehabilitation.",
       "evidence": {
         "quote": "Approve $862,012.20 for Chen Moore and Associates construction engineering services for air release valve rehabilitation.",
         "page": 9,
@@ -340,18 +1023,6 @@
           "muni": "JUIC"
         },
         {
-          "date": "2026-11-04",
-          "body": "Planning, Zoning, and Adjustment Board",
-          "action": "approve",
-          "summary": "The condominium association requested appearance review approval to change the exterior building paint colors to Blue Cruise and Snowbound. / The applicant requested a master sign plan amendment to update tenant signage criteria, construction specifications, and permitted colors for the commercial property.",
-          "link": "https://www.village-npb.org/AgendaCenter/ViewFile/Agenda/_11042026-1387",
-          "addresses": [
-            "100 Shore Court",
-            "420 US Highway 1"
-          ],
-          "muni": "NPB"
-        },
-        {
           "date": "2026-11-09",
           "body": "Regular Town Commission Meeting",
           "action": "approve",
@@ -370,7 +1041,7 @@
           "muni": "PBC"
         }
       ],
-      "appearance_count": 5,
+      "appearance_count": 4,
       "first_date": "2026-06-24",
       "latest_date": "2026-12-01",
       "next_date": null,
@@ -387,7 +1058,7 @@
         "Does this party also appear on private development applications?",
         "Which other municipalities have they worked with?"
       ],
-      "score": 100,
+      "score": 92,
       "web": {
         "checked": true,
         "mentions": [],
@@ -2943,114 +3614,6 @@
       "is_new": false
     },
     {
-      "key": "NPB|addr|719 northlake blvd",
-      "type": "address",
-      "title": "Site plan and appearance review for improvements at 719 Northlake Blvd",
-      "address": "719 Northlake Blvd",
-      "munis": [
-        "NPB"
-      ],
-      "muni_names": "Village of North Palm Beach",
-      "body": "Planning, Zoning, and Adjustment Board",
-      "kind": "site_plan",
-      "kind_label": "Site plan",
-      "group": "development",
-      "signals": [
-        {
-          "id": "kind",
-          "label": "Site plan",
-          "tone": "info"
-        },
-        {
-          "id": "repeat",
-          "label": "On 2 agendas",
-          "tone": "info"
-        },
-        {
-          "id": "wording_changed",
-          "label": "Agenda wording changed",
-          "tone": "warn"
-        }
-      ],
-      "hypothesis": false,
-      "hypothesis_text": null,
-      "hook": "The board approved proposed site improvements including landscaping, fa\u00e7ade changes, and repainting for the property. On agendas 2 times since Jun 2. The agenda wording differs between Jun 2 and Jul 7. Compare the two entries.",
-      "evidence": {
-        "quote": "Ms. Lopez-Mojica gave a staff presentation explaining the proposed improvements on the site including landscaping, fa\u00e7ade changes, and repainting.",
-        "page": 4,
-        "verified": true,
-        "date": "2026-07-07",
-        "link": "https://www.village-npb.org/AgendaCenter/ViewFile/Agenda/_07072026-1350"
-      },
-      "timeline": [
-        {
-          "date": "2026-06-02",
-          "body": "Planning, Zoning, and Adjustment Board",
-          "action": "approve",
-          "summary": "A request for Site Plan and Appearance Approval for landscaping improvements, a 5-foot-wide landscape buffer, vesting of existing nonconforming elements, a new cantilever roof extension, stucco over the front facade, column architectural improvements, and new exterior paint colors.",
-          "link": "https://www.village-npb.org/AgendaCenter/ViewFile/Agenda/_06022026-1343",
-          "addresses": [
-            "719 Northlake Blvd"
-          ]
-        },
-        {
-          "date": "2026-07-07",
-          "body": "Planning, Zoning, and Adjustment Board",
-          "action": "approve",
-          "summary": "The board approved proposed site improvements including landscaping, fa\u00e7ade changes, and repainting for the property.",
-          "link": "https://www.village-npb.org/AgendaCenter/ViewFile/Agenda/_07072026-1350",
-          "addresses": [
-            "719 Northlake Blvd"
-          ]
-        }
-      ],
-      "appearance_count": 2,
-      "first_date": "2026-06-02",
-      "latest_date": "2026-07-07",
-      "next_date": null,
-      "next_body_meeting": null,
-      "entities": [
-        {
-          "name": "JMorton Planning and Landscape Architecture",
-          "role": "applicant"
-        },
-        {
-          "name": "Dawn Pfaff LLC",
-          "role": "owner"
-        },
-        {
-          "name": "Robert Pfaff LLC",
-          "role": "owner"
-        },
-        {
-          "name": "Michelle L. Duchene",
-          "role": "architect"
-        },
-        {
-          "name": "Jennifer Morton",
-          "role": "applicant"
-        },
-        {
-          "name": "JMorton",
-          "role": "applicant"
-        }
-      ],
-      "amount": null,
-      "questions": [
-        "What changed between the Jun 2 and Jul 7 versions of this item?",
-        "Who is the developer, and what is the unit count or square footage?",
-        "What conditions were attached to the approval?",
-        "What do the traffic and drainage reviews say?"
-      ],
-      "score": 40,
-      "web": {
-        "checked": false,
-        "mentions": []
-      },
-      "first_seen": "2026-11-22",
-      "is_new": false
-    },
-    {
       "key": "MANALAPAN|addr|2000 s ocean blvd",
       "type": "address",
       "title": "Variances requested for lot expansion, pedestrian tunnels, and side setback",
@@ -3216,98 +3779,6 @@
       "is_new": false
     },
     {
-      "key": "NPB|addr|2585 conroy dr",
-      "type": "address",
-      "title": "Variance approval for residential property located at 2585 Conroy Drive",
-      "address": "2585 Conroy Drive",
-      "munis": [
-        "NPB"
-      ],
-      "muni_names": "Village of North Palm Beach",
-      "body": "Planning, Zoning, and Adjustment Board",
-      "kind": "variance",
-      "kind_label": "Variance",
-      "group": "zoning",
-      "signals": [
-        {
-          "id": "kind",
-          "label": "Variance",
-          "tone": "info"
-        },
-        {
-          "id": "repeat",
-          "label": "On 2 agendas",
-          "tone": "info"
-        },
-        {
-          "id": "wording_changed",
-          "label": "Agenda wording changed",
-          "tone": "warn"
-        }
-      ],
-      "hypothesis": false,
-      "hypothesis_text": null,
-      "hook": "The board reviewed and approved a variance request for 2585 Conroy Drive after a staff presentation and public discussion regarding hardship and code requirements. On agendas 2 times since Jul 7. The agenda wording differs between Jul 7 and Aug 4. Compare the two entries.",
-      "evidence": {
-        "quote": "1. 2585 Conroy Drive Variance",
-        "page": 4,
-        "verified": true,
-        "date": "2026-08-04",
-        "link": "https://www.village-npb.org/AgendaCenter/ViewFile/Agenda/_08042026-1363"
-      },
-      "timeline": [
-        {
-          "date": "2026-07-07",
-          "body": "Planning, Zoning, and Adjustment Board",
-          "action": "public hearing",
-          "summary": "A request for a variance to allow an addition to encroach the required 10-foot side setback by 0.6 feet to utilize an existing wall.",
-          "link": "https://www.village-npb.org/AgendaCenter/ViewFile/Agenda/_07072026-1350",
-          "addresses": [
-            "2585 Conroy Drive"
-          ]
-        },
-        {
-          "date": "2026-08-04",
-          "body": "Planning, Zoning, and Adjustment Board",
-          "action": "approve",
-          "summary": "The board reviewed and approved a variance request for 2585 Conroy Drive after a staff presentation and public discussion regarding hardship and code requirements.",
-          "link": "https://www.village-npb.org/AgendaCenter/ViewFile/Agenda/_08042026-1363",
-          "addresses": [
-            "2585 Conroy Drive"
-          ]
-        }
-      ],
-      "appearance_count": 2,
-      "first_date": "2026-07-07",
-      "latest_date": "2026-08-04",
-      "next_date": null,
-      "next_body_meeting": null,
-      "entities": [
-        {
-          "name": "Pavel Just",
-          "role": "applicant"
-        },
-        {
-          "name": "Michal Velek",
-          "role": "owner"
-        }
-      ],
-      "amount": null,
-      "questions": [
-        "What changed between the Jul 7 and Aug 4 versions of this item?",
-        "What exactly is being waived, and what did staff recommend?",
-        "Who is the applicant and what do they plan to build or change?",
-        "Have there been code or permit issues at this address?"
-      ],
-      "score": 40,
-      "web": {
-        "checked": false,
-        "mentions": []
-      },
-      "first_seen": "2026-11-22",
-      "is_new": false
-    },
-    {
       "key": "RIVBEACH|case|SP250002",
       "type": "address",
       "title": "City Council to review Special Exception and Site Plan for Great Blue assisted living facility",
@@ -3470,106 +3941,6 @@
         "mentions": []
       },
       "first_seen": "2026-11-21",
-      "is_new": false
-    },
-    {
-      "key": "NPB|addr|200 yacht club dr",
-      "type": "address",
-      "title": "Site plan and appearance amendment for mixed-use development with waivers",
-      "address": "200 Yacht Club Drive",
-      "munis": [
-        "NPB"
-      ],
-      "muni_names": "Village of North Palm Beach",
-      "body": "Planning, Zoning, and Adjustment Board",
-      "kind": "site_plan",
-      "kind_label": "Site plan",
-      "group": "development",
-      "signals": [
-        {
-          "id": "kind",
-          "label": "Site plan",
-          "tone": "info"
-        },
-        {
-          "id": "repeat",
-          "label": "On 2 agendas",
-          "tone": "info"
-        },
-        {
-          "id": "wording_changed",
-          "label": "Agenda wording changed",
-          "tone": "warn"
-        }
-      ],
-      "hypothesis": false,
-      "hypothesis_text": null,
-      "hook": "The applicant requested a site plan and appearance amendment for a previously approved mixed-use development, relocating the pool, revising unit mix, modifying Building C, and reducing parking spaces. On agendas 2 times since Aug 4. The agenda wording differs between Aug 4 and Nov 4. Compare the two entries.",
-      "evidence": {
-        "quote": "Lindsay Jean-Louis of Urban Design Studio, representing the property owner and contract purchaser, presented a request for a site plan and appearance amendment to the previously approved mixed-use development at 200 Yacht Club Drive.",
-        "page": 4,
-        "verified": true,
-        "date": "2026-11-04",
-        "link": "https://www.village-npb.org/AgendaCenter/ViewFile/Agenda/_11042026-1387"
-      },
-      "timeline": [
-        {
-          "date": "2026-08-04",
-          "body": "Planning, Zoning, and Adjustment Board",
-          "action": "public hearing",
-          "summary": "An application was submitted for approval of a Site Plan and Appearance amendment with waivers for a previously approved mixed-use development project located at 200 Yacht Club Drive.",
-          "link": "https://www.village-npb.org/AgendaCenter/ViewFile/Agenda/_08042026-1363",
-          "addresses": [
-            "200 Yacht Club Drive"
-          ]
-        },
-        {
-          "date": "2026-11-04",
-          "body": "Planning, Zoning, and Adjustment Board",
-          "action": "approve",
-          "summary": "The applicant requested a site plan and appearance amendment for a previously approved mixed-use development, relocating the pool, revising unit mix, modifying Building C, and reducing parking spaces.",
-          "link": "https://www.village-npb.org/AgendaCenter/ViewFile/Agenda/_11042026-1387",
-          "addresses": [
-            "200 Yacht Club Drive"
-          ]
-        }
-      ],
-      "appearance_count": 2,
-      "first_date": "2026-08-04",
-      "latest_date": "2026-11-04",
-      "next_date": null,
-      "next_body_meeting": null,
-      "entities": [
-        {
-          "name": "Urban Design Studio",
-          "role": "applicant"
-        },
-        {
-          "name": "Robbins NPB LLC",
-          "role": "owner"
-        },
-        {
-          "name": "Navarro Lowery, Inc.",
-          "role": "applicant"
-        },
-        {
-          "name": "Lindsay Jean-Louis",
-          "role": "applicant"
-        }
-      ],
-      "amount": null,
-      "questions": [
-        "What changed between the Aug 4 and Nov 4 versions of this item?",
-        "Who is the developer, and what is the unit count or square footage?",
-        "What conditions were attached to the approval?",
-        "What do the traffic and drainage reviews say?"
-      ],
-      "score": 40,
-      "web": {
-        "checked": false,
-        "mentions": []
-      },
-      "first_seen": "2026-11-22",
       "is_new": false
     },
     {
@@ -4186,7 +4557,11 @@
       "first_date": "2026-09-03",
       "latest_date": "2026-11-05",
       "next_date": null,
-      "next_body_meeting": null,
+      "next_body_meeting": {
+        "date": "2027-01-07",
+        "title": "Board of Adjustment",
+        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4738&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
+      },
       "entities": [
         {
           "name": "Chimino Anthony D. Trust",
@@ -5109,311 +5484,6 @@
         "mentions": []
       },
       "first_seen": "2026-12-16",
-      "is_new": false
-    },
-    {
-      "key": "DELRAY|case|PZ0007412026",
-      "type": "address",
-      "title": "Rezoning 5.11-acre parcel on North Congress Avenue from PCC to MIC",
-      "address": "PZ-000741-2026",
-      "munis": [
-        "DELRAY"
-      ],
-      "muni_names": "City of Delray Beach",
-      "body": "Planning and Zoning Board",
-      "kind": "rezoning",
-      "kind_label": "Rezoning",
-      "group": "zoning",
-      "signals": [
-        {
-          "id": "kind",
-          "label": "Rezoning",
-          "tone": "warn"
-        }
-      ],
-      "hypothesis": false,
-      "hypothesis_text": null,
-      "hook": "A privately-initiated rezoning from Planned Commerce Center to Mixed Industrial and Commercial for a 5.11-acre parcel.",
-      "evidence": {
-        "quote": "Provide a recommendation to the City Commission on a privately-initiated rezoning from Planned Commerce Center (PCC) to Mixed Industrial and Commercial (MIC)",
-        "page": null,
-        "verified": true,
-        "date": "2026-09-28",
-        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4452&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
-      },
-      "timeline": [
-        {
-          "date": "2026-09-28",
-          "body": "Planning and Zoning Board",
-          "action": "Provide a recommendation to the City Commission",
-          "summary": "A privately-initiated rezoning from Planned Commerce Center to Mixed Industrial and Commercial for a 5.11-acre parcel.",
-          "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4452&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314",
-          "addresses": []
-        }
-      ],
-      "appearance_count": 1,
-      "first_date": "2026-09-28",
-      "latest_date": "2026-09-28",
-      "next_date": null,
-      "next_body_meeting": null,
-      "entities": [
-        {
-          "name": "Kevin Lorne",
-          "role": "applicant"
-        }
-      ],
-      "amount": null,
-      "questions": [
-        "What can be built under the new zoning that cannot be built now?",
-        "Who owns the land and who is the applicant?",
-        "What did staff and neighbors say?"
-      ],
-      "score": 30,
-      "web": {
-        "checked": false,
-        "mentions": []
-      },
-      "first_seen": "2026-12-16",
-      "is_new": false
-    },
-    {
-      "key": "DELRAY|case|261337",
-      "type": "address",
-      "title": "Rezoning parcels at 1405, 1445, and 1515 North Congress Avenue",
-      "address": "26-1337",
-      "munis": [
-        "DELRAY"
-      ],
-      "muni_names": "City of Delray Beach",
-      "body": "City Commission",
-      "kind": "rezoning",
-      "kind_label": "Rezoning",
-      "group": "zoning",
-      "signals": [
-        {
-          "id": "kind",
-          "label": "Rezoning",
-          "tone": "warn"
-        }
-      ],
-      "hypothesis": false,
-      "hypothesis_text": null,
-      "hook": "Ordinance rezoning three parcels totaling approximately 5.11 acres from Planned Commerce Center District to Mixed Industrial and Commercial District.",
-      "evidence": {
-        "quote": "ORDINANCE NO. 46-26: AN ORDINANCE REZONING THREE PARCELS OF LAND MEASURING APPROXIMATELY 5.11 ACRES LOCATED AT 1405, 1445 AND 1515 NORTH CONGRESS AVENUE, FROM PLANNED COMMERCE CENTER DISTRICT TO MIXED INDUSTRIAL AND COMMERCIAL DISTRICT",
-        "page": null,
-        "verified": false,
-        "date": "2026-11-02",
-        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4631&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
-      },
-      "timeline": [
-        {
-          "date": "2026-11-02",
-          "body": "City Commission",
-          "action": "first reading",
-          "summary": "Ordinance rezoning three parcels totaling approximately 5.11 acres from Planned Commerce Center District to Mixed Industrial and Commercial District.",
-          "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4631&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314",
-          "addresses": []
-        }
-      ],
-      "appearance_count": 1,
-      "first_date": "2026-11-02",
-      "latest_date": "2026-11-02",
-      "next_date": null,
-      "next_body_meeting": null,
-      "entities": [],
-      "amount": null,
-      "questions": [
-        "What can be built under the new zoning that cannot be built now?",
-        "Who owns the land and who is the applicant?",
-        "What did staff and neighbors say?"
-      ],
-      "score": 30,
-      "web": {
-        "checked": false,
-        "mentions": []
-      },
-      "first_seen": "2026-12-17",
-      "is_new": false
-    },
-    {
-      "key": "DELRAY|case|261270",
-      "type": "address",
-      "title": "Approve Community Redevelopment Agency curb appeal residential improvement interlocal agreement",
-      "address": "26-1270",
-      "munis": [
-        "DELRAY"
-      ],
-      "muni_names": "City of Delray Beach",
-      "body": "City Commission",
-      "kind": "development_agreement",
-      "kind_label": "Development agreement",
-      "group": "development",
-      "signals": [
-        {
-          "id": "kind",
-          "label": "Development agreement",
-          "tone": "warn"
-        }
-      ],
-      "hypothesis": false,
-      "hypothesis_text": null,
-      "hook": "Approval of an interlocal agreement for the Community Redevelopment Agency curb appeal residential improvement program.",
-      "evidence": {
-        "quote": "COMMUNITY REDEVELOPMENT AGENCY (CRA) CURB APPEAL RESIDENTIAL IMPROVEMENT PROGRAM INTERLOCAL AGREEMENT",
-        "page": null,
-        "verified": true,
-        "date": "2026-11-17",
-        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4632&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
-      },
-      "timeline": [
-        {
-          "date": "2026-11-17",
-          "body": "City Commission",
-          "action": "approve",
-          "summary": "Approval of an interlocal agreement for the Community Redevelopment Agency curb appeal residential improvement program.",
-          "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4632&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314",
-          "addresses": []
-        }
-      ],
-      "appearance_count": 1,
-      "first_date": "2026-11-17",
-      "latest_date": "2026-11-17",
-      "next_date": null,
-      "next_body_meeting": null,
-      "entities": [],
-      "amount": null,
-      "questions": [
-        "What does the municipality give up and get in the agreement?",
-        "Who signs for the developer, and who owns the land?",
-        "What are the deadlines and penalties?"
-      ],
-      "score": 30,
-      "web": {
-        "checked": false,
-        "mentions": []
-      },
-      "first_seen": "2026-12-17",
-      "is_new": false
-    },
-    {
-      "key": "DELRAY|case|261423",
-      "type": "address",
-      "title": "Approve interlocal agreement with Community Redevelopment Agency for funding construction and professional services",
-      "address": "26-1423",
-      "munis": [
-        "DELRAY"
-      ],
-      "muni_names": "City of Delray Beach",
-      "body": "City Commission",
-      "kind": "development_agreement",
-      "kind_label": "Development agreement",
-      "group": "development",
-      "signals": [
-        {
-          "id": "kind",
-          "label": "Development agreement",
-          "tone": "warn"
-        }
-      ],
-      "hypothesis": false,
-      "hypothesis_text": null,
-      "hook": "Approval of an interlocal agreement between the city and the Delray Beach Community Redevelopment Agency for funding construction and professional services for FY 2026-2027.",
-      "evidence": {
-        "quote": "APPROVAL OF AN INTERLOCAL AGREEMENT BETWEEN THE CITY OF DELRAY BEACH AND DELRAY BEACH COMMUNITY REDEVELOPMENT AGENCY FOR FUNDING CONSTRUCTION/PROFESSIONAL SERVICES - FY 2026-2027",
-        "page": null,
-        "verified": true,
-        "date": "2026-11-17",
-        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4632&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
-      },
-      "timeline": [
-        {
-          "date": "2026-11-17",
-          "body": "City Commission",
-          "action": "approve",
-          "summary": "Approval of an interlocal agreement between the city and the Delray Beach Community Redevelopment Agency for funding construction and professional services for FY 2026-2027.",
-          "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4632&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314",
-          "addresses": []
-        }
-      ],
-      "appearance_count": 1,
-      "first_date": "2026-11-17",
-      "latest_date": "2026-11-17",
-      "next_date": null,
-      "next_body_meeting": null,
-      "entities": [],
-      "amount": null,
-      "questions": [
-        "What does the municipality give up and get in the agreement?",
-        "Who signs for the developer, and who owns the land?",
-        "What are the deadlines and penalties?"
-      ],
-      "score": 30,
-      "web": {
-        "checked": false,
-        "mentions": []
-      },
-      "first_seen": "2026-12-17",
-      "is_new": false
-    },
-    {
-      "key": "DELRAY|case|ORDINANCENO4626",
-      "type": "address",
-      "title": "Second reading to rezone parcels on North Congress Avenue from Planned Commerce Center to Mixed Industrial",
-      "address": "ORDINANCE NO. 46-26",
-      "munis": [
-        "DELRAY"
-      ],
-      "muni_names": "City of Delray Beach",
-      "body": "City Commission",
-      "kind": "rezoning",
-      "kind_label": "Rezoning",
-      "group": "zoning",
-      "signals": [
-        {
-          "id": "kind",
-          "label": "Rezoning",
-          "tone": "warn"
-        }
-      ],
-      "hypothesis": false,
-      "hypothesis_text": null,
-      "hook": "Quasi-judicial second reading to rezone approximately 5.11 acres from Planned Commerce Center District to Mixed Industrial and Commercial District.",
-      "evidence": {
-        "quote": "ORDINANCE NO. 46-26: AN ORDINANCE OF THE CITY COMMISSION OF THE CITY OF DELRAY BEACH, FLORIDA, REZONING THREE PARCELS OF LAND MEASURING APPROXIMATELY 5.11 ACRES LOCATED AT 1405, 1445 AND 1515 NORTH CONGRESS AVENUE",
-        "page": null,
-        "verified": true,
-        "date": "2026-12-08",
-        "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4633&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314"
-      },
-      "timeline": [
-        {
-          "date": "2026-12-08",
-          "body": "City Commission",
-          "action": "second reading",
-          "summary": "Quasi-judicial second reading to rezone approximately 5.11 acres from Planned Commerce Center District to Mixed Industrial and Commercial District.",
-          "link": "https://delraybeach.legistar.com/MeetingDetail.aspx?LEGID=4633&GID=616&G=64FA97B3-79BD-4514-A475-83678FBA9314",
-          "addresses": []
-        }
-      ],
-      "appearance_count": 1,
-      "first_date": "2026-12-08",
-      "latest_date": "2026-12-08",
-      "next_date": null,
-      "next_body_meeting": null,
-      "entities": [],
-      "amount": null,
-      "questions": [
-        "What can be built under the new zoning that cannot be built now?",
-        "Who owns the land and who is the applicant?",
-        "What did staff and neighbors say?"
-      ],
-      "score": 30,
-      "web": {
-        "checked": false,
-        "mentions": []
-      },
-      "first_seen": "2026-12-17",
       "is_new": false
     }
   ]
