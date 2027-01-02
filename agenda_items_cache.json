@@ -8142,80 +8142,2659 @@
    "doc_hash": "f6493b7c89851ef9",
    "analyzed_at": "2027-01-01",
    "items": []
+  },
+  "RIVBEACH|2026-12-16|event,city council": {
+   "doc_hash": "ab0174b1dc0954ea",
+   "analyzed_at": "2027-01-02",
+   "items": [
+    {
+     "headline": "City council to authorize request for FDOT surplus property acquisition",
+     "kind": "land_transaction",
+     "address": "",
+     "case_no": "Resolution Number 140-26",
+     "entities": [],
+     "amount": 150000,
+     "action": "approve",
+     "consent": true,
+     "summary": "The city council is considering a resolution to request the Florida Department of Transportation to convey surplus property to the city for public purpose or housing, utilizing up to $150,000 in municipal facilities project funds.",
+     "evidence": {
+      "quote": "Authorizing the City Manager to Request the Florida Department of Transportation (\u201cFDOT\u201d) to Convey Surplus Property to the City of Riviera Beach",
+      "page": 4,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,City Council",
+     "date": "2026-12-16",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=782"
+    },
+    {
+     "headline": "Approve three-year continuing professional services contracts for public private partnership advisory services",
+     "kind": "contract_vendor",
+     "address": "",
+     "case_no": "Resolution Number 159-26",
+     "entities": [
+      {
+       "name": "The Concourse Group",
+       "role": "vendor"
+      },
+      {
+       "name": "Jones Lang LaSalle Americas",
+       "role": "vendor"
+      },
+      {
+       "name": "WT Partnership",
+       "role": "vendor"
+      },
+      {
+       "name": "Brailsford and Dunlavey, Inc.",
+       "role": "vendor"
+      },
+      {
+       "name": "Altus Group",
+       "role": "vendor"
+      },
+      {
+       "name": "Comoroz, Inc.",
+       "role": "vendor"
+      },
+      {
+       "name": "Rebel",
+       "role": "vendor"
+      }
+     ],
+     "amount": null,
+     "action": "approve",
+     "consent": false,
+     "summary": "The city council is considering a resolution to execute a three-year continuing professional services contract with multiple firms to provide Public Private Partnership Advisory Services.",
+     "evidence": {
+      "quote": "authorizing the Mayor and City Clerk to execute a three-year continuing professional services contract with The Concourse Group, Jones Lang LaSalle Americas, WT Partnership, Brailsford and Dunlavey, Inc., Altus Group, Comoroz, Inc., and Rebel",
+      "page": 7,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,City Council",
+     "date": "2026-12-16",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=782"
+    },
+    {
+     "headline": "Repeal site plan approval for 200-foot-tall high-rise residential condominium building on Singer Island",
+     "kind": "site_plan",
+     "address": "3930 North Ocean Drive",
+     "case_no": "Resolution Number 160-26",
+     "entities": [
+      {
+       "name": "HHC Singer Island, LLC",
+       "role": "applicant"
+      }
+     ],
+     "amount": null,
+     "action": "consider",
+     "consent": false,
+     "summary": "The city council is considering a resolution to repeal a previous resolution that approved a site plan application by HHC Singer Island, LLC to construct a high-rise residential condominium building.",
+     "evidence": {
+      "quote": "repealing Resolution Number 54-26, adopted on December 2, 2026, which approved a site plan application (SP-24-0013) by the applicant, HHC Singer Island, LLC, to construct a 200-foot-tall, 52-unit high-rise residential condominium building",
+      "page": 8,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,City Council",
+     "date": "2026-12-16",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=782"
+    },
+    {
+     "headline": "Initiate process to rescind zoning code text amendment ordinance for Singer Island project",
+     "kind": "rezoning",
+     "address": "",
+     "case_no": "Ordinance Number 4279",
+     "entities": [
+      {
+       "name": "HHC Singer Island, LLC",
+       "role": "applicant"
+      }
+     ],
+     "amount": null,
+     "action": "discuss and direct",
+     "consent": false,
+     "summary": "The council is discussing direction to staff to initiate the process to rescind Ordinance Number 4279, which had approved a zoning text amendment for high-density multifamily minimum setbacks and a parks and recreation trust fund.",
+     "evidence": {
+      "quote": "Discussion and direction to staff to initiate the process to rescind Ordinance Number 4279 and to bring zoning code text amendment application ZA-24-0005 back for new public hearings.",
+      "page": 9,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,City Council",
+     "date": "2026-12-16",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=782"
+    }
+   ]
+  },
+  "RIVBEACH|2026-12-15|event,community redevelopment agency": {
+   "doc_hash": "8aaa7b5abaf8bf98",
+   "analyzed_at": "2027-01-02",
+   "items": [
+    {
+     "headline": "Approval of monthly vendor invoices including legal and professional services",
+     "kind": "contract_vendor",
+     "address": "",
+     "case_no": "",
+     "entities": [
+      {
+       "name": "E.L. Waters & Company, LLC",
+       "role": "vendor"
+      },
+      {
+       "name": "Pittman Law Group",
+       "role": "vendor"
+      },
+      {
+       "name": "Bryant Miller Olive",
+       "role": "vendor"
+      }
+     ],
+     "amount": null,
+     "action": "approve",
+     "consent": true,
+     "summary": "Staff requests approval of monthly vendor invoices totaling $43,067.50 for services rendered by E.L. Waters & Company, Pittman Law Group, and Bryant Miller Olive.",
+     "evidence": {
+      "quote": "Staff requests the approval of the monthly vendor invoices.",
+      "page": 3,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,Community Redevelopment Agency",
+     "date": "2026-12-15",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=757"
+    },
+    {
+     "headline": "Status update on the 2600 and 2601 Broadway Gateway Project development",
+     "kind": "development_agreement",
+     "address": "2600 and 2601 Broadway",
+     "case_no": "",
+     "entities": [
+      {
+       "name": "Exact Capital",
+       "role": "developer"
+      }
+     ],
+     "amount": null,
+     "action": "discuss",
+     "consent": false,
+     "summary": "The board receives a status update from the Riviera Beach Housing Authority and Exact Capital regarding the Gateway Project at 2600 and 2601 Broadway.",
+     "evidence": {
+      "quote": "Status update from the Riviera Beach Housing Authority and Exact Capital regarding 2600 and 2601 Broadway Gateway Project",
+      "page": 4,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,Community Redevelopment Agency",
+     "date": "2026-12-15",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=757"
+    },
+    {
+     "headline": "Approval of payment applications and tenant improvement allowance for Rafiki Tiki",
+     "kind": "incentive_abatement",
+     "address": "",
+     "case_no": "",
+     "entities": [
+      {
+       "name": "Rafiki Tiki Bar & Grill",
+       "role": "applicant"
+      }
+     ],
+     "amount": null,
+     "action": "approve",
+     "consent": false,
+     "summary": "Staff requests approval of payment applications and determination of improvement allowance for the Rafiki Tiki Restaurant build-out.",
+     "evidence": {
+      "quote": "Rafiki Tiki Restaurant Build-Out Approval of Payment Applications and Determination of Improvement Allowance",
+      "page": 4,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,Community Redevelopment Agency",
+     "date": "2026-12-15",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=757"
+    },
+    {
+     "headline": "Resolution No. 2026-22 approving purchase and sale agreement for the 1800 Parcel on Broadway",
+     "kind": "land_transaction",
+     "address": "1800 Parcel on Broadway",
+     "case_no": "2026 - 22",
+     "entities": [
+      {
+       "name": "Forest Development Acquisitions, LLC",
+       "role": "developer"
+      }
+     ],
+     "amount": null,
+     "action": "approve",
+     "consent": false,
+     "summary": "The board considers Resolution No. 2026-22 approving the agreement for the purchase and sale of real property located on the 1800 Parcel on Broadway with Forest Development Acquisitions, LLC.",
+     "evidence": {
+      "quote": "Resolution No. 2026 - 22 Approving the agreement for the purchase and sale of Real Property located on the 1800 Parcel on Broadway between the Riviera Beach CRA and Forest Development Acquisitions, LLC",
+      "page": 4,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,Community Redevelopment Agency",
+     "date": "2026-12-15",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=757"
+    }
+   ]
+  },
+  "RIVBEACH|2026-12-10|event,planning and zoning board meeting": {
+   "doc_hash": "e3c8d2569877b81d",
+   "analyzed_at": "2027-01-02",
+   "items": [
+    {
+     "headline": "Rezoning application for Gateway Mixed Use project from Lake Drive Property Owners LLC",
+     "kind": "rezoning",
+     "address": "",
+     "case_no": "",
+     "entities": [
+      {
+       "name": "Lake Drive Property Owners LLC",
+       "role": "applicant"
+      }
+     ],
+     "amount": null,
+     "action": "recommendation to deny",
+     "consent": false,
+     "summary": "The applicant requests a rezoning amendment for multiple parcels from Downtown Core (DC) and Multiple Family/Hotel District (RMH-15) to Inlet Harbor Center-Planned Unit Development (IHC-PUD). Planning and zoning staff recommend denial.",
+     "evidence": {
+      "quote": "Planning and Zoning Staff recommend that the Planning and Zoning Board recommend to the City of Riviera Beach City to DENY approval of the Gateway Mixed Use project.",
+      "page": 3,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,Planning and Zoning Board Meeting",
+     "date": "2026-12-10",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=677"
+    },
+    {
+     "headline": "Future Land Use Map amendment for Gateway Mixed Use project parcels",
+     "kind": "comp_plan_amendment",
+     "address": "",
+     "case_no": "",
+     "entities": [
+      {
+       "name": "Lake Drive Property Owners LLC",
+       "role": "applicant"
+      }
+     ],
+     "amount": null,
+     "action": "recommendation to deny",
+     "consent": false,
+     "summary": "An ordinance amending the Future Land Use Map to change specific parcels from High Density Multiple Family Residential (MF-20) to Downtown Mixed Use (DMU). Staff recommends denial.",
+     "evidence": {
+      "quote": "Planning and Zoning Staff recommend that the Planning and Zoning Board recommend to the Riviera Beach City Council DENY the proposed Future Land Use Map amendment.",
+      "page": 4,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,Planning and Zoning Board Meeting",
+     "date": "2026-12-10",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=677"
+    },
+    {
+     "headline": "Special exception and site plan approval for Gateway Mixed-Use development",
+     "kind": "site_plan",
+     "address": "",
+     "case_no": "",
+     "entities": [
+      {
+       "name": "Lake Drive Property Owners LLC",
+       "role": "applicant"
+      }
+     ],
+     "amount": null,
+     "action": "recommendation to deny",
+     "consent": false,
+     "summary": "Approval requested for a Special Exception for a PUD and site plan for 266 residential units, retail, commercial, and restaurant uses, a parking garage, amenities, and a marina. Staff recommends denial.",
+     "evidence": {
+      "quote": "The Planning and Zoning Staff recommend that the Planning and Zoning Board recommend that the Riviera Beach City Council DENY approval of the Special Exception and Site Plan request for the Gateway Mixed Use Project.",
+      "page": 6,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,Planning and Zoning Board Meeting",
+     "date": "2026-12-10",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=677"
+    }
+   ]
+  },
+  "RIVBEACH|2026-12-09|event,special city council meeting": {
+   "doc_hash": "0e932adac99f96b8",
+   "analyzed_at": "2027-01-02",
+   "items": []
+  },
+  "RIVBEACH|2026-12-02|event,city council": {
+   "doc_hash": "6cb689c5037eebc8",
+   "analyzed_at": "2027-01-02",
+   "items": [
+    {
+     "headline": "Proposed high-rise residential condominium building site plan approval on North Ocean Drive",
+     "kind": "site_plan",
+     "address": "3930 North Ocean Drive",
+     "case_no": "Resolution Number 54-26",
+     "entities": [
+      {
+       "name": "HHC Singer Island, LLC",
+       "role": "applicant"
+      }
+     ],
+     "amount": null,
+     "action": "approve",
+     "consent": false,
+     "summary": "The applicant seeks approval to construct a 200-foot-tall, 52-unit high-rise residential condominium building over a two-story parking podium.",
+     "evidence": {
+      "quote": "A Resolution of the City Council of the City of Riviera Beach, Palm Beach County, Florida, approving a Site Plan application (SP-24-0013) by the applicant, HHC Singer Island, LLC",
+      "page": 8,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,City Council",
+     "date": "2026-12-02",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=783"
+    },
+    {
+     "headline": "Zoning code text amendment for minimum building setbacks and parks trust fund on Singer Island",
+     "kind": "rezoning",
+     "address": "",
+     "case_no": "Ordinance Number 4279",
+     "entities": [
+      {
+       "name": "HHC Singer Island, LLC",
+       "role": "applicant"
+      }
+     ],
+     "amount": null,
+     "action": "second and final reading",
+     "consent": false,
+     "summary": "The applicant requested a zoning code text amendment to amend Division 9 relating to minimum building setbacks and create a Parks and Recreation Trust Fund.",
+     "evidence": {
+      "quote": "An Ordinance of the City Council of the City of Riviera Beach, Palm Beach County, Florida, approving a zoning code text amendment (ZA-24-0005) requested by the applicant, HHC Singer Island, LLC",
+      "page": 5,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,City Council",
+     "date": "2026-12-02",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=783"
+    },
+    {
+     "headline": "Ordinance creating an administrative approval program for affordable housing on religious properties",
+     "kind": "rezoning",
+     "address": "",
+     "case_no": "Ordinance Number 4321",
+     "entities": [],
+     "amount": null,
+     "action": "approve",
+     "consent": false,
+     "summary": "The city is amending its zoning code to add definitions and provisions for religious institutions and authorize administrative approval of affordable housing on their property.",
+     "evidence": {
+      "quote": "creating a new Section 31-543.1 to be entitled \u201cAffordable Housing on Religious Institution Property,\u201d to implement Section 166.04151(6), Florida Statutes (2025)",
+      "page": 6,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,City Council",
+     "date": "2026-12-02",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=783"
+    },
+    {
+     "headline": "Comprehensive plan amendments updating goals, objectives, policies, and map series",
+     "kind": "comp_plan_amendment",
+     "address": "",
+     "case_no": "Ordinance Number 4327",
+     "entities": [],
+     "amount": null,
+     "action": "first reading",
+     "consent": false,
+     "summary": "The city proposes adopting amendments to the Comprehensive Plan of the City of Riviera Beach to implement necessary updates and revisions.",
+     "evidence": {
+      "quote": "An Ordinance of the City Council of the City of Riviera Beach, Palm Beach County, Florida, adopting amendments to the Comprehensive Plan of the City of Riviera Beach",
+      "page": 7,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,City Council",
+     "date": "2026-12-02",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=783"
+    },
+    {
+     "headline": "Contract authorization for storm sewer rehabilitation and failing drainage pipes repair",
+     "kind": "contract_vendor",
+     "address": "",
+     "case_no": "Resolution Number 130-26",
+     "entities": [
+      {
+       "name": "Flotech Environmental, LLC",
+       "role": "vendor"
+      }
+     ],
+     "amount": 250000,
+     "action": "approve",
+     "consent": false,
+     "summary": "The city is authorizing the use of an existing storm sewer rehabilitation contract with Flotech Environmental for fixing failing drainage pipes up to $250,000.",
+     "evidence": {
+      "quote": "authorizing the use of the City of Oviedo, Florida Storm Sewer Rehabilitation contract with Flotech Environmental, LLC, for rehabilitation of failing drainage pipes",
+      "page": 8,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,City Council",
+     "date": "2026-12-02",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=783"
+    }
+   ]
+  },
+  "RIVBEACH|2026-11-23|event,community redevelopment agency": {
+   "doc_hash": "f887f2a96cd3b054",
+   "analyzed_at": "2027-01-02",
+   "items": [
+    {
+     "headline": "Discussion on potential CRA funding allocation and Ocean Mall loan implications",
+     "kind": "cra_property",
+     "address": "",
+     "case_no": "Resolution No. 135 - 09",
+     "entities": [],
+     "amount": 10400000,
+     "action": "direction",
+     "consent": false,
+     "summary": "The CRA Executive Director leads a discussion and evaluation of potential CRA funding allocations, fiscal impacts, and planned redevelopment projects including a $10.4 million loan from the City for the Ocean Mall.",
+     "evidence": {
+      "quote": "Discussion and evaluation of potential CRA funding allocation for available funding sources, fiscal impacts and implications for planned and ongoing redevelopment projects",
+      "page": 4,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,Community Redevelopment Agency",
+     "date": "2026-11-23",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=796"
+    },
+    {
+     "headline": "Approve payment applications and tenant improvement allowance for Rafiki Tiki Bar & Grill",
+     "kind": "incentive_abatement",
+     "address": "",
+     "case_no": "",
+     "entities": [
+      {
+       "name": "Rafiki Tiki Bar & Grill",
+       "role": "applicant"
+      }
+     ],
+     "amount": null,
+     "action": "approval",
+     "consent": false,
+     "summary": "Staff requests approval of payment applications and determination of the improvement allowance for the Rafiki Tiki Restaurant build-out.",
+     "evidence": {
+      "quote": "Rafiki Tiki Restaurant Build-Out Approval of Payment Applications and Determination of Improvement Allowance",
+      "page": 4,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,Community Redevelopment Agency",
+     "date": "2026-11-23",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=796"
+    },
+    {
+     "headline": "Approve purchase and sale agreement for the 1800 Parcel on Broadway with Forest Development Acquisitions",
+     "kind": "land_transaction",
+     "address": "1800 Parcel on Broadway",
+     "case_no": "Resolution No. 2026 - 22",
+     "entities": [
+      {
+       "name": "Forest Development Acquisitions, LLC",
+       "role": "developer"
+      }
+     ],
+     "amount": null,
+     "action": "approving",
+     "consent": false,
+     "summary": "Resolution approving the agreement for the purchase and sale of real property on the 1800 Parcel on Broadway between the CRA and Forest Development Acquisitions, LLC.",
+     "evidence": {
+      "quote": "Resolution No. 2026 - 22 Approving the agreement for the purchase and sale of Real Property located on the 1800 Parcel on Broadway between the Riviera Beach CRA and Forest Development Acquisitions, LLC",
+      "page": 5,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,Community Redevelopment Agency",
+     "date": "2026-11-23",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=796"
+    },
+    {
+     "headline": "Accept $180,500 blight clean-up grant from Solid Waste Authority for 2615 Broadway",
+     "kind": "cra_property",
+     "address": "2615 Broadway",
+     "case_no": "Resolution No. 2026 - 20",
+     "entities": [],
+     "amount": 180500,
+     "action": "approval",
+     "consent": false,
+     "summary": "Staff requests approval to accept a Blighted and Distressed Property Clean-up Grant Award from the Solid Waste Authority of Palm Beach County for demolition and site clean-up at 2615 Broadway.",
+     "evidence": {
+      "quote": "Resolution No. 2026 - 20 Accepting a $180,500 Blighted and Distressed Property Clean-up Grant Award from the Solid Waste Authority of Palm Beach County for demolition and site clean-up at 2615 Broadway",
+      "page": 5,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,Community Redevelopment Agency",
+     "date": "2026-11-23",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=796"
+    },
+    {
+     "headline": "Authorize negotiations with Blank Rome for Marina Village Phase II Development Counsel",
+     "kind": "contract_vendor",
+     "address": "",
+     "case_no": "RFP No. 26-035",
+     "entities": [
+      {
+       "name": "Blank Rome, LLP",
+       "role": "attorney"
+      }
+     ],
+     "amount": null,
+     "action": "approve",
+     "consent": false,
+     "summary": "Recommendation to approve the Evaluation Committee Ranking and authorize negotiations with Blank Rome, LLP as CRA Development Counsel for Marina Village Phase II Redevelopment.",
+     "evidence": {
+      "quote": "Recommendation to approve the Evaluation Committee Ranking and authorize negotiations with Blank Rome, LLP - RFP No. 26-035 CRA Development Counsel for Marina Village Phase II Redevelopment",
+      "page": 5,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,Community Redevelopment Agency",
+     "date": "2026-11-23",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=796"
+    },
+    {
+     "headline": "Amend resolution to establish the RISE Grant Program as a micro-grant",
+     "kind": "incentive_abatement",
+     "address": "",
+     "case_no": "Resolution No. 2026 - 21",
+     "entities": [],
+     "amount": null,
+     "action": "approval",
+     "consent": false,
+     "summary": "Staff recommends approval of the resolution amending Resolution No. 2026-17 to establish the RISE Grant Program as a business micro-grant under the Business Assistance Grant Programs.",
+     "evidence": {
+      "quote": "Resolution No. 2026 - 21 Amending Resolution No. 2026 - 17 to establish the RISE Grant Program as a business micro-grant under the Business Assistance Grant Programs",
+      "page": 6,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,Community Redevelopment Agency",
+     "date": "2026-11-23",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=796"
+    },
+    {
+     "headline": "Approve commercial sublease agreement with Funky Cafe for 3501 Broadway Suite B",
+     "kind": "land_transaction",
+     "address": "3501 Broadway, Suite B",
+     "case_no": "Resolution No. 2026 - 23",
+     "entities": [
+      {
+       "name": "Funky Cafe, LLC",
+       "role": "applicant"
+      }
+     ],
+     "amount": null,
+     "action": "approving",
+     "consent": false,
+     "summary": "Resolution approving a commercial sublease agreement with Funky Cafe, LLC for the food business incubator restaurant space at 3501 Broadway, Suite B, for a three-year term under the Restaurant Upstart Partnership Program.",
+     "evidence": {
+      "quote": "Resolution No. 2026 - 23 of the Board of Commissioners for the Riviera Beach Community Redevelopment Agency approving a Commercial Sublease Agreement with Funky Cafe, LLC for the restaurant space located at 3501 Broadway, Suite B",
+      "page": 6,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,Community Redevelopment Agency",
+     "date": "2026-11-23",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=796"
+    }
+   ]
+  },
+  "RIVBEACH|2026-11-19|event,planning and zoning board meeting": {
+   "doc_hash": "178c8e226f9b0d86",
+   "analyzed_at": "2027-01-02",
+   "items": [
+    {
+     "headline": "Lake Drive Property Owners requests rezoning for Gateway Mixed Use project",
+     "kind": "rezoning",
+     "address": "",
+     "case_no": "PCN: 56-43-42-27-67-002-0010",
+     "entities": [
+      {
+       "name": "Lake Drive Property Owners LLC",
+       "role": "applicant"
+      }
+     ],
+     "amount": null,
+     "action": "recommend to DENY",
+     "consent": false,
+     "summary": "The applicant requests a rezoning amendment to change multiple properties from Downtown Core (DC) and Multiple Family/Hotel District (RMH-15) to Inlet Harbor Center-Planned Unit Development (IHC-PUD).",
+     "evidence": {
+      "quote": "An Ordinance of the City Council of the City Of Riviera Beach, Palm Beach County, Florida, On Behalf of Lake Drive Property Owners LLC (Applicant), Approving A Rezoning Amendment Application",
+      "page": 3,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,Planning and Zoning Board Meeting",
+     "date": "2026-11-19",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=793"
+    },
+    {
+     "headline": "Future Land Use Map amendment proposed for Gateway Mixed Use project",
+     "kind": "comp_plan_amendment",
+     "address": "",
+     "case_no": "PCN: 56-43-42-27-04-000-5300",
+     "entities": [
+      {
+       "name": "Lake Drive Property Owners LLC",
+       "role": "applicant"
+      }
+     ],
+     "amount": null,
+     "action": "recommend to DENY",
+     "consent": false,
+     "summary": "The applicant proposes a land use change for specific parcels from High Density Multiple Family Residential (MF-20) to Downtown Mixed Use (DMU).",
+     "evidence": {
+      "quote": "An Ordinance of the City Council of the City of Riviera Beach, Palm Beach County, Florida, amending the City\u2019s Future Land Use Map to allow the Applicant to propose a Land Use Change",
+      "page": 4,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,Planning and Zoning Board Meeting",
+     "date": "2026-11-19",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=793"
+    },
+    {
+     "headline": "Gateway Mixed Use development requests special exception and site plan approval",
+     "kind": "site_plan",
+     "address": "",
+     "case_no": "",
+     "entities": [
+      {
+       "name": "Lake Drive Property Owners LLC",
+       "role": "applicant"
+      }
+     ],
+     "amount": null,
+     "action": "recommend to DENY",
+     "consent": false,
+     "summary": "The applicant seeks a special exception for a Planned Unit Development and site plan approval for a project featuring 266 residential units, retail, commercial, restaurant uses, a parking garage, and a marina.",
+     "evidence": {
+      "quote": "Site Plan Approval for the Gateway Mixed-Use development to include: 266 residential units (1-to-4-bedroom units), +/- 12,143 square feet of retail, commercial and restaurant uses.",
+      "page": 5,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,Planning and Zoning Board Meeting",
+     "date": "2026-11-19",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=793"
+    }
+   ]
+  },
+  "RIVBEACH|2026-11-16|event,emergency city council meeting": {
+   "doc_hash": "fca4df9db5bcf960",
+   "analyzed_at": "2027-01-02",
+   "items": [
+    {
+     "headline": "Consideration of a two million dollar emergency forgivable loan and grant program for flood-damaged homes",
+     "kind": "incentive_abatement",
+     "address": "",
+     "case_no": "2.a",
+     "entities": [],
+     "amount": 2000000,
+     "action": "receive this presentation",
+     "consent": false,
+     "summary": "The City Council considered an emergency set-aside of two million dollars to establish a forgivable loan and grant program for interior and exterior repairs on residential homes damaged by the Fall Flood of November 2026.",
+     "evidence": {
+      "quote": "Consideration and Authorization of an Emergency Set-Aside of $2,000,000 to Establish a Forgivable Loan/Grant Program Specifically for Residents Whose Homes Were Damaged by the Fall Flood of November 2026",
+      "page": 3,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,Emergency City Council Meeting",
+     "date": "2026-11-16",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=795"
+    }
+   ]
+  },
+  "RIVBEACH|2026-11-04|event,city council": {
+   "doc_hash": "db764fd3cff65780",
+   "analyzed_at": "2027-01-02",
+   "items": [
+    {
+     "headline": "Authorize construction agreement for signal construction along State Road A1A",
+     "kind": "contract_vendor",
+     "address": "",
+     "case_no": "Resolution Number 137-26",
+     "entities": [],
+     "amount": null,
+     "action": "approve",
+     "consent": true,
+     "summary": "The City Council is asked to approve a construction agreement with the Florida Department of Transportation for signal construction along SR A1A for Fire Station 86.",
+     "evidence": {
+      "quote": "Resolution Number 137-26: A Resolution of the City Council of the City of Riviera Beach, Palm Beach County, Florida, authorizing the City Manager or designee to execute a construction agreement with the Florida",
+      "page": 3,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,City Council",
+     "date": "2026-11-04",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=786"
+    },
+    {
+     "headline": "Award contract for Safe Streets and Roads for All Safety Action Plan",
+     "kind": "contract_vendor",
+     "address": "",
+     "case_no": "Resolution Number 138-26",
+     "entities": [
+      {
+       "name": "Kittelson & Associates, Inc.",
+       "role": "vendor"
+      }
+     ],
+     "amount": 250000,
+     "action": "approve",
+     "consent": false,
+     "summary": "Award Request for Proposals No. 26-028 to Kittelson & Associates, Inc. for the development of a Comprehensive Safety Action Plan in an amount not to exceed $250,000.",
+     "evidence": {
+      "quote": "Resolution Number 138-26: A Resolution of the City Council of the City of Riviera Beach, Palm Beach County, Florida, awarding Request for Proposals (RFP) No. 26-028, Safe Streets and Roads for All (SS4A) Safety Action Plan, to Kittelson & Associates, Inc.",
+      "page": 8,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,City Council",
+     "date": "2026-11-04",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=786"
+    },
+    {
+     "headline": "Award contract for Forensic Audit Services to Rehmann Corporate Investigative Services",
+     "kind": "contract_vendor",
+     "address": "",
+     "case_no": "Resolution Number 142-26",
+     "entities": [
+      {
+       "name": "Rehmann Corporate Investigative Services LLC",
+       "role": "vendor"
+      }
+     ],
+     "amount": 525000,
+     "action": "approve",
+     "consent": false,
+     "summary": "Award RFP No. 26-031 for forensic audit services for a total amount not to exceed $525,000 over five years.",
+     "evidence": {
+      "quote": "Resolution Number 142-26: A Resolution of the City Council of the City of Riviera Beach, Palm Beach County, Florida, awarding Request for Proposals (RFP) No. 26-031, Forensic Audit Services, to Rehmann Corporate Investigative Services LLC",
+      "page": 9,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,City Council",
+     "date": "2026-11-04",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=786"
+    },
+    {
+     "headline": "Approve amendment to site plan approval for the Leo Lane Project",
+     "kind": "site_plan",
+     "address": "",
+     "case_no": "",
+     "entities": [],
+     "amount": null,
+     "action": "approve",
+     "consent": false,
+     "summary": "Mayor Douglas Lawson brought forward a discussion regarding the Leo Lane Project, with staff recommending approval of an amendment to the site plan approval.",
+     "evidence": {
+      "quote": "Staff recommends that the Council approve the amendment to the site plan approval.",
+      "page": 10,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,City Council",
+     "date": "2026-11-04",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=786"
+    },
+    {
+     "headline": "Amending the Comprehensive Plan to implement Evaluation and Appraisal Report",
+     "kind": "comp_plan_amendment",
+     "address": "",
+     "case_no": "Ordinance Number 4312",
+     "entities": [],
+     "amount": null,
+     "action": "approve",
+     "consent": false,
+     "summary": "An ordinance amending the Comprehensive Plan of the City of Riviera Beach to implement its Evaluation and Appraisal Report and extend planning horizons.",
+     "evidence": {
+      "quote": "Ordinance Number 4312: An Ordinance of the City Council of the City of Riviera Beach, Florida, amending the Comprehensive Plan of the City of Riviera Beach to implement its Evaluation and Appraisal Report",
+      "page": 6,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,City Council",
+     "date": "2026-11-04",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=786"
+    }
+   ]
+  },
+  "RIVBEACH|2026-10-21|event,city council": {
+   "doc_hash": "4bb8e89cd1b237a9",
+   "analyzed_at": "2027-01-02",
+   "items": [
+    {
+     "headline": "City council to vote on a zoning code text amendment for Singer Island",
+     "kind": "rezoning",
+     "address": "",
+     "case_no": "Ordinance Number 4279",
+     "entities": [
+      {
+       "name": "HHC Singer Island, LLC",
+       "role": "applicant"
+      }
+     ],
+     "amount": null,
+     "action": "approve",
+     "consent": false,
+     "summary": "An ordinance amending Division 9 for the RM-20 High Density Multifamily Dwelling District regarding minimum building setbacks and creating a Parks and Recreation Trust Fund.",
+     "evidence": {
+      "quote": "Ordinance Number 4279: An Ordinance of the City Council of the City of Riviera Beach, Palm Beach County, Florida, approving a zoning code text amendment (ZA-24-0005) requested by the applicant, HHC Singer Island, LLC",
+      "page": 7,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,City Council",
+     "date": "2026-10-21",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=787"
+    },
+    {
+     "headline": "Approval of site plan and special exception for child care home expansion",
+     "kind": "site_plan",
+     "address": "1585 AC Evans Street",
+     "case_no": "Resolution Number 124-26",
+     "entities": [
+      {
+       "name": "Busy Bees Scholars",
+       "role": "applicant"
+      }
+     ],
+     "amount": null,
+     "action": "approve",
+     "consent": false,
+     "summary": "A resolution approving a Site Plan and Special Exception application to allow an existing family child care home to expand into a large family child care home.",
+     "evidence": {
+      "quote": "Resolution Number 124-26: A Resolution of the City Council of the City of Riviera Beach, Palm Beach County, Florida, approving a Site Plan application (SP-26-0001) and Special Exception application (SE-26-0001) by Busy Bees Scholars",
+      "page": 8,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,City Council",
+     "date": "2026-10-21",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=787"
+    },
+    {
+     "headline": "City council to authorize transfer of real property to Community Redevelopment Agency",
+     "kind": "cra_property",
+     "address": "",
+     "case_no": "Resolution Number 122-26",
+     "entities": [
+      {
+       "name": "Forest Development",
+       "role": "developer"
+      }
+     ],
+     "amount": null,
+     "action": "approve",
+     "consent": false,
+     "summary": "Authorizing the transfer of certain City-owned real property to the Riviera Beach Community Redevelopment Agency to consolidate with CRA-owned property for the 1851 Development.",
+     "evidence": {
+      "quote": "Resolution Number 122-26: A Resolution of the City Council of the City of Riviera Beach, Florida, authorizing the transfer of certain City-Owned real property to the Riviera Beach Community Redevelopment Agency (RBCRA)",
+      "page": 10,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,City Council",
+     "date": "2026-10-21",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=787"
+    },
+    {
+     "headline": "Approval of site plan for a high-rise residential condominium building",
+     "kind": "site_plan",
+     "address": "3930 North Ocean Drive",
+     "case_no": "Resolution Number 54-26",
+     "entities": [
+      {
+       "name": "HHC Singer Island, LLC",
+       "role": "applicant"
+      }
+     ],
+     "amount": null,
+     "action": "approve",
+     "consent": false,
+     "summary": "Approval of a site plan application to construct a 200-foot-tall, 52-unit high-rise residential condominium building over a two-story parking podium.",
+     "evidence": {
+      "quote": "Resolution Number 54-26: A Resolution of the City Council of the City of Riviera Beach, Palm Beach County, Florida, approving a Site Plan application (SP-24-0013) by the applicant, HHC Singer Island, LLC",
+      "page": null,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,City Council",
+     "date": "2026-10-21",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=787"
+    }
+   ]
+  },
+  "RIVBEACH|2026-10-15|event,planning and zoning board meeting": {
+   "doc_hash": "6ea245d3973a23de",
+   "analyzed_at": "2027-01-02",
+   "items": [
+    {
+     "headline": "Application to abandon a canal right-of-way on West Blue Heron Boulevard",
+     "kind": "easement",
+     "address": "1177 West Blue Heron Boulevard, B102",
+     "case_no": "AB-26-0004",
+     "entities": [
+      {
+       "name": "Oz Realty (Blue Heron Logistics Center Florida) Limited Partnership",
+       "role": "applicant"
+      }
+     ],
+     "amount": null,
+     "action": "forward a recommendation of approval for abandonment applica",
+     "consent": false,
+     "summary": "Oz Realty submitted an application to abandon a sixty-foot canal right-of-way adjacent to 1177 West Blue Heron Boulevard.",
+     "evidence": {
+      "quote": "submitting abandonment application (AB-26-0004), submitted by Oz Realty (Blue Heron Logistics Center Florida) Limited Partnership, to abandon a sixty (60)-foot canal right-of-way",
+      "page": null,
+      "verified": false
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,Planning and Zoning Board Meeting",
+     "date": "2026-10-15",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=674"
+    }
+   ]
+  },
+  "RIVBEACH|2026-10-14|event,community redevelopment agency": {
+   "doc_hash": "f875110f88aef19b",
+   "analyzed_at": "2027-01-02",
+   "items": [
+    {
+     "headline": "CRA Approves Lease Agreement with FoundCare for Suites B and C at 3501 Broadway",
+     "kind": "cra_property",
+     "address": "3501 Broadway, Riviera Beach, FL 33404",
+     "case_no": "Resolution No. 2026 - 15",
+     "entities": [
+      {
+       "name": "FoundCare, Inc.",
+       "role": "applicant"
+      }
+     ],
+     "amount": null,
+     "action": "approve",
+     "consent": true,
+     "summary": "The CRA Board is asked to approve a lease agreement with FoundCare, Inc. for Suites B and C located at 3501 Broadway.",
+     "evidence": {
+      "quote": "Resolution No. 2026 - 15 requesting the approval of Lease Agreement between FoundCare, Inc. and the Riviera Beach Community Redevelopment Agency for Suites B and C located at 3501 Broadway",
+      "page": 4,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,Community Redevelopment Agency",
+     "date": "2026-10-14",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=755"
+    },
+    {
+     "headline": "Renewal of Legal Services Contract with Bryant Miller Olive P.A.",
+     "kind": "contract_vendor",
+     "address": "",
+     "case_no": "Resolution No. 2026 - 18",
+     "entities": [
+      {
+       "name": "Bryant Miller Olive P.A.",
+       "role": "vendor"
+      }
+     ],
+     "amount": null,
+     "action": "approve",
+     "consent": true,
+     "summary": "The agency is considering the renewal of a professional services continuing contract with Bryant Miller Olive P.A. for public-private partnership and development-related legal services.",
+     "evidence": {
+      "quote": "Resolution No. 2026 - 18 Authorizing the renewal of Professional Services continuing contract with Bryant Miller Olive P.A. for legal services related to Public-Private Partnership and other Development-Related matters",
+      "page": 4,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,Community Redevelopment Agency",
+     "date": "2026-10-14",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=755"
+    },
+    {
+     "headline": "Increase Maximum Assistance Limits for Neighborhood RECLAIM and Renaissance Programs",
+     "kind": "incentive_abatement",
+     "address": "",
+     "case_no": "Resolution No. 2026 - 16",
+     "entities": [],
+     "amount": 100000,
+     "action": "approve",
+     "consent": true,
+     "summary": "The CRA board is asked to amend the maximum assistance limits for the Neighborhood RECLAIM and Renaissance Programs from $50,000 to $100,000.",
+     "evidence": {
+      "quote": "Resolution No. 2026 - 16 Amending the maximum assistance limits for the Neighborhood RECLAIM and Renaissance Programs from $50,000.00 to $100,000.00",
+      "page": 5,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,Community Redevelopment Agency",
+     "date": "2026-10-14",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=755"
+    },
+    {
+     "headline": "Restructure Fiscal Year 2026-2027 Business Assistance Grants Programs",
+     "kind": "incentive_abatement",
+     "address": "",
+     "case_no": "Resolution No. 2026 - 17",
+     "entities": [],
+     "amount": 838000,
+     "action": "approve",
+     "consent": false,
+     "summary": "Staff requests the approval of the revised FY2026-2027 Business Assistance Grant Programs and associated guidelines within the adopted $838,000 budget.",
+     "evidence": {
+      "quote": "Resolution No. 2026 - 17 Requesting the approval to restructure Fiscal Year 2026 - 2027 Business Assistance Grants Programs",
+      "page": 5,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,Community Redevelopment Agency",
+     "date": "2026-10-14",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=755"
+    },
+    {
+     "headline": "Explore Proposed Lease Agreement with Island Chapel for 1100 E. Blue Heron Blvd.",
+     "kind": "cra_property",
+     "address": "1100 E. Blue Heron Blvd.",
+     "case_no": "Resolution No. 2026 - 05",
+     "entities": [
+      {
+       "name": "Island Chapel, LLC",
+       "role": "applicant"
+      },
+      {
+       "name": "KMG Holdings, LLC",
+       "role": "applicant"
+      }
+     ],
+     "amount": null,
+     "action": "proceed",
+     "consent": false,
+     "summary": "Board update regarding the termination of a lease with KMG Holdings and authorization to explore a proposed lease with Island Chapel for a CRA Ambassador Center and administrative offices.",
+     "evidence": {
+      "quote": "Board update regarding Resolution No. 2026 - 05 KMG Holdings, LLC Lease Termination and Authorization to Explore a Proposed Lease Agreement with Island Chapel, LLC.",
+      "page": 6,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,Community Redevelopment Agency",
+     "date": "2026-10-14",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=755"
+    },
+    {
+     "headline": "Award Website Redesign and Development Services Contract to CivicPlus",
+     "kind": "contract_vendor",
+     "address": "",
+     "case_no": "Resolution No. 2026 - 14",
+     "entities": [
+      {
+       "name": "CivicPlus, LLC",
+       "role": "vendor"
+      }
+     ],
+     "amount": 165344,
+     "action": "approve",
+     "consent": false,
+     "summary": "The Board of Commissioners is asked to approve the award of RFP No. 26-014 to CivicPlus, LLC for website redesign and development services in an amount not to exceed $165,344.28.",
+     "evidence": {
+      "quote": "Resolution No. 2026 - 14 of the Board of Commissioners of the Riviera Beach Community Redevelopment Agency approving the recommendation for Award of RFP No. 26 - 014 CRA Website Redesign and Development Services to CivicPlus, LLC",
+      "page": 7,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,Community Redevelopment Agency",
+     "date": "2026-10-14",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=755"
+    },
+    {
+     "headline": "Approve Commercial Sublease Agreement with Funky Cafe for 3501 Broadway, Suite B",
+     "kind": "cra_property",
+     "address": "3501 Broadway, Suite B, Riviera Beach, FL 33404",
+     "case_no": "Resolution No. 2026 - 19",
+     "entities": [
+      {
+       "name": "Funky Cafe, LLC",
+       "role": "applicant"
+      }
+     ],
+     "amount": null,
+     "action": "approve",
+     "consent": false,
+     "summary": "The CRA Board is requested to approve a three-year commercial sublease agreement with Funky Cafe for the food business incubator restaurant space.",
+     "evidence": {
+      "quote": "Resolution No. 2026 - 19 Approving a Commercial Sublease Agreement with Funky Cafe, LLC for the food business incubator restuarant space located at 3501 Broadway, Suite B",
+      "page": 7,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,Community Redevelopment Agency",
+     "date": "2026-10-14",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=755"
+    }
+   ]
+  },
+  "RIVBEACH|2026-10-07|event,city council": {
+   "doc_hash": "b34d3a7919de8e26",
+   "analyzed_at": "2027-01-02",
+   "items": [
+    {
+     "headline": "City Council to review progress update for Dan Calloway Park capital project",
+     "kind": "contract_vendor",
+     "address": "",
+     "case_no": "",
+     "entities": [
+      {
+       "name": "2GHO",
+       "role": "contractor"
+      }
+     ],
+     "amount": null,
+     "action": "receive",
+     "consent": false,
+     "summary": "2GHO will provide a status update on the progress at Dan Calloway Park to the City Council.",
+     "evidence": {
+      "quote": "2GHO will provide a status update on the progress at Dan Calloway Park.",
+      "page": 5,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,City Council",
+     "date": "2026-10-07",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=788"
+    },
+    {
+     "headline": "City Council to consider second reading of ordinance amending housing and hiring plan",
+     "kind": "incentive_abatement",
+     "address": "",
+     "case_no": "Ordinance Number 4320",
+     "entities": [],
+     "amount": null,
+     "action": "approve",
+     "consent": false,
+     "summary": "The council will consider amending Chapter 26 to retitle it as the Municipal Employment and Affordable Housing Opportunity Plan and establish a First Source Hiring Component.",
+     "evidence": {
+      "quote": "Ordinance Number 4320: An Ordinance of the City Council of the City of Riviera Beach, Palm Beach County, Florida, amending Chapter 26 of the Code of Ordinances",
+      "page": 6,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,City Council",
+     "date": "2026-10-07",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=788"
+    },
+    {
+     "headline": "City Council to acknowledge repayment of CDBG funds for urban farm project",
+     "kind": "land_transaction",
+     "address": "",
+     "case_no": "Resolution Number 121-26",
+     "entities": [],
+     "amount": null,
+     "action": "approve",
+     "consent": false,
+     "summary": "A resolution acknowledging the repayment requirement of Community Development Block Grant funds related to the Urban Farm and Urban Agricultural Program Project.",
+     "evidence": {
+      "quote": "Resolution Number 121-26: A Resolution of the City Council of the City of Riviera Beach, Palm Beach County, Florida, acknowledging the repayment requirement of Community Development Block Grant (CDBG) funds related to the Urban Farm and Urban Agricultural Program Project",
+      "page": 7,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,City Council",
+     "date": "2026-10-07",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=788"
+    },
+    {
+     "headline": "Transfer of city-owned real property to the Riviera Beach CRA for 1851 Development",
+     "kind": "cra_property",
+     "address": "1851 Broadway",
+     "case_no": "Resolution Number 122-26",
+     "entities": [
+      {
+       "name": "Forest Development",
+       "role": "developer"
+      }
+     ],
+     "amount": null,
+     "action": "approve",
+     "consent": false,
+     "summary": "Authorizes the transfer of city-owned real property to the Riviera Beach Community Redevelopment Agency to consolidate with CRA-owned property for the 1851 Development.",
+     "evidence": {
+      "quote": "Resolution Number 122-26: A Resolution of the City Council of the City of Riviera Beach, Florida, authorizing the transfer of certain City-Owned real property to the Riviera Beach Community Redevelopment Agency (RBCRA)",
+      "page": 8,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,City Council",
+     "date": "2026-10-07",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=788"
+    },
+    {
+     "headline": "City Council to receive continued update on the Amrit Resort Development project",
+     "kind": "contract_vendor",
+     "address": "",
+     "case_no": "",
+     "entities": [],
+     "amount": null,
+     "action": "receive",
+     "consent": false,
+     "summary": "Clarence Sirmons presents a continued update on the Amrit Resort Development.",
+     "evidence": {
+      "quote": "Continued Update on the Amrit Resort Development.",
+      "page": 9,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,City Council",
+     "date": "2026-10-07",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=788"
+    },
+    {
+     "headline": "City Council to receive overview of the Florida Infill Redevelopment Act",
+     "kind": "comp_plan_amendment",
+     "address": "",
+     "case_no": "",
+     "entities": [],
+     "amount": null,
+     "action": "receive",
+     "consent": false,
+     "summary": "Staff provides an overview of the Florida Infill Redevelopment Act (FIRA- F.S.163.2525).",
+     "evidence": {
+      "quote": "Overview of the Florida Infill Redevelopment ACT (FIRA- F.S.163.2525).",
+      "page": 9,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,City Council",
+     "date": "2026-10-07",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=788"
+    }
+   ]
+  },
+  "RIVBEACH|2026-09-24|event,planning and zoning board meeting": {
+   "doc_hash": "e57c70f7acb86f85",
+   "analyzed_at": "2027-01-02",
+   "items": [
+    {
+     "headline": "City Council considers major updates to the municipal Comprehensive Plan and Map Series",
+     "kind": "comp_plan_amendment",
+     "address": "",
+     "case_no": "Ordinance Number 4327",
+     "entities": [
+      {
+       "name": "Sonide Simon",
+       "role": "applicant"
+      }
+     ],
+     "amount": null,
+     "action": "recommend that the City Council approve the update to the Co",
+     "consent": false,
+     "summary": "The Planning and Zoning Board, acting as the Local Planning Agency, reviews Ordinance Number 4327 to adopt comprehensive plan amendments including updated goals, objectives, policies, and a Map Series.",
+     "evidence": {
+      "quote": "Ordinance Number 4327: An ordinance of the City Council of the City of Riviera Beach, Palm Beach County, Florida, adopting amendments to the Comprehensive Plan of the City of Riviera Beach",
+      "page": 3,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,Planning and Zoning Board Meeting",
+     "date": "2026-09-24",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=673"
+    }
+   ]
+  },
+  "RIVBEACH|2026-09-22|event,city council": {
+   "doc_hash": "372fce221100fbb9",
+   "analyzed_at": "2027-01-02",
+   "items": [
+    {
+     "headline": "City Council to review Special Exception and Site Plan for Great Blue assisted living facility",
+     "kind": "site_plan",
+     "address": "",
+     "case_no": "SP-25-0002",
+     "entities": [
+      {
+       "name": "Schmidt Nichols",
+       "role": "applicant"
+      },
+      {
+       "name": "Sheer Enterprises Inc.",
+       "role": "developer"
+      },
+      {
+       "name": "Catapult LLC",
+       "role": "owner"
+      }
+     ],
+     "amount": null,
+     "action": "approve",
+     "consent": false,
+     "summary": "The applicant is seeking a Special Exception and Site Plan approval for a 1.95-acre assisted living facility project named Great Blue on a currently vacant parcel.",
+     "evidence": {
+      "quote": "Resolution Number 108-26: A Resolution of the City Council of the City of Riviera Beach, Palm Beach County, Florida, approving a Special Exception and Site Plan Request (SP-25-0002) (SE-26-0006) by Schmidt Nichols (\u201cAgent\u201d)",
+      "page": 6,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,City Council",
+     "date": "2026-09-22",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=781"
+    },
+    {
+     "headline": "City Council to consider ordinance amending zoning to allow affordable housing on religious institution property",
+     "kind": "rezoning",
+     "address": "",
+     "case_no": "Ordinance Number 4321",
+     "entities": [],
+     "amount": null,
+     "action": "first reading",
+     "consent": false,
+     "summary": "An ordinance amending the zoning code to define religious institutions and create a local program authorizing administrative approval of affordable housing on their property.",
+     "evidence": {
+      "quote": "creating a new Section 31-543.1 to be entitled \u201cAffordable Housing on Religious Institution Property,\u201d to implement Section 166.04151(6), Florida Statutes (2025)",
+      "page": 8,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,City Council",
+     "date": "2026-09-22",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=781"
+    },
+    {
+     "headline": "City Council to receive status update on progress at Dan Calloway Park",
+     "kind": "other",
+     "address": "",
+     "case_no": "",
+     "entities": [
+      {
+       "name": "2GHO",
+       "role": "vendor"
+      }
+     ],
+     "amount": null,
+     "action": "approve",
+     "consent": false,
+     "summary": "2GHO will provide a status update on the progress of construction or improvements at Dan Calloway Park.",
+     "evidence": {
+      "quote": "2GHO will provide a status update on the progress at Dan Calloway Park.",
+      "page": 6,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,City Council",
+     "date": "2026-09-22",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=781"
+    },
+    {
+     "headline": "City Council to receive presentation on the Florida Infill Redevelopment ACT",
+     "kind": "other",
+     "address": "",
+     "case_no": "",
+     "entities": [],
+     "amount": null,
+     "action": "approve",
+     "consent": false,
+     "summary": "Clarence Sirmons will present an overview of the Florida Infill Redevelopment ACT.",
+     "evidence": {
+      "quote": "Overview of the Florida Infill Redevelopment ACT (FIRA- F.S.163.2525).",
+      "page": 9,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,City Council",
+     "date": "2026-09-22",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=781"
+    },
+    {
+     "headline": "City Council to receive continued update on the Amrit Resort Development",
+     "kind": "other",
+     "address": "",
+     "case_no": "",
+     "entities": [],
+     "amount": null,
+     "action": "approve",
+     "consent": false,
+     "summary": "A continued update on the Amrit Resort Development project will be presented to the City Council.",
+     "evidence": {
+      "quote": "Continued Update on the Amrit Resort Development.",
+      "page": 9,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,City Council",
+     "date": "2026-09-22",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=781"
+    }
+   ]
+  },
+  "RIVBEACH|2026-09-10|event,planning and zoning board meeting": {
+   "doc_hash": "bfd2f232e6911c9e",
+   "analyzed_at": "2027-01-02",
+   "items": [
+    {
+     "headline": "Busy Bees Scholars seeks site plan and special exception for childcare expansion",
+     "kind": "site_plan",
+     "address": "1585 AC Evans Street",
+     "case_no": "SP-26-0001",
+     "entities": [
+      {
+       "name": "Busy Bees Scholars",
+       "role": "applicant"
+      }
+     ],
+     "amount": null,
+     "action": "forward a recommendation of approval",
+     "consent": false,
+     "summary": "Busy Bees Scholars has applied for a Site Plan and Special Exception to expand an existing Family Child Care Home into a Large Family Child Care Home.",
+     "evidence": {
+      "quote": "A Resolution of the City Council of the City of Riviera Beach, Palm Beach County, Florida, approving a Site Plan application (SP-26-0001) and Special Exception application (SE-26-0001) by Busy Bees Scholars to allow the expansion of an existing Family Child Care Home to a Large Family Child Care Hom",
+      "page": 3,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,Planning and Zoning Board Meeting",
+     "date": "2026-09-10",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=672"
+    }
+   ]
+  },
+  "RIVBEACH|2026-09-09|event,community redevelopment agency": {
+   "doc_hash": "78d4430c94212d9f",
+   "analyzed_at": "2027-01-02",
+   "items": [
+    {
+     "headline": "Adoption of the Fiscal Year 2026-2027 Financial Budget for the CRA",
+     "kind": "incentive_abatement",
+     "address": "",
+     "case_no": "Resolution No. 2026 - 10",
+     "entities": [],
+     "amount": null,
+     "action": "adoption",
+     "consent": true,
+     "summary": "The board is requested to adopt Resolution No. 2026-10 to approve the financial budget for the Riviera Beach CRA for Fiscal Year 2026-2027.",
+     "evidence": {
+      "quote": "Staff requests the adoption of Resolution No. 2026 - 10 to approve the financial budget for Fiscal Year 2026 - 2027.",
+      "page": 4,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,Community Redevelopment Agency",
+     "date": "2026-09-09",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=724"
+    },
+    {
+     "headline": "Approval of Agreement for Repairs and Improvements to Bicentennial Park Kiosks",
+     "kind": "contract_vendor",
+     "address": "190 East 13th Street, Riviera Beach, Florida",
+     "case_no": "Resolution No. 2026 - 11",
+     "entities": [
+      {
+       "name": "E&F Florida Enterprises, Inc. DBA Creative Contracting Group",
+       "role": "contractor"
+      }
+     ],
+     "amount": 131400,
+     "action": "approve",
+     "consent": false,
+     "summary": "The CRA will execute an agreement with E&F Florida Enterprises, Inc., d/b/a Creative Contracting Group, for repairs and improvements to Kiosks 1-4 at Bicentennial Park.",
+     "evidence": {
+      "quote": "Staff request the Board to approve Resolution No. 2026-11, to execute an agreement with E&F Florida Enterprises, Inc., d/b/a Creative Contracting Group, for the Bicentennial Park Kiosk Repairs and Improvements Project, ITB No. 26-017, in an amount not to exceed $131,400.00.",
+      "page": 5,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,Community Redevelopment Agency",
+     "date": "2026-09-09",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=724"
+    },
+    {
+     "headline": "Approval of Triparty Agreement for Marina Annex Workforce Housing Project Impact Fees",
+     "kind": "development_agreement",
+     "address": "251 W. 11th Street",
+     "case_no": "Resolution No. 2026 - 12",
+     "entities": [
+      {
+       "name": "Marina Annex Housing, LLC",
+       "role": "developer"
+      }
+     ],
+     "amount": 2800000,
+     "action": "approval",
+     "consent": false,
+     "summary": "A triparty agreement among the City, CRA, and developer will provide up to $2.8 million in CRA funding for impact fees and utility connection fees for the Marina Annex Workforce Housing Project.",
+     "evidence": {
+      "quote": "Staff requests the approval of the Triparty Agreement for the CRA funding of the Marina Annex impact fees and connection fees among the City of Riviera Beach (City), the Riviera Beach Community Redevelopment Agency (CRA), and the Marina Annex Housing, LLC (Developer) authorizing the CRA to fund the ",
+      "page": 5,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,Community Redevelopment Agency",
+     "date": "2026-09-09",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=724"
+    }
+   ]
+  },
+  "RIVBEACH|2026-09-02|event,city council": {
+   "doc_hash": "c042ad02c3b183d4",
+   "analyzed_at": "2027-01-02",
+   "items": [
+    {
+     "headline": "City Council considers new sound regulations ordinance across zoning districts",
+     "kind": "other",
+     "address": "",
+     "case_no": "Ordinance Number 4322",
+     "entities": [],
+     "amount": null,
+     "action": "approve",
+     "consent": false,
+     "summary": "An ordinance amending Chapter 11 of the City's Code of Ordinances to revise and consolidate sound and noise regulations by zoning district.",
+     "evidence": {
+      "quote": "Staff recommends a Motion to approve Ordinance Number 4322.",
+      "page": 6,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,City Council",
+     "date": "2026-09-02",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=627"
+    },
+    {
+     "headline": "City Council considers amending Chapter 26 for affordable housing and local hiring",
+     "kind": "other",
+     "address": "",
+     "case_no": "Ordinance Number 4320",
+     "entities": [],
+     "amount": null,
+     "action": "approve",
+     "consent": false,
+     "summary": "An ordinance amending Chapter 26 to retitle it as the Municipal Employment and Affordable Housing Opportunity Plan and establishing first-source hiring requirements for projects receiving zoning bonuses.",
+     "evidence": {
+      "quote": "Staff recommends a Motion that the City Council approve Ordinance Number 4320.",
+      "page": 6,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,City Council",
+     "date": "2026-09-02",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=627"
+    },
+    {
+     "headline": "City Council considers special exception and site plan for Great Blue assisted living facility",
+     "kind": "site_plan",
+     "address": "",
+     "case_no": "Resolution Number 108-26",
+     "entities": [
+      {
+       "name": "Schmidt Nichols",
+       "role": "attorney"
+      },
+      {
+       "name": "Sheer Enterprises Inc.",
+       "role": "applicant"
+      },
+      {
+       "name": "Catapult LLC",
+       "role": "owner"
+      }
+     ],
+     "amount": null,
+     "action": "approve",
+     "consent": false,
+     "summary": "A resolution approving a Special Exception and Site Plan Request for a 1.95-acre assisted living facility project entitled Great Blue.",
+     "evidence": {
+      "quote": "Staff recommends a Motion to approve Resolution Number 108-26.",
+      "page": 7,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,City Council",
+     "date": "2026-09-02",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=627"
+    },
+    {
+     "headline": "City Council receives continued update on the Amrit Resort Development",
+     "kind": "other",
+     "address": "",
+     "case_no": "",
+     "entities": [],
+     "amount": null,
+     "action": "receive",
+     "consent": false,
+     "summary": "The City Council is scheduled to receive a continued presentation and update on the Amrit Resort Development project.",
+     "evidence": {
+      "quote": "Staff recommends that City Council receive this Presentation.",
+      "page": 8,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,City Council",
+     "date": "2026-09-02",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=627"
+    }
+   ]
+  },
+  "RIVBEACH|2026-08-27|event,community redevelopment agency": {
+   "doc_hash": "98d782e91c8fd729",
+   "analyzed_at": "2027-01-02",
+   "items": [
+    {
+     "headline": "Updated proposed Fiscal Year 2026-2027 Riviera Beach Community Redevelopment Agency Budget",
+     "kind": "other",
+     "address": "190 E. 13th Street, Riviera Beach, FL 33404",
+     "case_no": "",
+     "entities": [],
+     "amount": null,
+     "action": "Presentation and consideration",
+     "consent": false,
+     "summary": "The CRA Executive Director will present the updated proposed budget for Fiscal Year 2026-2027 for board consideration.",
+     "evidence": {
+      "quote": "Presentation and consideration of the updated proposed Fiscal Year 2026 - 2027 Riviera Beach Community Redevelopment Agency Budget",
+      "page": 3,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,Community Redevelopment Agency",
+     "date": "2026-08-27",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=723"
+    },
+    {
+     "headline": "Discussion on proposed State of Florida Property Tax Amendment impact",
+     "kind": "incentive_abatement",
+     "address": "",
+     "case_no": "",
+     "entities": [],
+     "amount": null,
+     "action": "Discussion",
+     "consent": false,
+     "summary": "Discussion regarding the proposed State of Florida Property Tax Amendment and its impact on future Tax Increment Revenue.",
+     "evidence": {
+      "quote": "Discussion regarding the proposed State of Florida Property Tax Amendment and an analysis of the impact on the Riviera Beach Community Redevelopment Agency's future Tax Increment Revenue",
+      "page": 4,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,Community Redevelopment Agency",
+     "date": "2026-08-27",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=723"
+    },
+    {
+     "headline": "Evaluation of financing capacity and feasibility of issuing redevelopment bonds",
+     "kind": "cra_property",
+     "address": "",
+     "case_no": "",
+     "entities": [],
+     "amount": null,
+     "action": "Discussion",
+     "consent": false,
+     "summary": "Discussion evaluating the potential financing capacity, feasibility of issuing redevelopment bonds, and projected tax increment revenues.",
+     "evidence": {
+      "quote": "Discussion regarding the Riviera Beach Community Redevelopment Agency and the opportunity to evaluate its potential financing capacity, the feasibility of issuing redevelopment bonds",
+      "page": 4,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,Community Redevelopment Agency",
+     "date": "2026-08-27",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=723"
+    }
+   ]
+  },
+  "RIVBEACH|2026-08-26|event,city council budget workshop": {
+   "doc_hash": "91bf226de21f10c7",
+   "analyzed_at": "2027-01-02",
+   "items": [
+    {
+     "headline": "Review the proposed FY 2027 operating and capital investment budget needs",
+     "kind": "other",
+     "address": "190 E. 13th Street, Riviera Beach, FL 33404",
+     "case_no": "",
+     "entities": [],
+     "amount": null,
+     "action": "receive this presentation and provide guidance and direction",
+     "consent": false,
+     "summary": "The City Council will receive a presentation and discuss operating and capital investment needs for the FY 2027 budget.",
+     "evidence": {
+      "quote": "It is recommended that the Mayor and City Council receive this presentation and provide guidance and direction concerning the City\u2019s operating and capital investment needs for FY 2027.",
+      "page": 3,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,City Council Budget Workshop",
+     "date": "2026-08-26",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=745"
+    }
+   ]
+  },
+  "RIVBEACH|2026-08-19|event,city council": {
+   "doc_hash": "c3e79217a7127cf1",
+   "analyzed_at": "2027-01-02",
+   "items": [
+    {
+     "headline": "Accept Community Development Grant funds for the reconstruction of 35th Street",
+     "kind": "contract_vendor",
+     "address": "",
+     "case_no": "Resolution Number 87-26",
+     "entities": [],
+     "amount": 197012,
+     "action": "approve",
+     "consent": true,
+     "summary": "The city is accepting $197,012 in Community Development Block Grant funds from Palm Beach County for the reconstruction of 35th Street.",
+     "evidence": {
+      "quote": "Resolution Number 87-26: A Resolution of the City Council of the City of Riviera Beach, Palm Beach County, Florida, authorizing an agreement between the City of Riviera Beach and Palm Beach County accepting Community Development Block Grant Funds in the amount of $197,012",
+      "page": 3,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,City Council",
+     "date": "2026-08-19",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=626"
+    },
+    {
+     "headline": "Receive a status update on the progress at Dan Calloway Park",
+     "kind": "other",
+     "address": "",
+     "case_no": "",
+     "entities": [
+      {
+       "name": "2GHO",
+       "role": "contractor"
+      }
+     ],
+     "amount": null,
+     "action": "receive",
+     "consent": false,
+     "summary": "The city council will receive a progress update presentation regarding Dan Calloway Park from 2GHO.",
+     "evidence": {
+      "quote": "2GHO will provide a status update on the progress at Dan Calloway Park.",
+      "page": 5,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,City Council",
+     "date": "2026-08-19",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=626"
+    },
+    {
+     "headline": "Amend architecture for Fire Station 86 and add Singer Island to water tower",
+     "kind": "design_review",
+     "address": "",
+     "case_no": "SP-24-0028",
+     "entities": [
+      {
+       "name": "Kaufman Lynn",
+       "role": "contractor"
+      }
+     ],
+     "amount": 400000,
+     "action": "provide guidance",
+     "consent": false,
+     "summary": "The council will discuss amending the Key West-style architecture of Fire Station 86 to a modernist elevation, adding 'Singer Island' to the water storage tank, and addressing an additional $400,000 cost.",
+     "evidence": {
+      "quote": "Discussion on amending the Key West-style architecture of Fire Station 86 to a new modernist elevation and adding \"Singer Island\" to the water storage tank.",
+      "page": 6,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,City Council",
+     "date": "2026-08-19",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=626"
+    },
+    {
+     "headline": "Receive an update on the Amrit Resort Development",
+     "kind": "site_plan",
+     "address": "",
+     "case_no": "",
+     "entities": [],
+     "amount": null,
+     "action": "receive",
+     "consent": false,
+     "summary": "The City Council is scheduled to receive a presentation and update on the Amrit Resort Development project from the Director of Development Service.",
+     "evidence": {
+      "quote": "Update on the Amrit Resort Development.",
+      "page": 7,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,City Council",
+     "date": "2026-08-19",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=626"
+    }
+   ]
+  },
+  "RIVBEACH|2026-08-13|event,planning and zoning board meeting": {
+   "doc_hash": "71a9d89497997818",
+   "analyzed_at": "2027-01-02",
+   "items": [
+    {
+     "headline": "Special exception and site plan requested for Great Blue assisted living facility",
+     "kind": "site_plan",
+     "address": "",
+     "case_no": "SP-25-0002",
+     "entities": [
+      {
+       "name": "Schmidt Nichols",
+       "role": "applicant"
+      },
+      {
+       "name": "Sheer Enterprises Inc.",
+       "role": "applicant"
+      },
+      {
+       "name": "Catapult LLC",
+       "role": "owner"
+      }
+     ],
+     "amount": null,
+     "action": "recommend approval",
+     "consent": false,
+     "summary": "An application for a Special Exception and Site Plan Request has been submitted for an Assisted Living Facility named the Great Blue project on a 1.95-acre vacant property.",
+     "evidence": {
+      "quote": "A Resolution of the City Council of the City of Riviera Beach, Palm Beach County, Florida, approving a Special Exception and Site Plan Request (SP-25-0002) (SE-26-0006) by Schmidt Nichols (\u201cAgent\u201d), on behalf of the applicant, Sheer Enterprises Inc., and Catapult LLC (Landowner) for an Assisted Livi",
+      "page": 3,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,Planning and Zoning Board Meeting",
+     "date": "2026-08-13",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=670"
+    },
+    {
+     "headline": "Ordinance amendment to create YIGBY affordable housing provisions on religious institution property",
+     "kind": "other",
+     "address": "",
+     "case_no": "Ordinance Number 4321",
+     "entities": [],
+     "amount": null,
+     "action": "recommend approval",
+     "consent": false,
+     "summary": "The city is considering an ordinance amendment to update church zoning regulations and create a new section authorizing administrative approval of affordable housing on property owned by religious institutions.",
+     "evidence": {
+      "quote": "Ordinance Number 4321: An Ordinance of the City Council of the City of Riviera Beach, Palm Beach County, Florida, amending the Code of Ordinances, Chapter 31, entitled \u201cZoning,\u201d Article VI, entitled \u201cSupplemental District Regulations,\u201d Section 31-543, entitled \u201cChurches,\u201d to update the provisions of",
+      "page": 4,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,Planning and Zoning Board Meeting",
+     "date": "2026-08-13",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=670"
+    },
+    {
+     "headline": "Amendment to retitle and update the Municipal Employment and Affordable Housing Opportunity Plan",
+     "kind": "other",
+     "address": "",
+     "case_no": "Ordinance 4320",
+     "entities": [],
+     "amount": null,
+     "action": "recommend approval",
+     "consent": false,
+     "summary": "An ordinance is proposed to amend Chapter 26 to retitle the minority employment and affordable housing plan, revise definitions, and establish first-source local hiring requirements for projects receiving zoning bonuses.",
+     "evidence": {
+      "quote": "An Ordinance of the City Council of the City of Riviera Beach, Palm Beach County, Florida, amending Chapter 26 of the Code of Ordinances, entitled \u201cMinority Employment and Affordable Housing Opportunity Plan,\u201d to retitle the Chapter as the \u201cMunicipal Employment and Affordable Housing Opportunity Pla",
+      "page": 4,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,Planning and Zoning Board Meeting",
+     "date": "2026-08-13",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=670"
+    }
+   ]
+  },
+  "RIVBEACH|2026-08-12|event,community redevelopment agency": {
+   "doc_hash": "a65c8ffcb647fa68",
+   "analyzed_at": "2027-01-02",
+   "items": [
+    {
+     "headline": "CRA Board to consider tenant improvement allowance for Rafiki Tiki LLC",
+     "kind": "cra_property",
+     "address": "190 E. 13th Street, Riviera Beach, FL 33404",
+     "case_no": "",
+     "entities": [
+      {
+       "name": "Rafiki Tiki, LLC.",
+       "role": "applicant"
+      }
+     ],
+     "amount": 900000,
+     "action": "provide direction",
+     "consent": false,
+     "summary": "The CRA Board is considering a tenant improvement allowance not to exceed $900,000 for Rafiki Tiki, LLC pursuant to a lease agreement and work letter.",
+     "evidence": {
+      "quote": "Consideration of Tenant improvement allowance for Rafiki Tiki, LLC. in an amount not to exceed $900,000.00 pursuant to Section 1.10 of the Lease Agreement and Work Letter",
+      "page": 4,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,Community Redevelopment Agency",
+     "date": "2026-08-12",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=707"
+    }
+   ]
+  },
+  "RIVBEACH|2026-08-11|event,fy 2027 budget workshop with city council": {
+   "doc_hash": "c3c8136185e267ce",
+   "analyzed_at": "2027-01-02",
+   "items": []
+  },
+  "RIVBEACH|2026-08-05|event,city council": {
+   "doc_hash": "93efae10954efccc",
+   "analyzed_at": "2027-01-02",
+   "items": [
+    {
+     "headline": "Authorize Community Development Block Grant agreement for 35th Street reconstruction project",
+     "kind": "contract_vendor",
+     "address": "",
+     "case_no": "Resolution Number 87-26",
+     "entities": [],
+     "amount": 197012,
+     "action": "approve",
+     "consent": true,
+     "summary": "The city is accepting Community Development Block Grant funds from Palm Beach County for the reconstruction of 35th Street.",
+     "evidence": {
+      "quote": "Resolution Number 87-26: A Resolution of the City Council of the City of Riviera Beach, Palm Beach County, Florida, Authorizing an Agreement between the City of Riviera Beach and Palm Beach County accepting Community Development Block Grant Funds in the amount of $197,012 from Palm Beach County for ",
+      "page": 6,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,City Council",
+     "date": "2026-08-05",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=625"
+    },
+    {
+     "headline": "Approve Trane Technologies HVAC systems and equipment for Lindsey Davis Senior Center",
+     "kind": "contract_vendor",
+     "address": "1550 28th Street",
+     "case_no": "Resolution Number 97-26",
+     "entities": [
+      {
+       "name": "Trane Technologies",
+       "role": "vendor"
+      }
+     ],
+     "amount": 106400,
+     "action": "approve",
+     "consent": true,
+     "summary": "The city is authorizing the utilization of Trane Technologies to provide new HVAC systems and equipment for the Lindsey Davis Senior Center.",
+     "evidence": {
+      "quote": "Resolution Number 97-26: A Resolution of the City Council of the City of Riviera Beach, Palm Beach County, Florida, authorizing the utilization of Trane Technologies... to provide a new HVAC Systems and Equipment in an amount not to exceed $106,400 for the Lindsey Davis Senior Center",
+      "page": null,
+      "verified": false
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,City Council",
+     "date": "2026-08-05",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=625"
+    },
+    {
+     "headline": "Approve architectural services contract with West Architecture for Lindsey Davis Senior Center",
+     "kind": "contract_vendor",
+     "address": "1550 28th Street",
+     "case_no": "Resolution Number 98-26",
+     "entities": [
+      {
+       "name": "West Architecture",
+       "role": "architect"
+      }
+     ],
+     "amount": 74980,
+     "action": "approve",
+     "consent": true,
+     "summary": "The city is authorizing architectural services from West Architecture for the Lindsey Davis Senior Center renovations.",
+     "evidence": {
+      "quote": "Resolution Number 98-26: A Resolution of the City Council of the City of Riviera Beach, Palm Beach County, Florida, authorizing the utilization of West Architecture... to provide Architectural services in an amount not to exceed $74,980 for the Lindsey Davis Senior Center",
+      "page": null,
+      "verified": false
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,City Council",
+     "date": "2026-08-05",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=625"
+    },
+    {
+     "headline": "Receive additional CDBG funds and amend budget for Lindsey Davis Senior Center",
+     "kind": "contract_vendor",
+     "address": "1550 28th Street",
+     "case_no": "Resolution Number 99-26",
+     "entities": [],
+     "amount": 1114973,
+     "action": "approve",
+     "consent": true,
+     "summary": "The city is authorizing the receipt of additional CDBG funds and amending the project budget for the Lindsey Davis Senior Center.",
+     "evidence": {
+      "quote": "Resolution Number 99-26: A Resolution of the City Council of the City of Riviera Beach, Palm Beach County, Florida, authorizing the receipt of additional FY20-21 and FY22-23 CDBG funds in the amount of $218,000 for a total of $1,114,973 for the Lindsey Davis Senior Center",
+      "page": 7,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,City Council",
+     "date": "2026-08-05",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=625"
+    },
+    {
+     "headline": "Approve Knight Fire and Security alarm system for Lindsey Davis Senior Center",
+     "kind": "contract_vendor",
+     "address": "1550 28th Street",
+     "case_no": "Resolution Number 100-26",
+     "entities": [
+      {
+       "name": "Knight Fire and Security",
+       "role": "vendor"
+      }
+     ],
+     "amount": 31377,
+     "action": "approve",
+     "consent": true,
+     "summary": "The city is authorizing Knight Fire and Security to provide a new fire alarm system for the Lindsey Davis Senior Center.",
+     "evidence": {
+      "quote": "Resolution Number 100-26: A Resolution of the City Council of the City of Riviera Beach, Palm Beach County, Florida, authorizing the utilization of Knight Fire and Security... to provide a new Fire Alarm system in an amount not to exceed $31,377 for the Lindsey Davis Senior Center",
+      "page": null,
+      "verified": false
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,City Council",
+     "date": "2026-08-05",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=625"
+    },
+    {
+     "headline": "Approve construction change order for renovations to Lindsey Davis Senior Center",
+     "kind": "contract_vendor",
+     "address": "1550 28th Street",
+     "case_no": "Resolution Number 86-26",
+     "entities": [
+      {
+       "name": "All-Site Construction, Inc.",
+       "role": "contractor"
+      }
+     ],
+     "amount": 304995,
+     "action": "approve",
+     "consent": false,
+     "summary": "The city is authorizing a change order to All-Site Construction for termite control, truss replacement, HVAC replacement, and ductwork at the Lindsey Davis Senior Center.",
+     "evidence": {
+      "quote": "Resolution Number 86-26: A Resolution of the City Council of the City of Riviera Beach, Palm Beach County, Florida, authorizing a change order to All-Site Construction, Inc. in an amount not to exceed $304,995.02, for termite control, truss replacement, HVAC replacement and ductwork",
+      "page": 9,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,City Council",
+     "date": "2026-08-05",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=625"
+    }
+   ]
+  },
+  "RIVBEACH|2026-07-15|event,city council": {
+   "doc_hash": "6e55a69edc1bb5c2",
+   "analyzed_at": "2027-01-02",
+   "items": [
+    {
+     "headline": "Granting a 30-year natural gas franchise agreement to Florida Public Utilities Company",
+     "kind": "contract_vendor",
+     "address": "190 E. 13th Street",
+     "case_no": "Ordinance Number 4316",
+     "entities": [
+      {
+       "name": "Florida Public Utilities Company",
+       "role": "vendor"
+      }
+     ],
+     "amount": null,
+     "action": "approve",
+     "consent": false,
+     "summary": "An ordinance is considered on second and final reading to grant a non-exclusive 30-year franchise to sell, distribute, transport, and transmit gas.",
+     "evidence": {
+      "quote": "Ordinance Number 4316: An Ordinance of the City Council of the City of Riviera Beach, Florida granting to Florida Public Utilities Company",
+      "page": 4,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,City Council",
+     "date": "2026-07-15",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=624"
+    },
+    {
+     "headline": "Authorizing issuance of General Obligation Bonds not exceeding $115,000,000 for projects",
+     "kind": "other",
+     "address": "",
+     "case_no": "Resolution Number 70-26",
+     "entities": [],
+     "amount": 115000000,
+     "action": "approve",
+     "consent": false,
+     "summary": "The city seeks authorization for the issuance of General Obligation Bonds in an aggregate principal amount not to exceed $115,000,000.",
+     "evidence": {
+      "quote": "Resolution Number 70-26: A Resolution of the City of Riviera Beach, Palm Beach County, Florida (the \u201cCity\u201d) authorizing the issuance of the City\u2019s General Obligation Bonds, Series 2026",
+      "page": 5,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,City Council",
+     "date": "2026-07-15",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=624"
+    },
+    {
+     "headline": "Setting maximum operating and debt service millage rates for fiscal year 2026/2027",
+     "kind": "other",
+     "address": "",
+     "case_no": "Resolution Number 76-26",
+     "entities": [],
+     "amount": null,
+     "action": "approve",
+     "consent": false,
+     "summary": "A resolution is proposed to set the maximum operating millage rate at 8.3500 and maximum debt service millage rate at 1.000 for the 2026/2027 fiscal year.",
+     "evidence": {
+      "quote": "Resolution Number 76-26: A Resolution of the City Council of the City of Riviera Beach, Palm Beach County, Florida, to set the maximum operating millage rate at 8.3500",
+      "page": 6,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,City Council",
+     "date": "2026-07-15",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=624"
+    },
+    {
+     "headline": "Approving a Use of Facility Agreement with Palm Beach County for Lindsey Davis Center",
+     "kind": "land_transaction",
+     "address": "",
+     "case_no": "Resolution Number 82-26",
+     "entities": [],
+     "amount": null,
+     "action": "approve",
+     "consent": false,
+     "summary": "The resolution approves and authorizes a Use of Facility Agreement with Palm Beach County to provide space at the Lindsey Davis Center for a congregate senior meal program.",
+     "evidence": {
+      "quote": "Resolution Number 82-26: A Resolution of the City Council of the City of Riviera Beach, Palm Beach County, Florida, approving and authorizing the Mayor to execute a Use of Facility Agreement between Palm Beach County",
+      "page": 6,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,City Council",
+     "date": "2026-07-15",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=624"
+    },
+    {
+     "headline": "Awarding continuing services contracts for professional marine and coastal engineering consulting services",
+     "kind": "contract_vendor",
+     "address": "",
+     "case_no": "Resolution Number 80-26",
+     "entities": [
+      {
+       "name": "Cummins Cederberg, Inc.",
+       "role": "vendor"
+      },
+      {
+       "name": "Kimley-Horn and Associates, Inc.",
+       "role": "vendor"
+      },
+      {
+       "name": "APTIM",
+       "role": "vendor"
+      },
+      {
+       "name": "GRAEF-USA, Inc.",
+       "role": "vendor"
+      }
+     ],
+     "amount": 200000,
+     "action": "approve",
+     "consent": false,
+     "summary": "Contracts for professional marine/coastal engineering consulting services are awarded to four top-ranked firms in a cumulative amount not to exceed $200,000.",
+     "evidence": {
+      "quote": "Resolution Number 80-26: A Resolution of the City Council of the City of Riviera Beach, Palm Beach County, Florida, authorizing the execution of continuing services contracts for professional marine/coastal engineering consulting services",
+      "page": 7,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,City Council",
+     "date": "2026-07-15",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=624"
+    },
+    {
+     "headline": "Awarding continuing services contract for towing and storage services to Kauffs and Sheehans",
+     "kind": "contract_vendor",
+     "address": "",
+     "case_no": "Resolution Number 83-26",
+     "entities": [
+      {
+       "name": "Kauffs of Palm Beach, Inc.",
+       "role": "vendor"
+      },
+      {
+       "name": "Sheehans Towing, Inc.",
+       "role": "vendor"
+      }
+     ],
+     "amount": null,
+     "action": "approve",
+     "consent": false,
+     "summary": "A three-year continuing services contract for towing and storage services is executed with Kauffs of Palm Beach, Inc. and Sheehans Towing, Inc.",
+     "evidence": {
+      "quote": "Resolution Number 83-26: A Resolution of the City Council of the City of Riviera Beach, Palm Beach County, Florida, accepting the recommendation of staff and authorizing the Mayor and City Clerk to execute a three-year continuing services contract",
+      "page": 7,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,City Council",
+     "date": "2026-07-15",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=624"
+    }
+   ]
+  },
+  "RIVBEACH|2026-07-08|event,community redevelopment agency": {
+   "doc_hash": "835c6b17c5e40b4e",
+   "analyzed_at": "2027-01-02",
+   "items": [
+    {
+     "headline": "Authorize negotiations with Viking Marine Group for Marina District parking expansion lease",
+     "kind": "land_transaction",
+     "address": "",
+     "case_no": "",
+     "entities": [
+      {
+       "name": "Viking Marine Group",
+       "role": "applicant"
+      },
+      {
+       "name": "Viking Yacht Company",
+       "role": "applicant"
+      }
+     ],
+     "amount": null,
+     "action": "authorize to negotiate",
+     "consent": false,
+     "summary": "The Agency is requesting authorization to negotiate with Viking Marine Group for the expansion and construction of additional parking lot space on the Marina Village parcel.",
+     "evidence": {
+      "quote": "Potential Lease Agreement with Viking Marine Group for Marina District Parking Expansion",
+      "page": 4,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,Community Redevelopment Agency",
+     "date": "2026-07-08",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=702"
+    },
+    {
+     "headline": "Adopt Resolution No. 2026-08 extending professional service agreement with Jones Lang LaSalle Americas",
+     "kind": "contract_vendor",
+     "address": "",
+     "case_no": "2026-08",
+     "entities": [
+      {
+       "name": "Jones Lang LaSalle Americas, Inc.",
+       "role": "vendor"
+      }
+     ],
+     "amount": null,
+     "action": "execute an extension",
+     "consent": false,
+     "summary": "The board considers an extension for Jones Lang LaSalle Americas, Inc. to provide Public Private Partnership and Real Estate Development Services for the Marina Village Phase II Redevelopment Project.",
+     "evidence": {
+      "quote": "Resolution No. 2026-08 authorizing the approval of the Board to execute an extension for the professional service agreement with Jones Lang LaSalle Americas, Inc.",
+      "page": 4,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,Community Redevelopment Agency",
+     "date": "2026-07-08",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=702"
+    },
+    {
+     "headline": "Consider Riviera Beach CRA contribution assistance for Marina Annex workforce housing development",
+     "kind": "incentive_abatement",
+     "address": "",
+     "case_no": "",
+     "entities": [],
+     "amount": null,
+     "action": "discussion",
+     "consent": false,
+     "summary": "Staff requests attention to a discussion regarding a request for water and sewer connection fee contribution for the Marina Annex Workforce Housing Development.",
+     "evidence": {
+      "quote": "Marina Annex Workforce Housing Development - Consideration of Riviera Beach CRA Contribution Assistance",
+      "page": 4,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,Community Redevelopment Agency",
+     "date": "2026-07-08",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=702"
+    },
+    {
+     "headline": "Adopt Resolution No. 2026-09 approving the Riviera Beach CRA Mobility Plan",
+     "kind": "comp_plan_amendment",
+     "address": "",
+     "case_no": "2026-09",
+     "entities": [],
+     "amount": null,
+     "action": "adopting",
+     "consent": false,
+     "summary": "The CRA Board is asked to adopt the Riviera Beach CRA Mobility Plan as a guiding planning document for future mobility, transportation, pedestrian, bicycle, transit, streetscape, and connectivity improvements.",
+     "evidence": {
+      "quote": "Resolution No. 2026-09 of the Board of Commissioners of the Riviera Beach Community Redevelopment Agency adopting the Riviera Beach Community Redevelopment Agency Mobility Plan",
+      "page": 5,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,Community Redevelopment Agency",
+     "date": "2026-07-08",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=702"
+    },
+    {
+     "headline": "Consider professional agreement for Rafiki Tiki Restaurant Bar and Grill",
+     "kind": "contract_vendor",
+     "address": "",
+     "case_no": "",
+     "entities": [
+      {
+       "name": "Rafiki Tiki, LLC",
+       "role": "vendor"
+      }
+     ],
+     "amount": null,
+     "action": "attention to this item",
+     "consent": false,
+     "summary": "Staff requests attention to a professional agreement regarding Rafiki Tiki, LLC, operating as Rafiki Tiki Restaurant Bar and Grill.",
+     "evidence": {
+      "quote": "Rafiki Tiki, LLC. DBA Rafiki Tiki Restaurant Bar and Grill Professional Agreement",
+      "page": 5,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,Community Redevelopment Agency",
+     "date": "2026-07-08",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=702"
+    }
+   ]
+  },
+  "RIVBEACH|2026-07-01|event,city council": {
+   "doc_hash": "7a5139a5e619f58d",
+   "analyzed_at": "2027-01-02",
+   "items": [
+    {
+     "headline": "Granting a 30-year non-exclusive gas utility franchise to Florida Public Utilities Company",
+     "kind": "contract_vendor",
+     "address": "",
+     "case_no": "Ordinance Number 4316",
+     "entities": [
+      {
+       "name": "Florida Public Utilities Company",
+       "role": "vendor"
+      }
+     ],
+     "amount": null,
+     "action": "approve",
+     "consent": false,
+     "summary": "The City Council will consider an ordinance granting a 30-year non-exclusive franchise to Florida Public Utilities Company to distribute and transmit natural or mixed gas.",
+     "evidence": {
+      "quote": "An ordinance of the City Council of the City of Riviera Beach, Florida granting to Florida Public Utilities Company, its successors and assigns, a non-exclusive franchise for a period of 30 years",
+      "page": null,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,City Council",
+     "date": "2026-07-01",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=623"
+    }
+   ]
+  },
+  "RIVBEACH|2027-01-06|event,city council": {
+   "doc_hash": "c1d646e62fa631a5",
+   "analyzed_at": "2027-01-02",
+   "items": [
+    {
+     "headline": "Authorize construction and maintenance agreement for a mid-block crosswalk on SR A1A",
+     "kind": "contract_vendor",
+     "address": "",
+     "case_no": "Resolution Number 001-27",
+     "entities": [],
+     "amount": null,
+     "action": "approve",
+     "consent": true,
+     "summary": "The city is authorizing an application for a permit and execution of a construction and maintenance agreement with the Florida Department of Transportation for a mid-block crosswalk along SR A1A near the north municipal boundary.",
+     "evidence": {
+      "quote": "Resolution Number 001-27: A Resolution of the City Council of the City of Riviera Beach, Palm Beach County, Florida, authorizing the City Manager or designee to apply for a permit from and execute a construction and maintenance agreement with the Florida Department of Transportation",
+      "page": 3,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,City Council",
+     "date": "2027-01-06",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=797"
+    },
+    {
+     "headline": "Repeal zoning code text amendment regarding building setbacks and parks trust fund for Singer Island",
+     "kind": "rezoning",
+     "address": "",
+     "case_no": "Ordinance Number 4336",
+     "entities": [
+      {
+       "name": "HHC Singer Island, LLC",
+       "role": "applicant"
+      }
+     ],
+     "amount": null,
+     "action": "approve",
+     "consent": false,
+     "summary": "The City Council is considering an ordinance on first reading to repeal Ordinance Number 4279, which was a zoning code text amendment requested by HHC Singer Island, LLC regarding minimum building setbacks and the creation of a Parks and Recreation Trust Fund.",
+     "evidence": {
+      "quote": "Ordinance Number 4336: An Ordinance of the City Council of the City of Riviera Beach, Palm Beach County, Florida, repealing Ordinance Number 4279 a zoning code text amendment (ZA-24-0005) requested by the applicant, HHC Singer Island, LLC",
+      "page": 5,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,City Council",
+     "date": "2027-01-06",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=797"
+    },
+    {
+     "headline": "Award contract for the reconstruction of 35th Street from Avenue F to Avenue H",
+     "kind": "contract_vendor",
+     "address": "",
+     "case_no": "Resolution Number 139-26",
+     "entities": [
+      {
+       "name": "R&D Paving, LLC",
+       "role": "contractor"
+      }
+     ],
+     "amount": null,
+     "action": "approve",
+     "consent": false,
+     "summary": "The City Council is considering awarding Invitation to Bid ITB 26-019 for the reconstruction of 35th Street to R&D Paving, LLC, funded partly through the Palm Beach County Community Development Block Grant.",
+     "evidence": {
+      "quote": "Resolution Number 139-26: A Resolution of the City Council of the City of Riviera Beach, Palm Beach County, Florida, awarding Invitation to Bid (ITB) 26-019 35th Street Improvements, to R&D Paving, LLC, for the reconstruction of 35th Street from Avenue F to Avenue H, in an amount not to exceed One M",
+      "page": 6,
+      "verified": true
+     },
+     "muni_short": "RIVBEACH",
+     "muni_full": "City of Riviera Beach",
+     "body": "Event,City Council",
+     "date": "2027-01-06",
+     "link": "https://rivierabeach.granicus.com/AgendaViewer.php?view_id=1&event_id=797"
+    }
+   ]
   }
  },
  "nodoc": {
-  "BOCA|2026-10-01|planning & zoning board": "2026-12-26",
-  "BOCA|2026-10-13|community redevelopment agency/city council workshop/city council regular meeting": "2026-12-26",
-  "BOCA|2026-10-14|mayor's town hall": "2026-12-26",
-  "BOCA|2026-10-15|planning & zoning board": "2026-12-26",
-  "BOCA|2026-10-21|boca raton airport authority": "2026-12-26",
-  "BOCA|2026-10-26|community redevelopment agency/city council workshop": "2026-12-26",
-  "BOCA|2026-10-27|city council regular meeting": "2026-12-26",
-  "BOCA|2026-09-03|planning & zoning board": "2026-12-26",
-  "BOCA|2026-09-08|community redevelopment agency/city council workshop/city council regular meeting": "2026-12-26",
-  "BOCA|2026-09-22|community redevelopment agency/city council workshop/city council regular meeting": "2026-12-26",
-  "BOCA|2026-09-23|boca raton airport authority": "2026-12-26",
-  "BOCA|2026-09-29|boca raton housing authority workshop": "2026-12-26",
-  "BOCA|2026-09-30|boca raton housing authority": "2026-12-26",
-  "BOCA|2026-08-04|boca raton airport authority - special meeting": "2026-12-26",
-  "BOCA|2026-08-19|boca raton airport authority": "2026-12-26",
-  "BOCA|2026-08-24|community redevelopment agency/city council workshop": "2026-12-26",
-  "BOCA|2026-08-25|boca raton housing authority workshop": "2026-12-26",
-  "BOCA|2026-08-25|city council regular meeting": "2026-12-26",
-  "BOCA|2026-08-26|boca raton housing authority": "2026-12-26",
-  "BOCA|2026-07-16|planning & zoning board": "2026-12-26",
-  "BOCA|2026-07-22|boca raton housing authority - special board meeting": "2026-12-26",
-  "BOCA|2026-07-27|community redevelopment agency/city council workshop": "2026-12-26",
-  "BOCA|2026-07-28|city council regular meeting": "2026-12-26",
-  "BOYNTON|2026-10-06|city commission meeting": "2026-12-26",
-  "BOYNTON|2026-10-08|city commission agenda review workshop": "2026-12-26",
-  "BOYNTON|2026-10-13|boynton beach community redevelopment agency (bbcra) board monthly meeting": "2026-12-26",
-  "BOYNTON|2026-10-20|city commission meeting": "2026-12-26",
-  "BOYNTON|2026-10-21|cra advisory board meeting": "2026-12-26",
-  "BOYNTON|2026-10-29|city commission agenda review workshop": "2026-12-26",
-  "BOYNTON|2026-09-08|boynton beach community redevelopment agency (bbcra) board monthly meeting": "2026-12-26",
-  "BOYNTON|2026-09-10|city commission agenda review workshop": "2026-12-26",
-  "BOYNTON|2026-09-16|city commission meeting": "2026-12-26",
-  "BOYNTON|2026-09-16|cra advisory board meeting": "2026-12-26",
-  "BOYNTON|2026-09-24|city commission agenda review workshop": "2026-12-26",
-  "BOYNTON|2026-08-11|boynton beach community redevelopment agency (bbcra) board monthly meeting": "2026-12-26",
-  "BOYNTON|2026-08-19|cra advisory board meeting": "2026-12-26",
-  "BOYNTON|2026-08-20|city commission agenda review workshop": "2026-12-26",
-  "BOYNTON|2026-08-25|city commission meeting": "2026-12-26",
-  "BOYNTON|2026-08-11|special city commission meeting": "2026-12-26",
-  "BOYNTON|2026-07-02|city commission agenda review workshop": "2026-12-26",
-  "BOYNTON|2026-07-07|city commission meeting": "2026-12-26",
-  "BOYNTON|2026-07-14|boynton beach community redevelopment agency (bbcra) board monthly meeting": "2026-12-26",
-  "BOYNTON|2026-07-15|cra advisory board meeting": "2026-12-26",
-  "BOYNTON|2026-07-16|city commission agenda review workshop": "2026-12-26",
-  "PBG|2026-10-01|city council meeting": "2026-12-26",
-  "PBG|2026-09-10|city council meeting": "2026-12-26",
-  "PBG|2026-09-24|city council meeting": "2026-12-26",
-  "PBG|2026-08-06|city council meeting": "2026-12-26",
-  "PBG|2026-08-27|city council workshop": "2026-12-26",
-  "PBG|2026-07-09|city council meeting": "2026-12-26",
-  "WPB|2026-10-08|plans & plats review committee": "2026-12-26",
-  "PBC|2026-11-04|bcc comp plan public hearing": "2026-12-26",
-  "PBC|2026-11-05|zoning commission": "2026-12-26",
-  "PBC|2026-08-06|zoning commission": "2026-12-26",
-  "PBC|2026-08-14|planning commission public hearing": "2026-12-26",
-  "PBC|2026-08-26|bcc comp plan public hearing": "2026-12-26",
-  "PBC|2026-08-27|bcc zoning hearing": "2026-12-26",
-  "PBC|2026-09-03|zoning commission": "2026-12-26",
-  "PBC|2026-09-11|planning commission public hearing": "2026-12-26",
-  "PBC|2026-09-24|bcc zoning hearing": "2026-12-26",
-  "PBC|2026-10-01|zoning commission": "2026-12-26",
-  "PBC|2026-10-09|planning commission public hearing": "2026-12-26",
-  "PBC|2026-10-22|bcc zoning hearing": "2026-12-26",
-  "DDA-WPB|2026-09-15|downtown development authority (dda) board meeting": "2026-12-26",
-  "DDA-WPB|2026-07-21|downtown development authority (dda) board meeting": "2026-12-26",
-  "JUNOBEACH|2026-11-18|town council regular meeting": "2026-12-26",
-  "JUNOBEACH|2026-11-16|planning and zoning board": "2026-12-26",
-  "JUNOBEACH|2026-10-28|town council special meeting": "2026-12-26",
-  "JUNOBEACH|2026-10-21|town council regular meeting": "2026-12-26",
-  "JUNOBEACH|2026-10-19|planning and zoning board": "2026-12-26",
-  "JUNOBEACH|2026-09-30|town council workshop - strategic plan": "2026-12-26",
+  "BOCA|2026-10-01|planning & zoning board": "2027-01-02",
+  "BOCA|2026-10-13|community redevelopment agency/city council workshop/city council regular meeting": "2027-01-02",
+  "BOCA|2026-10-14|mayor's town hall": "2027-01-02",
+  "BOCA|2026-10-15|planning & zoning board": "2027-01-02",
+  "BOCA|2026-10-21|boca raton airport authority": "2027-01-02",
+  "BOCA|2026-10-26|community redevelopment agency/city council workshop": "2027-01-02",
+  "BOCA|2026-10-27|city council regular meeting": "2027-01-02",
+  "BOCA|2026-09-03|planning & zoning board": "2027-01-02",
+  "BOCA|2026-09-08|community redevelopment agency/city council workshop/city council regular meeting": "2027-01-02",
+  "BOCA|2026-09-22|community redevelopment agency/city council workshop/city council regular meeting": "2027-01-02",
+  "BOCA|2026-09-23|boca raton airport authority": "2027-01-02",
+  "BOCA|2026-09-29|boca raton housing authority workshop": "2027-01-02",
+  "BOCA|2026-09-30|boca raton housing authority": "2027-01-02",
+  "BOCA|2026-08-04|boca raton airport authority - special meeting": "2027-01-02",
+  "BOCA|2026-08-19|boca raton airport authority": "2027-01-02",
+  "BOCA|2026-08-24|community redevelopment agency/city council workshop": "2027-01-02",
+  "BOCA|2026-08-25|boca raton housing authority workshop": "2027-01-02",
+  "BOCA|2026-08-25|city council regular meeting": "2027-01-02",
+  "BOCA|2026-08-26|boca raton housing authority": "2027-01-02",
+  "BOCA|2026-07-16|planning & zoning board": "2027-01-02",
+  "BOCA|2026-07-22|boca raton housing authority - special board meeting": "2027-01-02",
+  "BOCA|2026-07-27|community redevelopment agency/city council workshop": "2027-01-02",
+  "BOCA|2026-07-28|city council regular meeting": "2027-01-02",
+  "BOYNTON|2026-10-06|city commission meeting": "2027-01-02",
+  "BOYNTON|2026-10-08|city commission agenda review workshop": "2027-01-02",
+  "BOYNTON|2026-10-13|boynton beach community redevelopment agency (bbcra) board monthly meeting": "2027-01-02",
+  "BOYNTON|2026-10-20|city commission meeting": "2027-01-02",
+  "BOYNTON|2026-10-21|cra advisory board meeting": "2027-01-02",
+  "BOYNTON|2026-10-29|city commission agenda review workshop": "2027-01-02",
+  "BOYNTON|2026-09-08|boynton beach community redevelopment agency (bbcra) board monthly meeting": "2027-01-02",
+  "BOYNTON|2026-09-10|city commission agenda review workshop": "2027-01-02",
+  "BOYNTON|2026-09-16|city commission meeting": "2027-01-02",
+  "BOYNTON|2026-09-16|cra advisory board meeting": "2027-01-02",
+  "BOYNTON|2026-09-24|city commission agenda review workshop": "2027-01-02",
+  "BOYNTON|2026-08-11|boynton beach community redevelopment agency (bbcra) board monthly meeting": "2027-01-02",
+  "BOYNTON|2026-08-19|cra advisory board meeting": "2027-01-02",
+  "BOYNTON|2026-08-20|city commission agenda review workshop": "2027-01-02",
+  "BOYNTON|2026-08-25|city commission meeting": "2027-01-02",
+  "BOYNTON|2026-08-11|special city commission meeting": "2027-01-02",
+  "BOYNTON|2026-07-02|city commission agenda review workshop": "2027-01-02",
+  "BOYNTON|2026-07-07|city commission meeting": "2027-01-02",
+  "BOYNTON|2026-07-14|boynton beach community redevelopment agency (bbcra) board monthly meeting": "2027-01-02",
+  "BOYNTON|2026-07-15|cra advisory board meeting": "2027-01-02",
+  "BOYNTON|2026-07-16|city commission agenda review workshop": "2027-01-02",
+  "PBG|2026-10-01|city council meeting": "2027-01-02",
+  "PBG|2026-09-10|city council meeting": "2027-01-02",
+  "PBG|2026-09-24|city council meeting": "2027-01-02",
+  "PBG|2026-08-06|city council meeting": "2027-01-02",
+  "PBG|2026-08-27|city council workshop": "2027-01-02",
+  "PBG|2026-07-09|city council meeting": "2027-01-02",
+  "WPB|2026-10-08|plans & plats review committee": "2027-01-02",
+  "PBC|2026-11-04|bcc comp plan public hearing": "2027-01-02",
+  "PBC|2026-11-05|zoning commission": "2027-01-02",
+  "PBC|2026-08-06|zoning commission": "2027-01-02",
+  "PBC|2026-08-14|planning commission public hearing": "2027-01-02",
+  "PBC|2026-08-26|bcc comp plan public hearing": "2027-01-02",
+  "PBC|2026-08-27|bcc zoning hearing": "2027-01-02",
+  "PBC|2026-09-03|zoning commission": "2027-01-02",
+  "PBC|2026-09-11|planning commission public hearing": "2027-01-02",
+  "PBC|2026-09-24|bcc zoning hearing": "2027-01-02",
+  "PBC|2026-10-01|zoning commission": "2027-01-02",
+  "PBC|2026-10-09|planning commission public hearing": "2027-01-02",
+  "PBC|2026-10-22|bcc zoning hearing": "2027-01-02",
+  "DDA-WPB|2026-09-15|downtown development authority (dda) board meeting": "2027-01-02",
+  "DDA-WPB|2026-07-21|downtown development authority (dda) board meeting": "2027-01-02",
+  "JUNOBEACH|2026-11-18|town council regular meeting": "2027-01-02",
+  "JUNOBEACH|2026-11-16|planning and zoning board": "2027-01-02",
+  "JUNOBEACH|2026-10-28|town council special meeting": "2027-01-02",
+  "JUNOBEACH|2026-10-21|town council regular meeting": "2027-01-02",
+  "JUNOBEACH|2026-10-19|planning and zoning board": "2027-01-02",
+  "JUNOBEACH|2026-09-30|town council workshop - strategic plan": "2027-01-02",
   "PBC|2026-11-16|bcc zoning hearing": "2026-12-31",
   "BOCA|2026-11-09|community redevelopment agency/city council workshop": "2026-12-29",
   "BOCA|2026-11-10|city council regular meeting": "2026-12-29",

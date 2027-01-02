@@ -1,32 +1,5 @@
 [
   {
-    "muni_short": "PALMBEACH",
-    "muni_full": "Town of Palm Beach",
-    "title": "Local Planning Agency (LPA)",
-    "date": "2026-12-09",
-    "type": "added",
-    "time": "9:30 AM",
-    "detected_at": "2026-11-17T06:59:28.777403+00:00"
-  },
-  {
-    "muni_short": "RIVBEACH",
-    "muni_full": "City of Riviera Beach",
-    "title": "Planning and Zoning Board Meeting",
-    "date": "2026-11-19",
-    "type": "added",
-    "time": "6:30 PM",
-    "detected_at": "2026-11-17T06:59:28.777403+00:00"
-  },
-  {
-    "muni_short": "RIVBEACH",
-    "muni_full": "City of Riviera Beach",
-    "title": "Emergency City Council Meeting",
-    "date": "2026-11-16",
-    "type": "added",
-    "time": "6:00 PM",
-    "detected_at": "2026-11-17T06:59:28.777403+00:00"
-  },
-  {
     "muni_short": "RIVBEACH",
     "muni_full": "City of Riviera Beach",
     "title": "Community Redevelopment Agency",
@@ -2992,5 +2965,14 @@
     "time": "6:00 PM",
     "type": "removed",
     "detected_at": "2027-01-01T05:48:19.666526+00:00"
+  },
+  {
+    "muni_short": "RIVBEACH",
+    "muni_full": "City of Riviera Beach",
+    "title": "Event,City Council",
+    "date": "2027-01-06",
+    "type": "added",
+    "time": "6:00 PM",
+    "detected_at": "2027-01-02T05:13:53.785037+00:00"
   }
 ]
